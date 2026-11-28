@@ -139,6 +139,6 @@
     window.addEventListener("popstate", () => { restore(); return update(false); });
   } catch (error) {
     status.hidden = false;
-    status.textContent = "Search could not load. Every sermon remains available from the author and calendar pages. Check that the assets folder is beside index.html, then reload the page.";
+    status.textContent = "Search failed to load. The author and calendar pages still list every sermon. If this keeps happening, check that the assets folder is in the same directory as index.html.";
   }
 })();

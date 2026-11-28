@@ -434,7 +434,7 @@
    "class": 1,
    "colour": "white",
    "lord": true,
-   "ref": "Sancti/10-DU"
+   "ref": "Sancti/10-DUr"
   },
   {
    "key": "sunday-octave-nativity",
@@ -515,6 +515,14 @@
    "colour": "white",
    "transfer_priority": 1,
    "ref": "Sancti/03-25"
+  },
+  {
+   "date": "04-25",
+   "key": "mark",
+   "title": "St. Mark the Evangelist",
+   "class": 2,
+   "colour": "red",
+   "ref": "Sancti/04-25"
   },
   {
    "date": "05-01",
@@ -831,9 +839,2275 @@
    "title": "The Holy Innocents, Martyrs",
    "class": 2,
    "colour": "red",
-   "ref": "Sancti/12-28"
+   "ref": "Sancti/12-28r"
   }
  ],
+ "sanctoral": [
+  {
+   "date": "01-05",
+   "key": "s-01-05cc",
+   "title": "St. Telesphorus, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/01-05cc"
+  },
+  {
+   "date": "01-11",
+   "key": "s-01-11cc",
+   "title": "St. Hyginus, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/01-11cc"
+  },
+  {
+   "date": "01-14",
+   "key": "s-01-14",
+   "title": "St. Hilary, Bishop of Poitiers, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/01-14"
+  },
+  {
+   "date": "01-14",
+   "key": "s-01-14cc",
+   "title": "St. Felix, Priest and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/01-14cc"
+  },
+  {
+   "date": "01-15",
+   "key": "s-01-15",
+   "title": "St. Paul the First Hermit, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/01-15"
+  },
+  {
+   "date": "01-15",
+   "key": "s-01-15cc",
+   "title": "St. Maur, Abbot",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/01-15cc"
+  },
+  {
+   "date": "01-16",
+   "key": "s-01-16",
+   "title": "St. Marcellus, Pope and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/01-16"
+  },
+  {
+   "date": "01-17",
+   "key": "s-01-17",
+   "title": "St. Anthony, Abbot",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/01-17"
+  },
+  {
+   "date": "01-18",
+   "key": "s-01-18r",
+   "title": "St. Prisca, Virgin and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/01-18r"
+  },
+  {
+   "date": "01-19",
+   "key": "s-01-19",
+   "title": "Sts. Marius, Martha, Audifax, and Abachum, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/01-19"
+  },
+  {
+   "date": "01-19",
+   "key": "s-01-19o",
+   "title": "St. Canute, King and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/01-19o"
+  },
+  {
+   "date": "01-20",
+   "key": "s-01-20",
+   "title": "Sts. Fabian and Sebastian, Martyrs",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/01-20"
+  },
+  {
+   "date": "01-21",
+   "key": "s-01-21",
+   "title": "St. Agnes, Virgin and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/01-21"
+  },
+  {
+   "date": "01-22",
+   "key": "s-01-22",
+   "title": "Sts. Vincent and Anastasius, Martyrs",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/01-22"
+  },
+  {
+   "date": "01-23",
+   "key": "s-01-23",
+   "title": "St. Raymond of Penafort, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/01-23"
+  },
+  {
+   "date": "01-23",
+   "key": "s-01-23o",
+   "title": "St. Emerentiana, Virgin and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/01-23o"
+  },
+  {
+   "date": "01-24",
+   "key": "s-01-24",
+   "title": "St. Timothy, Bishop and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/01-24"
+  },
+  {
+   "date": "01-25",
+   "key": "s-01-25r",
+   "title": "Conversion of St. Paul the Apostle",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/01-25r"
+  },
+  {
+   "date": "01-26",
+   "key": "s-01-26",
+   "title": "St. Polycarp, Bishop and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/01-26"
+  },
+  {
+   "date": "01-27",
+   "key": "s-01-27",
+   "title": "St. John Chrysostom, Bishop, Confessor, and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/01-27"
+  },
+  {
+   "date": "01-28",
+   "key": "s-01-28",
+   "title": "St. Peter Nolasco, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/01-28"
+  },
+  {
+   "date": "01-28",
+   "key": "s-01-28t",
+   "title": "St. Agnes Virgin and Martyr, second",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/01-28t"
+  },
+  {
+   "date": "01-29",
+   "key": "s-01-29",
+   "title": "St. Francis de Sales, Bishop, Confessor, and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/01-29"
+  },
+  {
+   "date": "01-30",
+   "key": "s-01-30",
+   "title": "St. Martina, Virgin and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/01-30"
+  },
+  {
+   "date": "01-31",
+   "key": "s-01-31",
+   "title": "St. John Bosco, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/01-31"
+  },
+  {
+   "date": "02-01",
+   "key": "s-02-01",
+   "title": "St. Ignatius, Bishop and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/02-01"
+  },
+  {
+   "date": "02-03",
+   "key": "s-02-03",
+   "title": "St. Blase, Bishop and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/02-03"
+  },
+  {
+   "date": "02-04",
+   "key": "s-02-04",
+   "title": "St. Andrew Corsini, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/02-04"
+  },
+  {
+   "date": "02-05",
+   "key": "s-02-05",
+   "title": "St. Agatha, Virgin and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/02-05"
+  },
+  {
+   "date": "02-06",
+   "key": "s-02-06",
+   "title": "St. Titus, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/02-06"
+  },
+  {
+   "date": "02-06",
+   "key": "s-02-06o",
+   "title": "St. Dorothy, Virgin and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/02-06o"
+  },
+  {
+   "date": "02-07",
+   "key": "s-02-07",
+   "title": "St. Romuald, Abbot",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/02-07"
+  },
+  {
+   "date": "02-08",
+   "key": "s-02-08",
+   "title": "St. John of Matha, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/02-08"
+  },
+  {
+   "date": "02-09",
+   "key": "s-02-09",
+   "title": "St. Cyril of Alexandria, Bishop, Confessor, and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/02-09"
+  },
+  {
+   "date": "02-09",
+   "key": "s-02-09o",
+   "title": "St. Apollonia, Virgin and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/02-09o"
+  },
+  {
+   "date": "02-10",
+   "key": "s-02-10",
+   "title": "St. Scholastica, Virgin",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/02-10"
+  },
+  {
+   "date": "02-11",
+   "key": "s-02-11",
+   "title": "The Apparition of the Immaculate Virgin Mary at Lourdes",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/02-11"
+  },
+  {
+   "date": "02-12",
+   "key": "s-02-12",
+   "title": "Seven Holy Founders of the Order of the Servants of the Blessed Virgin Mary",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/02-12"
+  },
+  {
+   "date": "02-14",
+   "key": "s-02-14",
+   "title": "St. Valentine, Priest and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/02-14"
+  },
+  {
+   "date": "02-15",
+   "key": "s-02-15",
+   "title": "Sts. Faustinus and Jovita, Martyrs",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/02-15"
+  },
+  {
+   "date": "02-18",
+   "key": "s-02-18",
+   "title": "St. Simeon, Bishop and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/02-18"
+  },
+  {
+   "date": "02-23",
+   "key": "s-02-23r",
+   "title": "St. Peter Damian, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/02-23r"
+  },
+  {
+   "date": "02-27",
+   "key": "s-02-27",
+   "title": "St. Gabriel of the Sorrowful Virgin, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/02-27",
+   "leap_date": "02-28"
+  },
+  {
+   "date": "03-04",
+   "key": "s-03-04",
+   "title": "St. Casimir, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/03-04"
+  },
+  {
+   "date": "03-04",
+   "key": "s-03-04cc",
+   "title": "St. Lucius, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/03-04cc"
+  },
+  {
+   "date": "03-06",
+   "key": "s-03-06",
+   "title": "Sts. Perpetua and Felicity, Martyrs",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/03-06"
+  },
+  {
+   "date": "03-07",
+   "key": "s-03-07",
+   "title": "St. Thomas Aquinas, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/03-07"
+  },
+  {
+   "date": "03-08",
+   "key": "s-03-08",
+   "title": "St. John of God, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/03-08"
+  },
+  {
+   "date": "03-09",
+   "key": "s-03-09",
+   "title": "St. Frances of Rome, Widow",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/03-09"
+  },
+  {
+   "date": "03-10",
+   "key": "s-03-10",
+   "title": "Forty Holy Martyrs",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/03-10"
+  },
+  {
+   "date": "03-12",
+   "key": "s-03-12",
+   "title": "St. Gregory the Great, Pope, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/03-12"
+  },
+  {
+   "date": "03-17",
+   "key": "s-03-17",
+   "title": "St. Patrick, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/03-17"
+  },
+  {
+   "date": "03-18",
+   "key": "s-03-18",
+   "title": "St. Cyril of Jerusalem, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/03-18"
+  },
+  {
+   "date": "03-21",
+   "key": "s-03-21",
+   "title": "St. Benedict, Abbot",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/03-21"
+  },
+  {
+   "date": "03-24",
+   "key": "s-03-24",
+   "title": "St. Gabriel the Archangel",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/03-24"
+  },
+  {
+   "date": "03-27",
+   "key": "s-03-27",
+   "title": "St. John Damascene, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/03-27"
+  },
+  {
+   "date": "03-28",
+   "key": "s-03-28",
+   "title": "St. John of Capistrano, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/03-28"
+  },
+  {
+   "date": "04-02",
+   "key": "s-04-02",
+   "title": "St. Francis of Paula, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/04-02"
+  },
+  {
+   "date": "04-04",
+   "key": "s-04-04",
+   "title": "St. Isidore of Seville, Bishop, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/04-04"
+  },
+  {
+   "date": "04-05",
+   "key": "s-04-05",
+   "title": "St. Vincent Ferrer, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/04-05"
+  },
+  {
+   "date": "04-11",
+   "key": "s-04-11",
+   "title": "St. Leo the Great, Pope, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/04-11"
+  },
+  {
+   "date": "04-13",
+   "key": "s-04-13",
+   "title": "St. Hermenegild, Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/04-13"
+  },
+  {
+   "date": "04-14",
+   "key": "s-04-14",
+   "title": "St. Justini Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/04-14"
+  },
+  {
+   "date": "04-14",
+   "key": "s-04-14t",
+   "title": "Sts. Tiburtius, Valerian et Maximus, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/04-14t"
+  },
+  {
+   "date": "04-17",
+   "key": "s-04-17",
+   "title": "St. Anicetus, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/04-17"
+  },
+  {
+   "date": "04-21",
+   "key": "s-04-21",
+   "title": "St. Anselm, Bishop, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/04-21"
+  },
+  {
+   "date": "04-22",
+   "key": "s-04-22",
+   "title": "Sts. Soter and Caius, Popes and Martyrs",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/04-22"
+  },
+  {
+   "date": "04-23",
+   "key": "s-04-23",
+   "title": "St. George, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/04-23"
+  },
+  {
+   "date": "04-24",
+   "key": "s-04-24",
+   "title": "St. Fidelis of Sigmaringen, Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/04-24"
+  },
+  {
+   "date": "04-26",
+   "key": "s-04-26",
+   "title": "Sts. Cletus and Marcellinus, Popes and Martyrs",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/04-26"
+  },
+  {
+   "date": "04-27",
+   "key": "s-04-27",
+   "title": "St. Peter Canisius, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/04-27"
+  },
+  {
+   "date": "04-28",
+   "key": "s-04-28",
+   "title": "St. Paul of the Cross, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/04-28"
+  },
+  {
+   "date": "04-29",
+   "key": "s-04-29",
+   "title": "St. Peter the Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/04-29"
+  },
+  {
+   "date": "04-30",
+   "key": "s-04-30",
+   "title": "St. Catherine of Siena, Virgin",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/04-30"
+  },
+  {
+   "date": "05-02",
+   "key": "s-05-02",
+   "title": "St. Athanasius, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-02"
+  },
+  {
+   "date": "05-03",
+   "key": "s-05-03r",
+   "title": "Sts. Alexander and Companions, Martyrs",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/05-03r"
+  },
+  {
+   "date": "05-04",
+   "key": "s-05-04",
+   "title": "St. Monica, Widow",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-04"
+  },
+  {
+   "date": "05-05",
+   "key": "s-05-05",
+   "title": "St. Pius V, Pope and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-05"
+  },
+  {
+   "date": "05-07",
+   "key": "s-05-07",
+   "title": "St. Stanislaus, Bishop and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/05-07"
+  },
+  {
+   "date": "05-09",
+   "key": "s-05-09",
+   "title": "St. Gregory Nazianzen, Bishop, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-09"
+  },
+  {
+   "date": "05-10",
+   "key": "s-05-10",
+   "title": "St. Antoninus, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-10"
+  },
+  {
+   "date": "05-10",
+   "key": "s-05-10o",
+   "title": "Sts. Gordian and Epimachus, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/05-10o"
+  },
+  {
+   "date": "05-12",
+   "key": "s-05-12",
+   "title": "Sts. Nereus, Achilleus and Domitilla the Virgin and Pancras, Martyrs",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/05-12"
+  },
+  {
+   "date": "05-13",
+   "key": "s-05-13",
+   "title": "St. Robert Bellarmine, Bishop, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-13"
+  },
+  {
+   "date": "05-14",
+   "key": "s-05-14",
+   "title": "St. Boniface, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/05-14"
+  },
+  {
+   "date": "05-15",
+   "key": "s-05-15",
+   "title": "St. John Baptist de la Salle, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-15"
+  },
+  {
+   "date": "05-16",
+   "key": "s-05-16",
+   "title": "St. Ubald, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-16"
+  },
+  {
+   "date": "05-17",
+   "key": "s-05-17",
+   "title": "St. Pascal Baylon Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-17"
+  },
+  {
+   "date": "05-18",
+   "key": "s-05-18",
+   "title": "St. Venantius, Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/05-18"
+  },
+  {
+   "date": "05-19",
+   "key": "s-05-19",
+   "title": "St. Peter Celestine, Pope and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-19"
+  },
+  {
+   "date": "05-19",
+   "key": "s-05-19o",
+   "title": "St. Pudentiana, Virgin",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/05-19o"
+  },
+  {
+   "date": "05-20",
+   "key": "s-05-20",
+   "title": "St. Bernardine of Siena, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-20"
+  },
+  {
+   "date": "05-25",
+   "key": "s-05-25",
+   "title": "St. Gregory VII, Pope and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-25"
+  },
+  {
+   "date": "05-25",
+   "key": "s-05-25o",
+   "title": "St. Urban, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/05-25o"
+  },
+  {
+   "date": "05-26",
+   "key": "s-05-26",
+   "title": "St. Philip Neri, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-26"
+  },
+  {
+   "date": "05-26",
+   "key": "s-05-26o",
+   "title": "St. Eleutherius, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/05-26o"
+  },
+  {
+   "date": "05-27",
+   "key": "s-05-27",
+   "title": "St. Bede the Venerable, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-27"
+  },
+  {
+   "date": "05-27",
+   "key": "s-05-27o",
+   "title": "St. John I, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/05-27o"
+  },
+  {
+   "date": "05-28",
+   "key": "s-05-28",
+   "title": "St. Augustine of Canterbury, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-28"
+  },
+  {
+   "date": "05-29",
+   "key": "s-05-29",
+   "title": "St. Mary Magdalene de Pazzi, Virgin",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/05-29"
+  },
+  {
+   "date": "05-30",
+   "key": "s-05-30",
+   "title": "St. Felix, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/05-30"
+  },
+  {
+   "date": "05-31",
+   "key": "s-05-31o",
+   "title": "St. Petronilla, Virgin",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/05-31o"
+  },
+  {
+   "date": "06-01",
+   "key": "s-06-01",
+   "title": "St. Angela Merici, Virgin",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/06-01"
+  },
+  {
+   "date": "06-02",
+   "key": "s-06-02",
+   "title": "Sts. Marcellinus, Peter, and Erasmus, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/06-02"
+  },
+  {
+   "date": "06-04",
+   "key": "s-06-04",
+   "title": "St. Francis Caracciolo, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/06-04"
+  },
+  {
+   "date": "06-05",
+   "key": "s-06-05",
+   "title": "St. Boniface, Bishop and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/06-05"
+  },
+  {
+   "date": "06-06",
+   "key": "s-06-06",
+   "title": "St. Norbert, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/06-06"
+  },
+  {
+   "date": "06-09",
+   "key": "s-06-09",
+   "title": "Sts. Primus and Felician, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/06-09"
+  },
+  {
+   "date": "06-10",
+   "key": "s-06-10",
+   "title": "St. Margaret, Queen and Widow",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/06-10"
+  },
+  {
+   "date": "06-11",
+   "key": "s-06-11",
+   "title": "St. Barnabas the Apostle",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/06-11"
+  },
+  {
+   "date": "06-12",
+   "key": "s-06-12",
+   "title": "St. John of St. Facundus, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/06-12"
+  },
+  {
+   "date": "06-12",
+   "key": "s-06-12o",
+   "title": "Sts. Basilides, Cyrinus, Nabor and Nazarius, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/06-12o"
+  },
+  {
+   "date": "06-13",
+   "key": "s-06-13",
+   "title": "St. Anthony of Padua, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/06-13"
+  },
+  {
+   "date": "06-14",
+   "key": "s-06-14",
+   "title": "St. Basil the Great, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/06-14"
+  },
+  {
+   "date": "06-15",
+   "key": "s-06-15",
+   "title": "Sts. Vitus, Modestus and Crescentia, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/06-15"
+  },
+  {
+   "date": "06-17",
+   "key": "s-06-17r",
+   "title": "St. Gregory Barbarigo, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/06-17r"
+  },
+  {
+   "date": "06-18",
+   "key": "s-06-18",
+   "title": "St. Ephraem of Syria, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/06-18"
+  },
+  {
+   "date": "06-18",
+   "key": "s-06-18t",
+   "title": "Sts. Mark and Marcellian, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/06-18t"
+  },
+  {
+   "date": "06-19",
+   "key": "s-06-19",
+   "title": "St. Juliana Falconeri, Virgin",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/06-19"
+  },
+  {
+   "date": "06-19",
+   "key": "s-06-19o",
+   "title": "Sts. Gervase and Protase, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/06-19o"
+  },
+  {
+   "date": "06-20",
+   "key": "s-06-20",
+   "title": "St. Silverius, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/06-20"
+  },
+  {
+   "date": "06-21",
+   "key": "s-06-21",
+   "title": "St. Aloysius Gonzaga, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/06-21"
+  },
+  {
+   "date": "06-22",
+   "key": "s-06-22",
+   "title": "St. Paulinus of Nola, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/06-22"
+  },
+  {
+   "date": "06-25",
+   "key": "s-06-25",
+   "title": "St. William, Abbot",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/06-25"
+  },
+  {
+   "date": "06-26",
+   "key": "s-06-26",
+   "title": "Sts. John and Paul, Martyrs",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/06-26"
+  },
+  {
+   "date": "06-30",
+   "key": "s-06-30",
+   "title": "Commemoration of St. Paul the Apostle",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/06-30"
+  },
+  {
+   "date": "07-02",
+   "key": "s-07-02cc",
+   "title": "Sts. Processus et Martinian, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/07-02cc"
+  },
+  {
+   "date": "07-03",
+   "key": "s-07-03r",
+   "title": "St. Irenaeus, Bishop and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/07-03r"
+  },
+  {
+   "date": "07-05",
+   "key": "s-07-05",
+   "title": "St. Anthony Mary Zaccaria, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/07-05"
+  },
+  {
+   "date": "07-07",
+   "key": "s-07-07",
+   "title": "Sts. Cyril and Methodius, Bishops and Confessors",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/07-07"
+  },
+  {
+   "date": "07-08",
+   "key": "s-07-08",
+   "title": "St. Elizabeth of Portugal, Queen and Widow",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/07-08"
+  },
+  {
+   "date": "07-10",
+   "key": "s-07-10",
+   "title": "Seven Brothers, Martyrs, and Sts. Rufina and Secunda, Virgins and Martyrs",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/07-10"
+  },
+  {
+   "date": "07-11",
+   "key": "s-07-11",
+   "title": "St. Pius I, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/07-11"
+  },
+  {
+   "date": "07-12",
+   "key": "s-07-12",
+   "title": "St. John Gualbert, Abbot",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/07-12"
+  },
+  {
+   "date": "07-12",
+   "key": "s-07-12o",
+   "title": "Sts. Nabor and Felix Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/07-12o"
+  },
+  {
+   "date": "07-14",
+   "key": "s-07-14",
+   "title": "St. Bonaventure, Bishop, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/07-14"
+  },
+  {
+   "date": "07-15",
+   "key": "s-07-15",
+   "title": "St. Henry the Emperor, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/07-15"
+  },
+  {
+   "date": "07-16",
+   "key": "s-07-16",
+   "title": "Our Lady of Mount Carmel",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/07-16"
+  },
+  {
+   "date": "07-17",
+   "key": "s-07-17",
+   "title": "St. Alexis, Confessor",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/07-17"
+  },
+  {
+   "date": "07-18",
+   "key": "s-07-18",
+   "title": "St. Camillus de Lellis, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/07-18"
+  },
+  {
+   "date": "07-18",
+   "key": "s-07-18o",
+   "title": "St. Symphorosa with her Seven Sons, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/07-18o"
+  },
+  {
+   "date": "07-19",
+   "key": "s-07-19",
+   "title": "St. Vincent de Paul, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/07-19"
+  },
+  {
+   "date": "07-20",
+   "key": "s-07-20",
+   "title": "St. Jerome Emiliani, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/07-20"
+  },
+  {
+   "date": "07-20",
+   "key": "s-07-20o",
+   "title": "St. Margarita, Virgin and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/07-20o"
+  },
+  {
+   "date": "07-21",
+   "key": "s-07-21r",
+   "title": "St. Lawrence of Brindisi, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/07-21r"
+  },
+  {
+   "date": "07-21",
+   "key": "s-07-21",
+   "title": "St. Praxedes, Virgin",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/07-21"
+  },
+  {
+   "date": "07-22",
+   "key": "s-07-22",
+   "title": "St. Mary Magdalene, Penitent",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/07-22"
+  },
+  {
+   "date": "07-23",
+   "key": "s-07-23",
+   "title": "St. Apollinaris, Bishop and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/07-23"
+  },
+  {
+   "date": "07-23",
+   "key": "s-07-23cc",
+   "title": "St. Liborius, Bishop and Confessor",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/07-23cc"
+  },
+  {
+   "date": "07-24",
+   "key": "s-07-24r",
+   "title": "St. Christina, Virgin and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/07-24r"
+  },
+  {
+   "date": "07-25",
+   "key": "s-07-25cc",
+   "title": "St. Christopher, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/07-25cc"
+  },
+  {
+   "date": "07-27",
+   "key": "s-07-27",
+   "title": "St. Pantaleon Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/07-27"
+  },
+  {
+   "date": "07-28",
+   "key": "s-07-28",
+   "title": "Sts. Nazarius and Celsus, Martyr, Pope Victor I, Martyr, and Pope Innocent I, Confessor",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/07-28"
+  },
+  {
+   "date": "07-29",
+   "key": "s-07-29",
+   "title": "St. Martha, Virgin",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/07-29"
+  },
+  {
+   "date": "07-29",
+   "key": "s-07-29cc",
+   "title": "Sts. Felix, Simplicius, Faustinus and Beatrix, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/07-29cc"
+  },
+  {
+   "date": "07-30",
+   "key": "s-07-30",
+   "title": "St. Abdon and Sennen, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/07-30"
+  },
+  {
+   "date": "07-31",
+   "key": "s-07-31",
+   "title": "St. Ignatius of Loyola, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/07-31"
+  },
+  {
+   "date": "08-01",
+   "key": "s-08-01r",
+   "title": "The Holy Maccabean Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-01r"
+  },
+  {
+   "date": "08-02",
+   "key": "s-08-02",
+   "title": "St. Alphonsus Liguori, Bishop, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-02"
+  },
+  {
+   "date": "08-02",
+   "key": "s-08-02o",
+   "title": "St. Stephen Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-02o"
+  },
+  {
+   "date": "08-04",
+   "key": "s-08-04",
+   "title": "St. Dominic the Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-04"
+  },
+  {
+   "date": "08-05",
+   "key": "s-08-05",
+   "title": "The Dedication of the Basilica of St. Mary of the Snows",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-05"
+  },
+  {
+   "date": "08-06",
+   "key": "s-08-06cc",
+   "title": "St. Xystus II Pope, Felicissimus and Agapitus, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-06cc"
+  },
+  {
+   "date": "08-07",
+   "key": "s-08-07",
+   "title": "St. Cajetan, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-07"
+  },
+  {
+   "date": "08-07",
+   "key": "s-08-07o",
+   "title": "St. Donatus, Bishop and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-07o"
+  },
+  {
+   "date": "08-08",
+   "key": "s-08-09",
+   "title": "St. Jean-Marie Vianney, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-09"
+  },
+  {
+   "date": "08-08",
+   "key": "s-08-08",
+   "title": "Sts. Cyriacus, Largus and Smaragdus, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-08"
+  },
+  {
+   "date": "08-09",
+   "key": "s-08-09t",
+   "title": "Vigil of St. Lawrence, Martyr",
+   "class": 3,
+   "colour": "violet",
+   "ref": "Sancti/08-09t",
+   "vigil": true
+  },
+  {
+   "date": "08-09",
+   "key": "s-08-09cc",
+   "title": "St. Romanus, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-09cc"
+  },
+  {
+   "date": "08-11",
+   "key": "s-08-11",
+   "title": "Sts. Tiburtius and Susanna, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-11"
+  },
+  {
+   "date": "08-12",
+   "key": "s-08-12",
+   "title": "St. Clare, Virgin",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-12"
+  },
+  {
+   "date": "08-13",
+   "key": "s-08-13",
+   "title": "Sts. Hippolytus and Cassian, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-13"
+  },
+  {
+   "date": "08-14",
+   "key": "s-08-14cc",
+   "title": "St. Eusebius, Confessor",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/08-14cc"
+  },
+  {
+   "date": "08-17",
+   "key": "s-08-17",
+   "title": "St. Hyacinth, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-17"
+  },
+  {
+   "date": "08-18",
+   "key": "s-08-18r",
+   "title": "St. Agapitus, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-18r"
+  },
+  {
+   "date": "08-19",
+   "key": "s-08-19",
+   "title": "St. John Eudes, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-19"
+  },
+  {
+   "date": "08-20",
+   "key": "s-08-20",
+   "title": "St. Bernard of Clairvaux, Abbot and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-20"
+  },
+  {
+   "date": "08-21",
+   "key": "s-08-21",
+   "title": "St. Jeanne-Françoise Frémiot de Chantal, Widow",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-21"
+  },
+  {
+   "date": "08-22",
+   "key": "s-08-22cc",
+   "title": "Sts. Timothy, Hippolytus and Symphorianus, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-22cc"
+  },
+  {
+   "date": "08-23",
+   "key": "s-08-23",
+   "title": "St. Philip Benizi, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-23"
+  },
+  {
+   "date": "08-25",
+   "key": "s-08-25",
+   "title": "St. Louis, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-25"
+  },
+  {
+   "date": "08-26",
+   "key": "s-08-26",
+   "title": "St. Zephyrinus, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-26"
+  },
+  {
+   "date": "08-27",
+   "key": "s-08-27",
+   "title": "St. Joseph Calasanz, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-27"
+  },
+  {
+   "date": "08-28",
+   "key": "s-08-28",
+   "title": "St. Augustine of Hippo, Bishop, Confessor, and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-28"
+  },
+  {
+   "date": "08-28",
+   "key": "s-08-28cc",
+   "title": "St. Hermes, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-28cc"
+  },
+  {
+   "date": "08-29",
+   "key": "s-08-29",
+   "title": "Beheading of St. John the Baptist",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/08-29"
+  },
+  {
+   "date": "08-29",
+   "key": "s-08-29cc",
+   "title": "St. Sabina, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-29cc"
+  },
+  {
+   "date": "08-30",
+   "key": "s-08-30",
+   "title": "St. Rose of Lima, Virgin",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-30"
+  },
+  {
+   "date": "08-30",
+   "key": "s-08-30o",
+   "title": "St. Felix and Adauctus, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/08-30o"
+  },
+  {
+   "date": "08-31",
+   "key": "s-08-31",
+   "title": "St. Raymond Nonnatus, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/08-31"
+  },
+  {
+   "date": "09-01",
+   "key": "s-09-01",
+   "title": "St. Giles, Abbot",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/09-01"
+  },
+  {
+   "date": "09-01",
+   "key": "s-09-01cc",
+   "title": "Twelve Holy Brothers, Martyrs",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/09-01cc"
+  },
+  {
+   "date": "09-02",
+   "key": "s-09-02",
+   "title": "St. Stephen, King of Hungary, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/09-02"
+  },
+  {
+   "date": "09-03",
+   "key": "s-09-03",
+   "title": "St. Pius X, Pope and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/09-03"
+  },
+  {
+   "date": "09-05",
+   "key": "s-09-05",
+   "title": "St. Lawrence Justinian, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/09-05"
+  },
+  {
+   "date": "09-08",
+   "key": "s-09-08cc",
+   "title": "St. Adrian, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/09-08cc"
+  },
+  {
+   "date": "09-09",
+   "key": "s-09-09",
+   "title": "St. Gorgonius, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/09-09"
+  },
+  {
+   "date": "09-10",
+   "key": "s-09-10",
+   "title": "St. Nicholas of Tolentino Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/09-10"
+  },
+  {
+   "date": "09-11",
+   "key": "s-09-11",
+   "title": "Sts. Protus and Hyacinth Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/09-11"
+  },
+  {
+   "date": "09-12",
+   "key": "s-09-12",
+   "title": "The Most Holy Name of Mary",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/09-12"
+  },
+  {
+   "date": "09-15",
+   "key": "s-09-15cc",
+   "title": "St. Nicomedes, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/09-15cc"
+  },
+  {
+   "date": "09-16",
+   "key": "s-09-16",
+   "title": "Sts. Cornelius, Pope and Cyprian, Bishop, Martyrs",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/09-16"
+  },
+  {
+   "date": "09-16",
+   "key": "s-09-16cc",
+   "title": "Sts. Euphemia, Lucy and Geminian, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/09-16cc"
+  },
+  {
+   "date": "09-17",
+   "key": "s-09-17",
+   "title": "Impression of the Stigmata of St. Francis",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/09-17"
+  },
+  {
+   "date": "09-18",
+   "key": "s-09-18",
+   "title": "St. Joseph of Cupertino Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/09-18"
+  },
+  {
+   "date": "09-19",
+   "key": "s-09-19",
+   "title": "St. Januarius, Bishop and Companions, Martyrs",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/09-19"
+  },
+  {
+   "date": "09-20",
+   "key": "s-09-20",
+   "title": "St. Eustachius and Companions, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/09-20"
+  },
+  {
+   "date": "09-22",
+   "key": "s-09-22",
+   "title": "St. Thomas of Villanova, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/09-22"
+  },
+  {
+   "date": "09-22",
+   "key": "s-09-22o",
+   "title": "Sts. Maurice and companions, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/09-22o"
+  },
+  {
+   "date": "09-23",
+   "key": "s-09-23",
+   "title": "St. Linus, Pope and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/09-23"
+  },
+  {
+   "date": "09-23",
+   "key": "s-09-23cc",
+   "title": "St. Thecla, Virgin & Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/09-23cc"
+  },
+  {
+   "date": "09-24",
+   "key": "s-09-24",
+   "title": "Our Lady of Ransom",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/09-24"
+  },
+  {
+   "date": "09-26",
+   "key": "s-09-26",
+   "title": "Sts. Cyprian and Justina, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/09-26"
+  },
+  {
+   "date": "09-27",
+   "key": "s-09-27",
+   "title": "Sts. Cosmas and Damian, Martyrs",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/09-27"
+  },
+  {
+   "date": "09-28",
+   "key": "s-09-28",
+   "title": "St. Wenceslaus, Duke and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/09-28"
+  },
+  {
+   "date": "09-30",
+   "key": "s-09-30",
+   "title": "St. Jerome, Priest, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/09-30"
+  },
+  {
+   "date": "10-01",
+   "key": "s-10-01",
+   "title": "St. Remigius, Bishop and Confessor",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/10-01"
+  },
+  {
+   "date": "10-02",
+   "key": "s-10-02",
+   "title": "Guardian Angels",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-02"
+  },
+  {
+   "date": "10-03",
+   "key": "s-10-03",
+   "title": "St. Thérèse of the Child Jesus, Virgin",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-03"
+  },
+  {
+   "date": "10-04",
+   "key": "s-10-04",
+   "title": "St. Francis of Assisi, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-04"
+  },
+  {
+   "date": "10-05",
+   "key": "s-10-05",
+   "title": "Sts. Placidus and Companions Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/10-05"
+  },
+  {
+   "date": "10-06",
+   "key": "s-10-06",
+   "title": "St. Bruno, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-06"
+  },
+  {
+   "date": "10-07",
+   "key": "s-10-07t",
+   "title": "St. Mark, Pope and Confessor",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/10-07t"
+  },
+  {
+   "date": "10-08",
+   "key": "s-10-08",
+   "title": "St. Birgitta, Widow",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-08"
+  },
+  {
+   "date": "10-08",
+   "key": "s-10-07cc",
+   "title": "Sts. Sergius, Bacchus, Marcellus and Apuleius, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/10-07cc"
+  },
+  {
+   "date": "10-09",
+   "key": "s-10-09",
+   "title": "St. John Leonard, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-09"
+  },
+  {
+   "date": "10-09",
+   "key": "s-10-09t",
+   "title": "Sts. Denis, Bishop, Rusticus et Eleutherius, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/10-09t"
+  },
+  {
+   "date": "10-10",
+   "key": "s-10-10",
+   "title": "St. Francis Borgia, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-10"
+  },
+  {
+   "date": "10-13",
+   "key": "s-10-13",
+   "title": "St. Edward the Confessor, King",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-13"
+  },
+  {
+   "date": "10-14",
+   "key": "s-10-14",
+   "title": "St. Callistus, Pope and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/10-14"
+  },
+  {
+   "date": "10-15",
+   "key": "s-10-15",
+   "title": "St. Teresa of Avila, Virgin",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-15"
+  },
+  {
+   "date": "10-16",
+   "key": "s-10-16",
+   "title": "St. Hedwig, Widow",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-16"
+  },
+  {
+   "date": "10-17",
+   "key": "s-10-17",
+   "title": "St. Marguerite-Marie Alacoque, Virgin",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-17"
+  },
+  {
+   "date": "10-19",
+   "key": "s-10-19",
+   "title": "St. Peter of Alcantara, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-19"
+  },
+  {
+   "date": "10-20",
+   "key": "s-10-20",
+   "title": "St. John Cantius, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-20"
+  },
+  {
+   "date": "10-21",
+   "key": "s-10-21",
+   "title": "St. Hilarion, Abbot",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/10-21"
+  },
+  {
+   "date": "10-21",
+   "key": "s-10-21cc",
+   "title": "Sts. Ursula and Companions, Virg. and Mart.",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/10-21cc"
+  },
+  {
+   "date": "10-23",
+   "key": "s-10-23r",
+   "title": "St. Anthony Mary Claret, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-23r"
+  },
+  {
+   "date": "10-24",
+   "key": "s-10-24",
+   "title": "St. Raphael the Archangel",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/10-24"
+  },
+  {
+   "date": "10-25",
+   "key": "s-10-25",
+   "title": "Sts. Chrysanthus and Daria, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/10-25"
+  },
+  {
+   "date": "10-26",
+   "key": "s-10-26",
+   "title": "St. Evaristus, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/10-26"
+  },
+  {
+   "date": "11-04",
+   "key": "s-11-04",
+   "title": "St. Charles Borromeo, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/11-04"
+  },
+  {
+   "date": "11-04",
+   "key": "s-11-04cc",
+   "title": "Sts. Vitalis and Agricola, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/11-04cc"
+  },
+  {
+   "date": "11-08",
+   "key": "s-11-08r",
+   "title": "Four Crowned Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/11-08r"
+  },
+  {
+   "date": "11-09",
+   "key": "s-11-09cc",
+   "title": "St. Theodore, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/11-09cc"
+  },
+  {
+   "date": "11-10",
+   "key": "s-11-10",
+   "title": "St. Andrew Avellino Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/11-10"
+  },
+  {
+   "date": "11-10",
+   "key": "s-11-10o",
+   "title": "Sts. Tryphon, Respicius, et Nympha, Martyrs",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/11-10o"
+  },
+  {
+   "date": "11-11",
+   "key": "s-11-11",
+   "title": "St. Martin, Bishop of Tours, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/11-11"
+  },
+  {
+   "date": "11-11",
+   "key": "s-11-11cc",
+   "title": "St. Menna, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/11-11cc"
+  },
+  {
+   "date": "11-12",
+   "key": "s-11-12",
+   "title": "St. Martin I, Pope and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/11-12"
+  },
+  {
+   "date": "11-13",
+   "key": "s-11-13",
+   "title": "St. Didacus, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/11-13"
+  },
+  {
+   "date": "11-14",
+   "key": "s-11-14",
+   "title": "St. Josaphat, Bishop and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/11-14"
+  },
+  {
+   "date": "11-15",
+   "key": "s-11-15",
+   "title": "St. Albert the Great, Bishop, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/11-15"
+  },
+  {
+   "date": "11-16",
+   "key": "s-11-16",
+   "title": "St. Gertrude, Virgin",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/11-16"
+  },
+  {
+   "date": "11-17",
+   "key": "s-11-17",
+   "title": "St. Gregory the Wonderworker, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/11-17"
+  },
+  {
+   "date": "11-18",
+   "key": "s-11-18r",
+   "title": "The Dedication of the Basilicas of Sts. Peter and Paul",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/11-18r"
+  },
+  {
+   "date": "11-19",
+   "key": "s-11-19",
+   "title": "St. Elizabeth, Widow",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/11-19"
+  },
+  {
+   "date": "11-19",
+   "key": "s-11-19o",
+   "title": "St. Pontianus, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/11-19o"
+  },
+  {
+   "date": "11-20",
+   "key": "s-11-20",
+   "title": "St. Felix de Valois, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/11-20"
+  },
+  {
+   "date": "11-21",
+   "key": "s-11-21",
+   "title": "The Presentation of the Blessed Virgin Mary",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/11-21"
+  },
+  {
+   "date": "11-22",
+   "key": "s-11-22",
+   "title": "St. Cecilia, Virgin and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/11-22"
+  },
+  {
+   "date": "11-23",
+   "key": "s-11-23",
+   "title": "St. Clement, Pope and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/11-23"
+  },
+  {
+   "date": "11-23",
+   "key": "s-11-23cc",
+   "title": "St. Felicity, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/11-23cc"
+  },
+  {
+   "date": "11-24",
+   "key": "s-11-24",
+   "title": "St. John of the Cross, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/11-24"
+  },
+  {
+   "date": "11-24",
+   "key": "s-11-24o",
+   "title": "St. Chrysogonus, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/11-24o"
+  },
+  {
+   "date": "11-25",
+   "key": "s-11-25",
+   "title": "St. Catharine of Alexandria, Virgin and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/11-25"
+  },
+  {
+   "date": "11-26",
+   "key": "s-11-26",
+   "title": "St. Sylvester, Abbot",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/11-26"
+  },
+  {
+   "date": "11-26",
+   "key": "s-11-26t",
+   "title": "St. Peter of Alexandria, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/11-26t"
+  },
+  {
+   "date": "11-29",
+   "key": "s-11-29r",
+   "title": "St. Saturninus, Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/11-29r"
+  },
+  {
+   "date": "12-02",
+   "key": "s-12-02",
+   "title": "St. Bibiana, Virgin and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/12-02"
+  },
+  {
+   "date": "12-03",
+   "key": "s-12-03",
+   "title": "St. Francis Xavier, Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/12-03"
+  },
+  {
+   "date": "12-04",
+   "key": "s-12-04",
+   "title": "St. Peter Chrysologus, Bishop, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/12-04"
+  },
+  {
+   "date": "12-04",
+   "key": "s-12-04o",
+   "title": "St. Barbara, Virgin and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/12-04o"
+  },
+  {
+   "date": "12-05",
+   "key": "s-12-05",
+   "title": "St. Sabbas, Abbot",
+   "class": 4,
+   "colour": "white",
+   "ref": "Sancti/12-05"
+  },
+  {
+   "date": "12-06",
+   "key": "s-12-06",
+   "title": "St. Nicholas, Bishop and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/12-06"
+  },
+  {
+   "date": "12-07",
+   "key": "s-12-07",
+   "title": "St. Ambrose, Bishop, Confessor and Doctor of the Church",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/12-07"
+  },
+  {
+   "date": "12-10",
+   "key": "s-12-10o",
+   "title": "St. Melchiades, Pope and Martyr",
+   "class": 4,
+   "colour": "red",
+   "ref": "Sancti/12-10o"
+  },
+  {
+   "date": "12-11",
+   "key": "s-12-11",
+   "title": "St. Damasus, Pope and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/12-11"
+  },
+  {
+   "date": "12-13",
+   "key": "s-12-13r",
+   "title": "St. Lucy, Virgin and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/12-13r"
+  },
+  {
+   "date": "12-16",
+   "key": "s-12-16",
+   "title": "St. Eusebius, Bishop and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/12-16"
+  },
+  {
+   "date": "12-29",
+   "key": "s-12-29r",
+   "title": "St. Thomas of Canterbury, Bishop and Martyr",
+   "class": 3,
+   "colour": "red",
+   "ref": "Sancti/12-29r"
+  },
+  {
+   "date": "12-31",
+   "key": "s-12-31r",
+   "title": "St. Sylvester, Pope and Confessor",
+   "class": 3,
+   "colour": "white",
+   "ref": "Sancti/12-31r"
+  }
+ ],
+ "sanctoral_source": {
+  "source": "github.com/DivinumOfficium/divinum-officium",
+  "licence": "MIT",
+  "commit": "7cc91932ee69d4d4bf8087cb19210705eaea6fdf",
+  "version": "Rubrics 1960 - 1960"
+ },
  "sermons": {
   "dayKey:annunciation": [
    {
@@ -853,6 +3127,12 @@
     "title": "Annunciation Sermon III",
     "author": "Guerric of Igny",
     "url": "sermons/guerric-annunciation-03.html"
+   },
+   {
+    "id": "aelred-annunciation-08",
+    "title": "On the Annunciation of the Blessed Virgin Mary",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-annunciation-08.html"
    }
   ],
   "dayKey:viri-galilaei": [
@@ -867,6 +3147,12 @@
     "title": "On the Ascension: Heavenly Glory and Christian Suffering",
     "author": "Louis Bourdaloue",
     "url": "sermons/bourdaloue-mysteres-ascension.html"
+   },
+   {
+    "id": "aelred-ascension-13",
+    "title": "On the Ascension of the Lord",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-ascension-13.html"
    }
   ],
   "dayKey:assumption": [
@@ -899,6 +3185,18 @@
     "title": "On the Fitness of the Glories of Mary",
     "author": "John Henry Newman",
     "url": "sermons/newman-mixed-18.html"
+   },
+   {
+    "id": "aelred-assumption-17",
+    "title": "On the Assumption of Saint Mary I",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-assumption-17.html"
+   },
+   {
+    "id": "aelred-assumption-18",
+    "title": "On the Assumption of Saint Mary II",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-assumption-18.html"
    }
   ],
   "dayKey:spiritus-domini": [
@@ -957,6 +3255,12 @@
     "title": "The Salvation of the Hearer the Motive of the Preacher",
     "author": "John Henry Newman",
     "url": "sermons/newman-mixed-01.html"
+   },
+   {
+    "id": "aelred-purification-04",
+    "title": "On the Purification of Saint Mary",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-purification-04.html"
    }
   ],
   "seasonKey:season-advent": [
@@ -989,6 +3293,18 @@
     "title": "Advent Sermon V: How to Make Progress in Preparing the Way for the Lord",
     "author": "Guerric of Igny",
     "url": "sermons/guerric-advent-05.html"
+   },
+   {
+    "id": "bernard-advent-01",
+    "title": "On the Advent of Our Lord and Its Six Circumstances",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-advent-01.html"
+   },
+   {
+    "id": "aelred-advent-01",
+    "title": "On the Advent of the Lord",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-advent-01.html"
    }
   ],
   "dayKey:all-saints": [
@@ -997,6 +3313,24 @@
     "title": "All Saints Sermon",
     "author": "Guerric of Igny",
     "url": "sermons/guerric-all-saints.html"
+   },
+   {
+    "id": "aelred-all-saints-22",
+    "title": "On the Feast of All Saints",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-all-saints-22.html"
+   },
+   {
+    "id": "aelred-all-saints-23",
+    "title": "On the Feast of All Saints II",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-all-saints-23.html"
+   },
+   {
+    "id": "aelred-all-saints-24",
+    "title": "On the Feast of All Saints III",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-all-saints-24.html"
    }
   ],
   "dayKey:ecce-advenit": [
@@ -1029,6 +3363,18 @@
     "title": "On the Epiphany: True and False Wisdom",
     "author": "Louis Bourdaloue",
     "url": "sermons/bourdaloue-mysteres-epiphanie.html"
+   },
+   {
+    "id": "bernard-epiphany-03",
+    "title": "On the Gifts of the Wise Men",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-epiphany-03.html"
+   },
+   {
+    "id": "aelred-epiphany-03",
+    "title": "On the Epiphany of the Lord",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-epiphany-03.html"
    }
   ],
   "seasonKey:season-lent": [
@@ -1109,6 +3455,12 @@
     "title": "Mental Sufferings of Our Lord in His Passion",
     "author": "John Henry Newman",
     "url": "sermons/newman-mixed-16.html"
+   },
+   {
+    "id": "bourdaloue-careme-jugement",
+    "title": "On the Judgment of God",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-jugement.html"
    }
   ],
   "dayKey:puer-natus": [
@@ -1141,6 +3493,18 @@
     "title": "Nativity Sermon V: On God's Wonderful Providence in the Birth of Christ",
     "author": "Guerric of Igny",
     "url": "sermons/guerric-nativity-05.html"
+   },
+   {
+    "id": "bourdaloue-mysteres-nativite",
+    "title": "On the Nativity of Jesus Christ",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-mysteres-nativite.html"
+   },
+   {
+    "id": "aelred-christmas-02",
+    "title": "On the Nativity of the Lord",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-christmas-02.html"
    }
   ],
   "seasonKey:season-christmas": [
@@ -1199,6 +3563,12 @@
     "title": "Nativity of Saint John the Baptist Sermon IV",
     "author": "Guerric of Igny",
     "url": "sermons/guerric-john-baptist-nativity-04.html"
+   },
+   {
+    "id": "aelred-john-baptist-14",
+    "title": "On the Nativity of Saint John the Baptist",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-john-baptist-14.html"
    }
   ],
   "dayKey:nativity-mary": [
@@ -1213,6 +3583,24 @@
     "title": "Nativity of the Blessed Virgin Mary Sermon II",
     "author": "Guerric of Igny",
     "url": "sermons/guerric-mary-nativity-02.html"
+   },
+   {
+    "id": "aelred-nativity-of-mary-19",
+    "title": "On the Nativity of Saint Mary I",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-nativity-of-mary-19.html"
+   },
+   {
+    "id": "aelred-nativity-of-mary-20",
+    "title": "On the Nativity of Saint Mary II",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-nativity-of-mary-20.html"
+   },
+   {
+    "id": "aelred-nativity-of-mary-21",
+    "title": "On the Nativity of Saint Mary III",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-nativity-of-mary-21.html"
    }
   ],
   "dayKey:palm": [
@@ -1239,6 +3627,18 @@
     "title": "Palm Sunday Sermon IV",
     "author": "Guerric of Igny",
     "url": "sermons/guerric-palms-04.html"
+   },
+   {
+    "id": "aelred-palm-sunday-09",
+    "title": "On Palm Sunday I",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-palm-sunday-09.html"
+   },
+   {
+    "id": "aelred-palm-sunday-10",
+    "title": "On Palm Sunday II",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-palm-sunday-10.html"
    }
   ],
   "dayKey:resurrexi": [
@@ -1259,6 +3659,18 @@
     "title": "Resurrection Sermon III",
     "author": "Guerric of Igny",
     "url": "sermons/guerric-resurrection-03.html"
+   },
+   {
+    "id": "aelred-easter-11",
+    "title": "On Easter Day I",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-easter-11.html"
+   },
+   {
+    "id": "aelred-easter-12",
+    "title": "On Easter Day II",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-easter-12.html"
    }
   ],
   "dayKey:peter-paul": [
@@ -1279,6 +3691,126 @@
     "title": "Saints Peter and Paul Sermon III",
     "author": "Guerric of Igny",
     "url": "sermons/guerric-peter-paul-03.html"
+   },
+   {
+    "id": "aelred-peter-and-paul-15",
+    "title": "On the Feast of Saints Peter and Paul I",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-peter-and-paul-15.html"
+   },
+   {
+    "id": "aelred-peter-and-paul-16",
+    "title": "On the Feast of Saints Peter and Paul II",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-peter-and-paul-16.html"
+   }
+  ],
+  "dayKey:epiph-3": [
+   {
+    "id": "bourdaloue-dominicales-foy",
+    "title": "On Faith",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-dominicales-foy.html"
+   },
+   {
+    "id": "liguori-cycle-09",
+    "title": "Dangers to Eternal Salvation",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-09.html"
+   },
+   {
+    "id": "liguori-cycle-11",
+    "title": "On the Death of the Just",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-11.html"
+   },
+   {
+    "id": "liguori-cycle-10",
+    "title": "On the Pains of Hell",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-10.html"
+   },
+   {
+    "id": "liguori-cycle-08",
+    "title": "On the Remorse of the Damned",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-08.html"
+   },
+   {
+    "id": "newman-occasions-03",
+    "title": "Waiting for Christ",
+    "author": "John Henry Newman",
+    "url": "sermons/newman-occasions-03.html"
+   },
+   {
+    "id": "newman-occasions-07",
+    "title": "St. Paul's Characteristic Gift",
+    "author": "John Henry Newman",
+    "url": "sermons/newman-occasions-07.html"
+   }
+  ],
+  "dayKey:pent-5": [
+   {
+    "id": "bourdaloue-dominicales-piete",
+    "title": "On True and False Piety",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-dominicales-piete.html"
+   }
+  ],
+  "dayKey:friday-after-ash-wednesday": [
+   {
+    "id": "bourdaloue-careme-aumone",
+    "title": "On Almsgiving",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-aumone.html"
+   }
+  ],
+  "dayKey:wednesday-in-the-second-week-of-lent": [
+   {
+    "id": "bourdaloue-careme-ambition",
+    "title": "On Ambition",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-ambition.html"
+   }
+  ],
+  "dayKey:thursday-after-ash-wednesday": [
+   {
+    "id": "bourdaloue-careme-communion",
+    "title": "On Communion",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-communion.html"
+   }
+  ],
+  "dayKey:monday-in-the-second-week-of-lent": [
+   {
+    "id": "bourdaloue-careme-impenitence",
+    "title": "On Final Impenitence",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-impenitence.html"
+   }
+  ],
+  "dayKey:thursday-in-the-first-week-of-lent": [
+   {
+    "id": "bourdaloue-careme-priere",
+    "title": "On Prayer",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-priere.html"
+   }
+  ],
+  "dayKey:ember-friday-of-lent": [
+   {
+    "id": "bourdaloue-careme-predestination",
+    "title": "On Predestination: Presumption and Despair",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-predestination.html"
+   }
+  ],
+  "dayKey:ember-wednesday-of-lent": [
+   {
+    "id": "bourdaloue-careme-religion",
+    "title": "On Religion",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-religion.html"
    }
   ],
   "dayKey:lent-1": [
@@ -1327,7 +3859,21 @@
     "url": "sermons/bourdaloue-mysteres-trinite.html"
    }
   ],
+  "dayKey:pent-14": [
+   {
+    "id": "liguori-pentecost-14",
+    "title": "All Ends, and Soon Ends",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-pentecost-14.html"
+   }
+  ],
   "dayKey:holy-family": [
+   {
+    "id": "liguori-cycle-06",
+    "title": "Malice of Mortal Sin",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-06.html"
+   },
    {
     "id": "newman-occasions-06",
     "title": "Omnipotence in Bonds",
@@ -1335,7 +3881,53 @@
     "url": "sermons/newman-occasions-06.html"
    }
   ],
+  "dayKey:pent-13": [
+   {
+    "id": "liguori-cycle-42",
+    "title": "On Avoiding Bad Company",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-42.html"
+   }
+  ],
+  "dayKey:pent-12": [
+   {
+    "id": "liguori-pentecost-12",
+    "title": "On the Abuse of Divine Mercy",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-pentecost-12.html"
+   }
+  ],
+  "dayKey:pent-7": [
+   {
+    "id": "liguori-pentecost-07",
+    "title": "On the Education of Children",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-pentecost-07.html"
+   }
+  ],
+  "dayKey:pent-21": [
+   {
+    "id": "liguori-cycle-50",
+    "title": "On the Eternity of Hell",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-50.html"
+   }
+  ],
+  "dayKey:pent-20": [
+   {
+    "id": "liguori-cycle-49",
+    "title": "On the Predominant Passion",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-49.html"
+   }
+  ],
   "dayKey:sexagesima": [
+   {
+    "id": "liguori-cycle-13",
+    "title": "On the Unhappy Life of Sinners, and on the Happy Life of Those Who Love God",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-13.html"
+   },
    {
     "id": "newman-occasions-08",
     "title": "St. Paul's Gift of Sympathy",
@@ -1343,18 +3935,20 @@
     "url": "sermons/newman-occasions-08.html"
    }
   ],
-  "dayKey:epiph-3": [
+  "dayKey:pent-22": [
    {
-    "id": "newman-occasions-03",
-    "title": "Waiting for Christ",
-    "author": "John Henry Newman",
-    "url": "sermons/newman-occasions-03.html"
-   },
+    "id": "liguori-cycle-51",
+    "title": "Straits and Anguish of Dying Christians Who Have Been Negligent During Life About the Duties of Religion",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-51.html"
+   }
+  ],
+  "dayKey:monday-in-the-first-week-of-lent": [
    {
-    "id": "newman-occasions-07",
-    "title": "St. Paul's Characteristic Gift",
-    "author": "John Henry Newman",
-    "url": "sermons/newman-occasions-07.html"
+    "id": "bourdaloue-careme-jugement",
+    "title": "On the Judgment of God",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-jugement.html"
    }
   ],
   "dayKey:pent-10": [
@@ -1396,11 +3990,39 @@
     "author": "John Henry Newman",
     "url": "sermons/newman-occasions-15.html"
    }
+  ],
+  "dayKey:christmas-vigil": [
+   {
+    "id": "bernard-nativity-vigil-01",
+    "title": "On the Joy His Birth Should Inspire",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-nativity-vigil-01.html"
+   }
+  ],
+  "dayKey:s-03-21": [
+   {
+    "id": "aelred-benedict-05",
+    "title": "On the Feast of Saint Benedict",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-benedict-05.html"
+   },
+   {
+    "id": "aelred-benedict-06",
+    "title": "On the Feast of Saint Benedict II",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-benedict-06.html"
+   },
+   {
+    "id": "aelred-benedict-07",
+    "title": "On the Feast of Saint Benedict III",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-benedict-07.html"
+   }
   ]
  },
  "coverage": {
-  "observances": 119,
-  "with_sermons": 26,
+  "observances": 128,
+  "with_sermons": 43,
   "without_sermons": [
    {
     "key": "ad-te-levavi",
@@ -1571,6 +4193,10 @@
     "title": "St. Joseph, Spouse of the Blessed Virgin Mary"
    },
    {
+    "key": "mark",
+    "title": "St. Mark the Evangelist"
+   },
+   {
     "key": "joseph-worker",
     "title": "St. Joseph the Worker"
    },
@@ -1675,10 +4301,6 @@
     "title": "The Immaculate Conception of the Blessed Virgin Mary"
    },
    {
-    "key": "christmas-vigil",
-    "title": "Vigil of the Nativity of the Lord"
-   },
-   {
     "key": "stephen",
     "title": "St. Stephen, the First Martyr"
    },
@@ -1707,16 +4329,8 @@
     "title": "Fourth Sunday after Pentecost"
    },
    {
-    "key": "pent-5",
-    "title": "Fifth Sunday after Pentecost"
-   },
-   {
     "key": "pent-6",
     "title": "Sixth Sunday after Pentecost"
-   },
-   {
-    "key": "pent-7",
-    "title": "Seventh Sunday after Pentecost"
    },
    {
     "key": "pent-8",
@@ -1729,18 +4343,6 @@
    {
     "key": "pent-11",
     "title": "Eleventh Sunday after Pentecost"
-   },
-   {
-    "key": "pent-12",
-    "title": "Twelfth Sunday after Pentecost"
-   },
-   {
-    "key": "pent-13",
-    "title": "Thirteenth Sunday after Pentecost"
-   },
-   {
-    "key": "pent-14",
-    "title": "Fourteenth Sunday after Pentecost"
    },
    {
     "key": "pent-15",
@@ -1761,19 +4363,45 @@
    {
     "key": "pent-19",
     "title": "Nineteenth Sunday after Pentecost"
-   },
-   {
-    "key": "pent-20",
-    "title": "Twentieth Sunday after Pentecost"
-   },
-   {
-    "key": "pent-21",
-    "title": "Twenty-first Sunday after Pentecost"
-   },
-   {
-    "key": "pent-22",
-    "title": "Twenty-second Sunday after Pentecost"
    }
   ]
+ },
+ "modern": {
+  "allow": {
+   "christmas-vigil": "christmas-vigil",
+   "puer-natus": "puer-natus",
+   "stephen": "stephen",
+   "john-evangelist": "john-evangelist",
+   "holy-innocents": "holy-innocents",
+   "ecce-advenit": "ecce-advenit",
+   "candlemas": "candlemas",
+   "misereris": "misereris",
+   "joseph": "joseph",
+   "annunciation": "annunciation",
+   "palm": "palm",
+   "resurrexi": "resurrexi",
+   "viri-galilaei": "viri-galilaei",
+   "spiritus-domini": "spiritus-domini",
+   "trinity": "trinity",
+   "cibavit": "cibavit",
+   "sacred-heart": "sacred-heart",
+   "john-baptist": "john-baptist",
+   "peter-paul": "peter-paul",
+   "visitation": "visitation",
+   "thomas-apostle": "thomas-apostle",
+   "transfiguration": "transfiguration",
+   "lawrence": "lawrence",
+   "assumption": "assumption",
+   "nativity-mary": "nativity-mary",
+   "triumph-cross": "triumph-cross",
+   "sorrows": "sorrows",
+   "matthew": "matthew",
+   "archangels": "archangels",
+   "luke": "luke",
+   "all-saints": "all-saints",
+   "dedication-lateran": "dedication-lateran",
+   "andrew": "andrew",
+   "immaculate-conception": "immaculate-conception"
+  }
  }
 }

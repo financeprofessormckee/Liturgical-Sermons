@@ -55,7 +55,8 @@
       const value = state[facet];
       if (!value) continue;
       if (facet === "century" ? !doc.centuries.map(String).includes(value) :
-          facet === "topic" ? !doc.topics.includes(value) : doc[facet] !== value) return false;
+          facet === "topic" ? !doc.topics.includes(value) :
+          facet === "calendar" ? doc.calendar !== value && doc.calendar_season !== value : doc[facet] !== value) return false;
     }
     const candidates = Object.values(doc.versionSearchable || {});
     const wanted = clauses(state.q || '');

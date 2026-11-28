@@ -4,7 +4,7 @@
 
 <span lang="la">Sermones per annum</span> is a small library of historical Catholic sermons for
 the feasts and seasons of the liturgical year. Each sermon is given in English
-and, where the original is Latin or French, beside its original text, with notes,
+and, for translated sermons, beside its original text, with notes,
 Scripture references and a citation of the printed edition from which it was taken.
 
 The collection is meant for devotional readers who want to read these sermons in
@@ -21,12 +21,15 @@ that have no accessible English translation. Selection is described in the
 
 ## The collection at present
 
-103 sermons by 3 authors. 70 are translated from Latin or French; 33 are English originals.
+151 sermons by 6 authors. 118 are translated from French, Italian, Latin. 33 are English originals.
 
 | Author | Sermons | Original language | Period |
 | --- | --- | --- | --- |
+| Aelred of Rievaulx | 25 | Latin | 12th century |
+| Bernard of Clairvaux | 3 | Latin | 12th century |
 | Guerric of Igny | 55 | Latin | 12th century |
-| Louis Bourdaloue | 15 | French | 17th–18th century |
+| Louis Bourdaloue | 22 | French | 17th–18th century |
+| Alphonsus de Liguori | 13 | Italian | 18th century |
 | John Henry Newman | 33 | English | 19th century |
 
 The machine-readable [catalog.json](catalog.json) lists every sermon with its
@@ -64,13 +67,11 @@ States, checked against page images of those editions, and cited by volume and
 page or column. Historical spelling is kept, and printed errors are noted rather
 than silently corrected.
 
-The Latin and French sermons have AI translations reviewed against the original,
-separately, by AI. Bourdaloue on Prayer also offers A. Carroll's 1843 human
-translation, transcribed and independently checked with AI assistance. Its
-historical omissions and differences are explained in translation notes. Readers
-can select either version, with Carroll initially preferred. **No human language review
-has occurred.** Each translated sermon says so. The
-[editorial policy](EDITORIAL_POLICY.md) sets out the practice in full.
+Each AI translation has a separate AI review against the original. Some sermons
+also offer a historical translation checked with AI assistance. That version
+opens by default, and readers can switch to the modern English. Translation
+notes explain omissions and differences between editions. **No human language
+review has occurred.** [Editorial policy](EDITORIAL_POLICY.md)
 
 ## Using the site locally
 
@@ -95,7 +96,7 @@ More sermons and more authors will be added, including complete cycles where
 the editions allow. I also intend to connect the library to the liturgical
 calendar in the manner of [Chant of the Day](https://github.com/financeprofessormckee/Chant-Of-The-Day),
 so that each day of the year points to its sermons. Other possibilities under consideration are a cross-sermon index
-of Scripture and help with Latin and French vocabulary while reading.
+of Scripture and help with vocabulary in the original languages while reading.
 
 ## Corrections
 

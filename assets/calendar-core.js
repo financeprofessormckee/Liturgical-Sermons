@@ -237,15 +237,17 @@
   // The modern calendar's day: only sermons for feasts on the shared allowlist, joined by the modern dayKey.
   function modernDayInfo(resolveModern, data, date) {
     const day = resolveModern(date), allow = (data.modern && data.modern.allow) || {};
+    const excluded = new Set(data.modern?.exclude_sermons);
     const seen = new Set(), exact = [], shared = Boolean(day.dayKey) && Object.values(allow).includes(day.dayKey);
     for (const [key, modernKey] of Object.entries(allow)) {
       if (!day.dayKey || modernKey !== day.dayKey) continue;
       for (const sermon of data.sermons["dayKey:" + key] || []) {
-        if (!seen.has(sermon.id)) { seen.add(sermon.id); exact.push(sermon); }
+        if (!excluded.has(sermon.id) && !seen.has(sermon.id)) { seen.add(sermon.id); exact.push(sermon); }
       }
     }
     const season = MODERN_SEASONS[day.season] || "";
-    const seasonal = (data.sermons["seasonKey:" + day.seasonKey] || []).filter(sermon => !seen.has(sermon.id));
+    const seasonal = (data.sermons["seasonKey:" + day.seasonKey] || []).filter(sermon =>
+      !excluded.has(sermon.id) && !seen.has(sermon.id));
     return {date, observance: {key: day.dayKey, title: day.title, colour: day.color || "none", sunday: day.isSunday,
       shared}, season, exact, seasonal, chant: `${data.chant_url}?date=${date}`};
   }

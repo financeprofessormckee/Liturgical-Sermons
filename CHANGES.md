@@ -4,6 +4,15 @@ Corrections and revisions made after publication, most recent first. Each entry
 gives the date, the sermon and passage affected, and the nature of the change.
 Changes to the site that do not touch the texts are listed briefly.
 
+## 2026-11-29
+
+- Site: words the printed English sets in italics showed between asterisks in
+  four sermons and now appear in italics: Bernard's On the Advent of Our Lord
+  and Its Six Circumstances and On the Joy His Birth Should Inspire (York), and
+  Bourdaloue's On Faith and On True and False Piety (Carroll). Search results no
+  longer show the asterisks. No sermon text, translation, note or citation was
+  changed.
+
 ## 2026-11-28
 
 - Site: on the Sundays after Pentecost that take the Mass of a Sunday after

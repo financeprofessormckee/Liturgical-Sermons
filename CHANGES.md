@@ -4,6 +4,18 @@ Corrections and revisions made after publication, most recent first. Each entry
 gives the date, the sermon and passage affected, and the nature of the change.
 Changes to the site that do not touch the texts are listed briefly.
 
+## 2026-11-28
+
+- Site: on the Sundays after Pentecost that take the Mass of a Sunday after
+  Epiphany (in years when Easter comes early), the calendar now says which
+  Sunday's Mass is said, and each Sunday after Epiphany lists only the sermons
+  written for it rather than those for the Third to Sixth together.
+- Site: the opening line under the title of four Newman sermons (Intellect, the
+  Instrument of Religious Training; Dispositions for Faith; St. Paul's
+  Characteristic Gift; St. Paul's Gift of Sympathy) stopped short at "St." and
+  now shows the whole sentence. No sermon text, translation, note or citation
+  was changed.
+
 ## 2026-11-18
 
 - Added five Lent sermons by Louis Bourdaloue: On the Thoughts of Death, On

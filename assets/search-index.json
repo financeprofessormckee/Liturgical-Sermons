@@ -18473,7 +18473,7 @@
     {
       "author": "Louis Bourdaloue",
       "calendar": "dayKey:epiph-3",
-      "calendar_label": "Third to Sixth Sundays after Epiphany",
+      "calendar_label": "Third Sunday after Epiphany",
       "centuries": [
         17,
         18
@@ -36009,7 +36009,7 @@
     {
       "author": "Alphonsus de Liguori",
       "calendar": "dayKey:epiph-3",
-      "calendar_label": "Third to Sixth Sundays after Epiphany",
+      "calendar_label": "Third Sunday after Epiphany",
       "centuries": [
         18
       ],
@@ -36532,8 +36532,8 @@
     },
     {
       "author": "Alphonsus de Liguori",
-      "calendar": "dayKey:epiph-3",
-      "calendar_label": "Third to Sixth Sundays after Epiphany",
+      "calendar": "dayKey:epiph-4",
+      "calendar_label": "Fourth Sunday after Epiphany",
       "centuries": [
         18
       ],
@@ -36993,8 +36993,8 @@
     },
     {
       "author": "Alphonsus de Liguori",
-      "calendar": "dayKey:epiph-3",
-      "calendar_label": "Third to Sixth Sundays after Epiphany",
+      "calendar": "dayKey:epiph-5",
+      "calendar_label": "Fifth Sunday after Epiphany",
       "centuries": [
         18
       ],
@@ -37508,8 +37508,8 @@
     },
     {
       "author": "Alphonsus de Liguori",
-      "calendar": "dayKey:epiph-3",
-      "calendar_label": "Third to Sixth Sundays after Epiphany",
+      "calendar": "dayKey:epiph-6",
+      "calendar_label": "Sixth Sunday after Epiphany",
       "centuries": [
         18
       ],
@@ -44906,8 +44906,8 @@
     },
     {
       "author": "John Henry Newman",
-      "calendar": "dayKey:epiph-3",
-      "calendar_label": "Third to Sixth Sundays after Epiphany",
+      "calendar": "dayKey:epiph-6",
+      "calendar_label": "Sixth Sunday after Epiphany",
       "centuries": [
         19
       ],
@@ -45800,7 +45800,7 @@
     {
       "author": "John Henry Newman",
       "calendar": "dayKey:epiph-3",
-      "calendar_label": "Third to Sixth Sundays after Epiphany",
+      "calendar_label": "Third Sunday after Epiphany",
       "centuries": [
         19
       ],

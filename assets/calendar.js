@@ -56,6 +56,9 @@
       el("h2", {text: item.title})];
     const facts = [item && CLASS_NAMES[item.class], day.season].filter(Boolean).join(" · ");
     if (facts) body.push(el("p", {class: "muted", text: facts}));
+    if (item && item.resumed) body.push(el("p", {text: `The ${item.title} takes the Mass of the ${item.resumed}. When Easter comes early, ` +
+      "Septuagesima cuts the Sundays after Epiphany short, and the ones left over are said here, before the Last Sunday " +
+      "after Pentecost. The sermons below were written for that Mass."}));
     if (item && item.transferred_from) body.push(el("p", {text: "Transferred from " + format(item.transferred_from, {month: "long", day: "numeric"}) + "."}));
     if (item && item.also && item.also.length) body.push(el("p", {text: "Also today: " + item.also.map(other => other.title).join("; ") + "."}));
     if (day.exact.length) body.push(el("h3", {text: "Sermons for this day"}), sermonList(day.exact));
@@ -71,7 +74,7 @@
       const item = info(date).observance;
       const button = el("button", {type: "button", "data-date": date, "data-colour": item ? item.colour : "none",
         "aria-pressed": String(date === selected), "aria-current": date === today ? "date" : null,
-        "aria-label": longDate(date) + (item ? ": " + item.title : "")},
+        "aria-label": longDate(date) + (item ? ": " + item.title + (item.resumed ? ", Mass of the " + item.resumed : "") : "")},
       el("span", {class: "week-name", text: format(date, {weekday: "short"})}), el("span", {class: "week-day", text: format(date, {day: "numeric"})}));
       button.addEventListener("click", () => select(date));
       return button;
@@ -97,7 +100,7 @@
         const button = el("button", {type: "button", "data-colour": item.colour, "aria-current": item.date === selected ? "true" : null},
           el("span", {class: "year-date", text: format(item.date, {month: "short", day: "numeric"})}),
           el("span", {class: "year-title", text: item.title}),
-          el("span", {class: "muted", text: [CLASS_NAMES[item.class], count ? `${count} sermon${count === 1 ? "" : "s"}` : ""].filter(Boolean).join(" · ")}));
+          el("span", {class: "muted", text: [item.resumed && "Mass of the " + item.resumed, CLASS_NAMES[item.class], count ? `${count} sermon${count === 1 ? "" : "s"}` : ""].filter(Boolean).join(" · ")}));
         button.addEventListener("click", () => { select(item.date); card.focus(); card.scrollIntoView({block: "start"}); });
         return el("li", null, button);
       })))));
@@ -117,7 +120,7 @@
         const button = el("button", {type: "button", "data-colour": item.colour,
           class: Number(date.slice(5, 7)) === month ? null : "outside",
           "aria-pressed": String(date === selected), "aria-current": date === today ? "date" : null,
-          "aria-label": `${longDate(date)}: ${item.title}` + (CLASS_NAMES[item.class] ? `, ${CLASS_NAMES[item.class]}` : "") +
+          "aria-label": `${longDate(date)}: ${item.title}` + (item.resumed ? `, Mass of the ${item.resumed}` : "") + (CLASS_NAMES[item.class] ? `, ${CLASS_NAMES[item.class]}` : "") +
             (count ? `, ${count} sermon${count === 1 ? "" : "s"}` : "")},
         el("span", {class: "month-day", text: format(date, {day: "numeric"})},
           count ? el("span", {class: "month-mark", "aria-hidden": "true", text: " •"}) : null),

@@ -44,15 +44,18 @@
     for (const entry of data.movable) days.set(anchors[entry.anchor] + entry.offset * DAY, {...entry, kind: "temporal"});
     const holyFamily = ruledDate("holy-family", year), septuagesima = easter - 63 * DAY;
     for (let time = holyFamily + 7 * DAY, n = 2; time < septuagesima; time += 7 * DAY, n++) {
-      days.set(time, {key: n === 2 ? "epiph-2" : "epiph-3", title: ORDINALS[n] + " Sunday after Epiphany",
+      days.set(time, {key: "epiph-" + n, title: ORDINALS[n] + " Sunday after Epiphany",
         class: 2, colour: "green", ref: `Tempora/Epi${n}-0`, kind: "temporal"});
     }
-    const lastSunday = advent - 7 * DAY;
+    // Sundays after Pentecost past the 23rd take the Masses of the Sundays after Epiphany that
+    // Septuagesima cut short, counting back so that the Sixth comes just before the Last Sunday.
+    const lastSunday = advent - 7 * DAY, lastN = Math.round((lastSunday - easter) / DAY / 7) - 7;
     for (let time = easter + 63 * DAY, n = 2; time < advent; time += 7 * DAY, n++) {
-      const last = time === lastSunday;
-      days.set(time, {key: last ? "pent-23" : n <= 23 ? "pent-" + n : "epiph-3",
+      const last = time === lastSunday, resumed = !last && n > 23 ? Math.max(2, 6 - (lastN - 1 - n)) : 0;
+      days.set(time, {key: last ? "pent-23" : resumed ? "epiph-" + resumed : "pent-" + n,
         title: last ? "Last Sunday after Pentecost" : ORDINALS[n] + " Sunday after Pentecost", class: 2, colour: "green",
-        ref: last ? "Tempora/Pent24-0" : n <= 23 ? `Tempora/Pent${pad(n)}-0` : null, kind: "temporal"});
+        ref: last ? "Tempora/Pent24-0" : resumed ? `Tempora/Epi${resumed}-0` : `Tempora/Pent${pad(n)}-0`, kind: "temporal",
+        ...(resumed ? {resumed: ORDINALS[resumed] + " Sunday after Epiphany"} : {})});
     }
     for (const entry of data.ruled) days.set(ruledDate(entry.rule, year), {...entry, kind: "temporal"});
     return days;
@@ -138,7 +141,8 @@
   }
 
   const observance = (entry, time) => ({date: iso(time), key: entry.key, title: entry.title, class: entry.class,
-    colour: entry.colour, ref: entry.ref || null, kind: entry.kind, sunday: weekday(time) === 0, also: []});
+    colour: entry.colour, ref: entry.ref || null, kind: entry.kind, sunday: weekday(time) === 0, also: [],
+    ...(entry.resumed ? {resumed: entry.resumed} : {})});
   const mention = entry => ({key: entry.key, title: entry.title, class: entry.class, ref: entry.ref || null});
   const SATURDAY_OF_OUR_LADY = {key: "saturday-our-lady", title: "Saturday of Our Lady", class: 4, colour: "white",
     ref: "Commune/C10", kind: "feria"};

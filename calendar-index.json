@@ -3713,34 +3713,10 @@
     "url": "sermons/bourdaloue-dominicales-foy.html"
    },
    {
-    "id": "liguori-cycle-09",
-    "title": "Dangers to Eternal Salvation",
-    "author": "Alphonsus de Liguori",
-    "url": "sermons/liguori-cycle-09.html"
-   },
-   {
-    "id": "liguori-cycle-11",
-    "title": "On the Death of the Just",
-    "author": "Alphonsus de Liguori",
-    "url": "sermons/liguori-cycle-11.html"
-   },
-   {
-    "id": "liguori-cycle-10",
-    "title": "On the Pains of Hell",
-    "author": "Alphonsus de Liguori",
-    "url": "sermons/liguori-cycle-10.html"
-   },
-   {
     "id": "liguori-cycle-08",
     "title": "On the Remorse of the Damned",
     "author": "Alphonsus de Liguori",
     "url": "sermons/liguori-cycle-08.html"
-   },
-   {
-    "id": "newman-occasions-03",
-    "title": "Waiting for Christ",
-    "author": "John Henry Newman",
-    "url": "sermons/newman-occasions-03.html"
    },
    {
     "id": "newman-occasions-07",
@@ -3867,6 +3843,14 @@
     "url": "sermons/liguori-pentecost-14.html"
    }
   ],
+  "dayKey:epiph-4": [
+   {
+    "id": "liguori-cycle-09",
+    "title": "Dangers to Eternal Salvation",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-09.html"
+   }
+  ],
   "dayKey:holy-family": [
    {
     "id": "liguori-cycle-06",
@@ -3897,6 +3881,20 @@
     "url": "sermons/liguori-pentecost-12.html"
    }
   ],
+  "dayKey:epiph-6": [
+   {
+    "id": "liguori-cycle-11",
+    "title": "On the Death of the Just",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-11.html"
+   },
+   {
+    "id": "newman-occasions-03",
+    "title": "Waiting for Christ",
+    "author": "John Henry Newman",
+    "url": "sermons/newman-occasions-03.html"
+   }
+  ],
   "dayKey:pent-7": [
    {
     "id": "liguori-pentecost-07",
@@ -3911,6 +3909,14 @@
     "title": "On the Eternity of Hell",
     "author": "Alphonsus de Liguori",
     "url": "sermons/liguori-cycle-50.html"
+   }
+  ],
+  "dayKey:epiph-5": [
+   {
+    "id": "liguori-cycle-10",
+    "title": "On the Pains of Hell",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-10.html"
    }
   ],
   "dayKey:pent-20": [
@@ -4021,8 +4027,8 @@
   ]
  },
  "coverage": {
-  "observances": 128,
-  "with_sermons": 43,
+  "observances": 131,
+  "with_sermons": 46,
   "without_sermons": [
    {
     "key": "ad-te-levavi",

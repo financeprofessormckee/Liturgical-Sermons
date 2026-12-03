@@ -1,6 +1,6 @@
 Sermones per annum: rights and licences
 
-The following terms apply to four kinds of material in this repository.
+The following terms apply to five kinds of material in this repository.
 
 1. Historical editions. The sermons are transcribed from printed editions that
    are in the public domain in the United States. Each edition is cited on the
@@ -25,7 +25,13 @@ The following terms apply to four kinds of material in this repository.
    (https://financeprofessormckee.github.io/Liturgical-Sermons/), licensed under
    CC BY 4.0."
 
-4. Software. The HTML templates, stylesheets, scripts and tools are released
+4. Recordings. The audio linked from some sermons was recorded by LibriVox
+   volunteers and is hosted by the Internet Archive. LibriVox dedicates its
+   recordings to the public domain in the United States
+   (https://librivox.org/pages/public-domain/). This repository does not
+   contain the audio files and does not relicense them.
+
+5. Software. The HTML templates, stylesheets, scripts and tools are released
    under the MIT License, below.
 
 -------------------------------------------------------------------------------

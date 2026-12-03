@@ -53,6 +53,10 @@ button,select,input[type=search]{background:var(--control);border-color:var(--bo
 .sermon-header .gloss{font-style:italic;font-size:1.06rem;max-width:80ch}
 .sermon-header .status-line{font:.72rem/1.7 system-ui,sans-serif;color:var(--muted);max-width:85ch}
 .reader-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1.2rem;padding:1rem 0;border-bottom:1px solid var(--line);font:.75rem/1.5 system-ui,sans-serif}
+.sermon-audio{border-bottom:1px solid var(--line);padding:.75rem 0;font:.78rem/1.6 system-ui,sans-serif}
+.sermon-audio p{margin:.35rem 0}
+.sermon-audio audio{display:block;width:100%;max-width:26rem;margin:.5rem 0}
+.sermon-audio-credit{display:flex;flex-wrap:wrap;gap:.15rem .85rem}
 #reading-controls{display:flex;gap:.3rem;margin:0;padding:.4rem .65rem}
 #reading-controls legend{font-size:.65rem;padding:0 .3rem}
 #reading-controls label{margin:0 .4rem 0 0;font-size:.78rem}
@@ -136,7 +140,7 @@ details.apparatus>summary{font:.78rem/1.7 system-ui,sans-serif;padding:.35rem 0}
 }
 @media print{
   :root,:root[data-theme],:root:not([data-theme]){--paper:#fff;--ink:#000;--muted:#333;--accent:#000;--line:#888;--panel:#fff;color-scheme:light}
-  .reader-toolbar,.reader-tip,.feedback-link{display:none}
+  .reader-toolbar,.reader-tip,.sermon-audio,.feedback-link{display:none}
   .reader{max-width:none!important}
 }
 .author-panel nav{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin:.4rem 0 .8rem}.author-panel nav a{font:.85rem system-ui,sans-serif}.author-panel>a{margin-right:1rem}

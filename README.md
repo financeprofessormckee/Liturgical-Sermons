@@ -47,6 +47,10 @@ place to look for current figures.
 - **Notes.** Numbered notes explain Scripture references, difficult readings and
   printed anomalies, and link back to the passage they annotate. References the
   edition leaves uncited are marked as added by the editors.
+- **Listening.** Some sermons have a [LibriVox](https://librivox.org/) recording read
+  by a volunteer. The player names the reader and the English version being read, and
+  links to the MP3. The audio streams from the Internet Archive when you press play,
+  so it needs an internet connection.
 - **Edition and translation.** Each sermon gives its full citation, a link to the
   digitized edition, the date of the book and the approximate date of the sermon.
 - **Browsing.** The library can be filtered by author, century, original language,
@@ -113,6 +117,9 @@ include.
 - The digitized copies of those editions belong to the libraries and archives
   named with each sermon. This library reproduces its own transcriptions, not
   their page images.
+- The LibriVox recordings are in the public domain in the United States and are hosted
+  by the Internet Archive. Check the law of your own country before reusing them
+  elsewhere.
 - The English translations, introductions and notes prepared for this library are
   licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Text
   generated wholly by AI may not be protected by copyright in the United States;

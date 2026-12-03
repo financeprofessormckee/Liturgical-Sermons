@@ -4,6 +4,14 @@ Corrections and revisions made after publication, most recent first. Each entry
 gives the date, the sermon and passage affected, and the nature of the change.
 Changes to the site that do not touch the texts are listed briefly.
 
+## 2026-12-03
+
+- Site: added LibriVox recordings to 25 sermons. Ten are by Alphonsus Liguori, read
+  from Nicholas Callan's translation. The other fifteen are Newman's complete
+  Sermons Preached on Various Occasions. The README, editorial policy, licence and
+  Texts & Licences page now describe the recordings. No sermon text, translation,
+  note or citation was changed.
+
 ## 2026-11-29
 
 - Site: words the printed English sets in italics showed between asterisks in

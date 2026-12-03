@@ -123,6 +123,18 @@ Notes are of two kinds: notes printed in the edition, which are translated with 
 text, and editorial notes, which explain references, difficult readings and printed
 anomalies. The two are labelled differently.
 
+## Recordings
+
+Some sermons have a recording made by a LibriVox volunteer. A recording is added only
+when LibriVox links it to the same edition, or the same translation, as the library's
+English text, and when its heading and an early passage match that text. Those passages
+are checked by AI, in part from machine transcripts of the audio. The rest of the
+recording is not compared with the text, so a reader's slips and omissions may remain.
+
+The player names the version being read. Where a sermon also has an AI translation, the
+recording follows the historical one, whichever version is on the page. The reader and
+LibriVox are credited beside the player.
+
 ## Occasions and the calendar
 
 The occasion of each sermon is given as the source names it. Separately, a sermon

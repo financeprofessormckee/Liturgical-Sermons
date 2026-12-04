@@ -6,6 +6,16 @@ Changes to the site that do not touch the texts are listed briefly.
 
 ## 2026-12-04
 
+- Added nine Lenten sermons by Isaac of Stella, XXXI to XXXIX, each with an AI
+  translation.
+- Bourdaloue, On Almsgiving: a second AI review led to corrections of the English in
+  28 paragraphs. In paragraph 14, "the principal and universal ground of their
+  rejection" now reads "of their reprobation", and the same French term is translated
+  alike in paragraphs 4, 19 and 27. Latin quoted in the body has its printed spelling.
+  An English gloss follows it in brackets only where Bourdaloue gives no full French
+  rendering; the other glosses are removed.
+- Guerric of Igny, Advent Sermon I (all four paragraphs) and Ascension Sermon
+  (paragraphs 1 and 3): wording of the English corrected after a second AI review.
 - Added 67 sermons: 39 by Alphonsus Liguori with Nicholas Callan's translation, 18
   by Bernard of Clairvaux (seven also with the translation of St Mary's Convent,
   York), four by Louis Bourdaloue with A. Carroll's translation, three by Isaac of

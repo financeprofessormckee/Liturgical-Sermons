@@ -4,6 +4,32 @@ Corrections and revisions made after publication, most recent first. Each entry
 gives the date, the sermon and passage affected, and the nature of the change.
 Changes to the site that do not touch the texts are listed briefly.
 
+## 2026-12-04
+
+- Added 67 sermons: 39 by Alphonsus Liguori with Nicholas Callan's translation, 18
+  by Bernard of Clairvaux (seven also with the translation of St Mary's Convent,
+  York), four by Louis Bourdaloue with A. Carroll's translation, three by Isaac of
+  Stella and three by Jean-Baptiste Massillon. Each has an AI translation.
+- Added LibriVox recordings to 32 of the new Liguori sermons.
+- Bourdaloue, On Almsgiving, On Ambition, On Communion, On Predestination, On
+  Prayer, On the Ceremony of Ashes, On Faith, On the Ascension, On the Epiphany,
+  On the Blessed Sacrament and On the Most Holy Trinity: the opening Latin, which
+  the AI translation had put into English, now stands in Latin.
+- Bourdaloue, the same sermons except On Almsgiving and On Faith: Latin quoted in
+  the body of the sermon now stands in Latin in the AI translation, with an English
+  gloss in brackets where Bourdaloue gives no French for it. A new AI review of
+  these nine translations also led to corrections of the English. In On Communion,
+  paragraph 8, "fear not to approach it" now reads "fear to stay away from it". An
+  editorial note to On Predestination now says that the Latin is kept as printed.
+- Liguori, On the Unhappy Life of Sinners, and on the Happy Life of Those Who Love
+  God: the Latin opening is now translated.
+- Site: the list of days and seasons moved from the home page to new calendar
+  collection pages; search results come in pages; long lists group and fold; the
+  Scripture index shows one chapter at a time; Texts & Licences lists each scanned
+  volume once with its sermons beneath it; the calendar has Week, Month and Year
+  views; where a sermon opens in Latin alone, Scholar mode labels it "Latin
+  original".
+
 ## 2026-12-03
 
 - Site: added LibriVox recordings to 25 sermons. Ten are by Alphonsus Liguori, read

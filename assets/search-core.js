@@ -88,7 +88,14 @@
     for (const key of ["q", ...facets]) if (state[key]) params.set(key, state[key]);
     return params;
   }
-  const api = {facets, normalize, terms, prepare, matches, excerpt, readState, writeState};
+  function pageOf(hits, requested) {
+    const size = 24;
+    const count = Math.max(1, Math.ceil(hits.length / size));
+    const page = /^[1-9]\d*$/.test(requested) ? Math.min(Number(requested), count) : 1;
+    const start = (page - 1) * size;
+    return {page, count, hits: hits.slice(start, start + size)};
+  }
+  const api = {facets, normalize, terms, prepare, matches, excerpt, readState, writeState, pageOf};
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.LibrarySearch = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);

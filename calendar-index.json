@@ -3109,275 +3109,13 @@
   "version": "Rubrics 1960 - 1960"
  },
  "sermons": {
-  "dayKey:annunciation": [
-   {
-    "id": "guerric-annunciation-01",
-    "title": "Annunciation Sermon I: The Joy of This Day and the Praises of the Virgin Mother",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-annunciation-01.html"
-   },
-   {
-    "id": "guerric-annunciation-02",
-    "title": "Annunciation Sermon II",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-annunciation-02.html"
-   },
-   {
-    "id": "guerric-annunciation-03",
-    "title": "Annunciation Sermon III",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-annunciation-03.html"
-   },
-   {
-    "id": "aelred-annunciation-08",
-    "title": "On the Annunciation of the Blessed Virgin Mary",
-    "author": "Aelred of Rievaulx",
-    "url": "sermons/aelred-annunciation-08.html"
-   }
-  ],
-  "dayKey:viri-galilaei": [
-   {
-    "id": "guerric-ascension",
-    "title": "Ascension Sermon: Christ's Love for Us and Our Love for Him",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-ascension.html"
-   },
-   {
-    "id": "bourdaloue-mysteres-ascension",
-    "title": "On the Ascension: Heavenly Glory and Christian Suffering",
-    "author": "Louis Bourdaloue",
-    "url": "sermons/bourdaloue-mysteres-ascension.html"
-   },
-   {
-    "id": "aelred-ascension-13",
-    "title": "On the Ascension of the Lord",
-    "author": "Aelred of Rievaulx",
-    "url": "sermons/aelred-ascension-13.html"
-   }
-  ],
-  "dayKey:assumption": [
-   {
-    "id": "guerric-assumption-01",
-    "title": "Assumption Sermon I: Mary's Motherhood and the Throne of God",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-assumption-01.html"
-   },
-   {
-    "id": "guerric-assumption-02",
-    "title": "Assumption Sermon II",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-assumption-02.html"
-   },
-   {
-    "id": "guerric-assumption-03",
-    "title": "Assumption Sermon III",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-assumption-03.html"
-   },
-   {
-    "id": "guerric-assumption-04",
-    "title": "Assumption Sermon IV",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-assumption-04.html"
-   },
-   {
-    "id": "newman-mixed-18",
-    "title": "On the Fitness of the Glories of Mary",
-    "author": "John Henry Newman",
-    "url": "sermons/newman-mixed-18.html"
-   },
-   {
-    "id": "aelred-assumption-17",
-    "title": "On the Assumption of Saint Mary I",
-    "author": "Aelred of Rievaulx",
-    "url": "sermons/aelred-assumption-17.html"
-   },
-   {
-    "id": "aelred-assumption-18",
-    "title": "On the Assumption of Saint Mary II",
-    "author": "Aelred of Rievaulx",
-    "url": "sermons/aelred-assumption-18.html"
-   }
-  ],
-  "dayKey:spiritus-domini": [
-   {
-    "id": "guerric-pentecost-01",
-    "title": "Pentecost Sermon I: God's Charity and Human Ingratitude",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-pentecost-01.html"
-   },
-   {
-    "id": "guerric-pentecost-02",
-    "title": "Pentecost Sermon II",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-pentecost-02.html"
-   }
-  ],
-  "dayKey:candlemas": [
-   {
-    "id": "guerric-purification-01",
-    "title": "Purification Sermon I: The Ceremony of Lights",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-purification-01.html"
-   },
-   {
-    "id": "guerric-purification-02",
-    "title": "Purification Sermon II: With What Love We Should Go Out to Meet the Coming Jesus",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-purification-02.html"
-   },
-   {
-    "id": "guerric-purification-03",
-    "title": "Purification Sermon III: How Simeon Is to Be Imitated",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-purification-03.html"
-   },
-   {
-    "id": "guerric-purification-04",
-    "title": "Purification Sermon IV: On the Four Kinds of Our Purification",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-purification-04.html"
-   },
-   {
-    "id": "guerric-purification-05",
-    "title": "Purification Sermon V: On Cleansing and Adorning the Soul for Christ",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-purification-05.html"
-   },
-   {
-    "id": "guerric-purification-06",
-    "title": "Purification Sermon VI: On Perfecting Our Purification So That We May Be Presented to the Lord",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-purification-06.html"
-   },
-   {
-    "id": "newman-mixed-01",
-    "title": "The Salvation of the Hearer the Motive of the Preacher",
-    "author": "John Henry Newman",
-    "url": "sermons/newman-mixed-01.html"
-   },
-   {
-    "id": "aelred-purification-04",
-    "title": "On the Purification of Saint Mary",
-    "author": "Aelred of Rievaulx",
-    "url": "sermons/aelred-purification-04.html"
-   }
-  ],
-  "seasonKey:season-advent": [
-   {
-    "id": "guerric-advent-01",
-    "title": "Advent Sermon I: Waiting for God's Promises",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-advent-01.html"
-   },
-   {
-    "id": "guerric-advent-02",
-    "title": "Advent Sermon II: How to Go Out to Meet the Coming Christ",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-advent-02.html"
-   },
-   {
-    "id": "guerric-advent-03",
-    "title": "Advent Sermon III: That One Should Always Be Ready for the Coming Lord",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-advent-03.html"
-   },
-   {
-    "id": "guerric-advent-04",
-    "title": "Advent Sermon IV: On the Solitary Life and on Preparing the Way for the Lord",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-advent-04.html"
-   },
-   {
-    "id": "guerric-advent-05",
-    "title": "Advent Sermon V: How to Make Progress in Preparing the Way for the Lord",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-advent-05.html"
-   },
-   {
-    "id": "bernard-advent-01",
-    "title": "On the Advent of Our Lord and Its Six Circumstances",
-    "author": "Bernard of Clairvaux",
-    "url": "sermons/bernard-advent-01.html"
-   },
-   {
-    "id": "aelred-advent-01",
-    "title": "On the Advent of the Lord",
-    "author": "Aelred of Rievaulx",
-    "url": "sermons/aelred-advent-01.html"
-   }
-  ],
-  "dayKey:all-saints": [
-   {
-    "id": "guerric-all-saints",
-    "title": "All Saints Sermon",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-all-saints.html"
-   },
-   {
-    "id": "aelred-all-saints-22",
-    "title": "On the Feast of All Saints",
-    "author": "Aelred of Rievaulx",
-    "url": "sermons/aelred-all-saints-22.html"
-   },
-   {
-    "id": "aelred-all-saints-23",
-    "title": "On the Feast of All Saints II",
-    "author": "Aelred of Rievaulx",
-    "url": "sermons/aelred-all-saints-23.html"
-   },
-   {
-    "id": "aelred-all-saints-24",
-    "title": "On the Feast of All Saints III",
-    "author": "Aelred of Rievaulx",
-    "url": "sermons/aelred-all-saints-24.html"
-   }
-  ],
-  "dayKey:ecce-advenit": [
-   {
-    "id": "guerric-epiphany-01",
-    "title": "Epiphany Sermon I: Gifts to Offer the Lord",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-epiphany-01.html"
-   },
-   {
-    "id": "guerric-epiphany-02",
-    "title": "Epiphany Sermon II: On the Various Ways God Enlightens Us",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-epiphany-02.html"
-   },
-   {
-    "id": "guerric-epiphany-03",
-    "title": "Epiphany Sermon III: By What Steps One Comes to the Light of Wisdom",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-epiphany-03.html"
-   },
-   {
-    "id": "guerric-epiphany-04",
-    "title": "Epiphany Sermon IV: On Our New Birth and Life",
-    "author": "Guerric of Igny",
-    "url": "sermons/guerric-epiphany-04.html"
-   },
-   {
-    "id": "bourdaloue-mysteres-epiphanie",
-    "title": "On the Epiphany: True and False Wisdom",
-    "author": "Louis Bourdaloue",
-    "url": "sermons/bourdaloue-mysteres-epiphanie.html"
-   },
-   {
-    "id": "bernard-epiphany-03",
-    "title": "On the Gifts of the Wise Men",
-    "author": "Bernard of Clairvaux",
-    "url": "sermons/bernard-epiphany-03.html"
-   },
-   {
-    "id": "aelred-epiphany-03",
-    "title": "On the Epiphany of the Lord",
-    "author": "Aelred of Rievaulx",
-    "url": "sermons/aelred-epiphany-03.html"
-   }
-  ],
   "seasonKey:season-lent": [
+   {
+    "id": "bernard-lent-qui-habitat-01",
+    "title": "On Qui habitat (Preface and Sermon I)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-01.html"
+   },
    {
     "id": "guerric-lent-01",
     "title": "Lent Sermon I",
@@ -3463,6 +3201,310 @@
     "url": "sermons/bourdaloue-careme-jugement.html"
    }
   ],
+  "dayKey:annunciation": [
+   {
+    "id": "guerric-annunciation-01",
+    "title": "Annunciation Sermon I: The Joy of This Day and the Praises of the Virgin Mother",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-annunciation-01.html"
+   },
+   {
+    "id": "guerric-annunciation-02",
+    "title": "Annunciation Sermon II",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-annunciation-02.html"
+   },
+   {
+    "id": "guerric-annunciation-03",
+    "title": "Annunciation Sermon III",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-annunciation-03.html"
+   },
+   {
+    "id": "aelred-annunciation-08",
+    "title": "On the Annunciation of the Blessed Virgin Mary",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-annunciation-08.html"
+   }
+  ],
+  "dayKey:viri-galilaei": [
+   {
+    "id": "guerric-ascension",
+    "title": "Ascension Sermon: Christ's Love for Us and Our Love for Him",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-ascension.html"
+   },
+   {
+    "id": "bourdaloue-mysteres-ascension",
+    "title": "On the Ascension: Heavenly Glory and Christian Suffering",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-mysteres-ascension.html"
+   },
+   {
+    "id": "bernard-ascension-04",
+    "title": "On Two Evil Ascents and Six Good Ascents",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-ascension-04.html"
+   },
+   {
+    "id": "aelred-ascension-13",
+    "title": "On the Ascension of the Lord",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-ascension-13.html"
+   }
+  ],
+  "dayKey:assumption": [
+   {
+    "id": "guerric-assumption-01",
+    "title": "Assumption Sermon I: Mary's Motherhood and the Throne of God",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-assumption-01.html"
+   },
+   {
+    "id": "guerric-assumption-02",
+    "title": "Assumption Sermon II",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-assumption-02.html"
+   },
+   {
+    "id": "guerric-assumption-03",
+    "title": "Assumption Sermon III",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-assumption-03.html"
+   },
+   {
+    "id": "guerric-assumption-04",
+    "title": "Assumption Sermon IV",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-assumption-04.html"
+   },
+   {
+    "id": "newman-mixed-18",
+    "title": "On the Fitness of the Glories of Mary",
+    "author": "John Henry Newman",
+    "url": "sermons/newman-mixed-18.html"
+   },
+   {
+    "id": "aelred-assumption-17",
+    "title": "On the Assumption of Saint Mary I",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-assumption-17.html"
+   },
+   {
+    "id": "aelred-assumption-18",
+    "title": "On the Assumption of Saint Mary II",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-assumption-18.html"
+   }
+  ],
+  "dayKey:spiritus-domini": [
+   {
+    "id": "guerric-pentecost-01",
+    "title": "Pentecost Sermon I: God's Charity and Human Ingratitude",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-pentecost-01.html"
+   },
+   {
+    "id": "guerric-pentecost-02",
+    "title": "Pentecost Sermon II",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-pentecost-02.html"
+   },
+   {
+    "id": "liguori-cycle-28",
+    "title": "On Conformity to the Will of God",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-28.html"
+   },
+   {
+    "id": "bernard-pentecost-01",
+    "title": "How the Holy Spirit Works Three Things in Us",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-pentecost-01.html"
+   }
+  ],
+  "dayKey:candlemas": [
+   {
+    "id": "guerric-purification-01",
+    "title": "Purification Sermon I: The Ceremony of Lights",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-purification-01.html"
+   },
+   {
+    "id": "guerric-purification-02",
+    "title": "Purification Sermon II: With What Love We Should Go Out to Meet the Coming Jesus",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-purification-02.html"
+   },
+   {
+    "id": "guerric-purification-03",
+    "title": "Purification Sermon III: How Simeon Is to Be Imitated",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-purification-03.html"
+   },
+   {
+    "id": "guerric-purification-04",
+    "title": "Purification Sermon IV: On the Four Kinds of Our Purification",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-purification-04.html"
+   },
+   {
+    "id": "guerric-purification-05",
+    "title": "Purification Sermon V: On Cleansing and Adorning the Soul for Christ",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-purification-05.html"
+   },
+   {
+    "id": "guerric-purification-06",
+    "title": "Purification Sermon VI: On Perfecting Our Purification So That We May Be Presented to the Lord",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-purification-06.html"
+   },
+   {
+    "id": "newman-mixed-01",
+    "title": "The Salvation of the Hearer the Motive of the Preacher",
+    "author": "John Henry Newman",
+    "url": "sermons/newman-mixed-01.html"
+   },
+   {
+    "id": "aelred-purification-04",
+    "title": "On the Purification of Saint Mary",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-purification-04.html"
+   }
+  ],
+  "seasonKey:season-advent": [
+   {
+    "id": "guerric-advent-01",
+    "title": "Advent Sermon I: Waiting for God's Promises",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-advent-01.html"
+   },
+   {
+    "id": "guerric-advent-02",
+    "title": "Advent Sermon II: How to Go Out to Meet the Coming Christ",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-advent-02.html"
+   },
+   {
+    "id": "guerric-advent-03",
+    "title": "Advent Sermon III: That One Should Always Be Ready for the Coming Lord",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-advent-03.html"
+   },
+   {
+    "id": "guerric-advent-04",
+    "title": "Advent Sermon IV: On the Solitary Life and on Preparing the Way for the Lord",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-advent-04.html"
+   },
+   {
+    "id": "guerric-advent-05",
+    "title": "Advent Sermon V: How to Make Progress in Preparing the Way for the Lord",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-advent-05.html"
+   },
+   {
+    "id": "bernard-advent-02",
+    "title": "On Isaiah’s Words to Achaz",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-advent-02.html"
+   },
+   {
+    "id": "bernard-advent-01",
+    "title": "On the Advent of Our Lord and Its Six Circumstances",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-advent-01.html"
+   },
+   {
+    "id": "aelred-advent-01",
+    "title": "On the Advent of the Lord",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-advent-01.html"
+   }
+  ],
+  "dayKey:all-saints": [
+   {
+    "id": "guerric-all-saints",
+    "title": "All Saints Sermon",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-all-saints.html"
+   },
+   {
+    "id": "aelred-all-saints-22",
+    "title": "On the Feast of All Saints",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-all-saints-22.html"
+   },
+   {
+    "id": "aelred-all-saints-23",
+    "title": "On the Feast of All Saints II",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-all-saints-23.html"
+   },
+   {
+    "id": "aelred-all-saints-24",
+    "title": "On the Feast of All Saints III",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-all-saints-24.html"
+   }
+  ],
+  "dayKey:ecce-advenit": [
+   {
+    "id": "guerric-epiphany-01",
+    "title": "Epiphany Sermon I: Gifts to Offer the Lord",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-epiphany-01.html"
+   },
+   {
+    "id": "guerric-epiphany-02",
+    "title": "Epiphany Sermon II: On the Various Ways God Enlightens Us",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-epiphany-02.html"
+   },
+   {
+    "id": "guerric-epiphany-03",
+    "title": "Epiphany Sermon III: By What Steps One Comes to the Light of Wisdom",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-epiphany-03.html"
+   },
+   {
+    "id": "guerric-epiphany-04",
+    "title": "Epiphany Sermon IV: On Our New Birth and Life",
+    "author": "Guerric of Igny",
+    "url": "sermons/guerric-epiphany-04.html"
+   },
+   {
+    "id": "bourdaloue-mysteres-epiphanie",
+    "title": "On the Epiphany: True and False Wisdom",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-mysteres-epiphanie.html"
+   },
+   {
+    "id": "bernard-epiphany-03",
+    "title": "On the Gifts of the Wise Men",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-epiphany-03.html"
+   },
+   {
+    "id": "bernard-epiphany-02",
+    "title": "On the Magi",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-epiphany-02.html"
+   },
+   {
+    "id": "bernard-epiphany-01",
+    "title": "The Goodness and Kindness of Our Saviour Hath Appeared",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-epiphany-01.html"
+   },
+   {
+    "id": "aelred-epiphany-03",
+    "title": "On the Epiphany of the Lord",
+    "author": "Aelred of Rievaulx",
+    "url": "sermons/aelred-epiphany-03.html"
+   }
+  ],
   "dayKey:puer-natus": [
    {
     "id": "guerric-nativity-01",
@@ -3499,6 +3541,12 @@
     "title": "On the Nativity of Jesus Christ",
     "author": "Louis Bourdaloue",
     "url": "sermons/bourdaloue-mysteres-nativite.html"
+   },
+   {
+    "id": "bernard-nativity-01",
+    "title": "The Fountains of the Saviour",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-nativity-01.html"
    },
    {
     "id": "aelred-christmas-02",
@@ -3629,6 +3677,12 @@
     "url": "sermons/guerric-palms-04.html"
    },
    {
+    "id": "liguori-cycle-20",
+    "title": "On the Evil Effects of Bad Habits",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-20.html"
+   },
+   {
     "id": "aelred-palm-sunday-09",
     "title": "On Palm Sunday I",
     "author": "Aelred of Rievaulx",
@@ -3659,6 +3713,12 @@
     "title": "Resurrection Sermon III",
     "author": "Guerric of Igny",
     "url": "sermons/guerric-resurrection-03.html"
+   },
+   {
+    "id": "liguori-cycle-21",
+    "title": "On the Miserable State of Relapsing Sinners",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-21.html"
    },
    {
     "id": "aelred-easter-11",
@@ -3725,12 +3785,80 @@
     "url": "sermons/newman-occasions-07.html"
    }
   ],
+  "dayKey:epiph-2": [
+   {
+    "id": "bourdaloue-dominicales-mariage",
+    "title": "On Matrimony",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-dominicales-mariage.html"
+   },
+   {
+    "id": "liguori-epiphany-02",
+    "title": "On the Confidence with Which We Ought to Recommend Ourselves to the Mother of God",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-epiphany-02.html"
+   },
+   {
+    "id": "bernard-epiphany-sunday-01",
+    "title": "On the Wedding at Cana",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-epiphany-sunday-01.html"
+   }
+  ],
+  "dayKey:rorate": [
+   {
+    "id": "bourdaloue-avent-penitence",
+    "title": "On Penance",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-avent-penitence.html"
+   },
+   {
+    "id": "liguori-advent-04",
+    "title": "On the Love of Jesus Christ for Us, and on Our Obligations to Love Him",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-advent-04.html"
+   }
+  ],
   "dayKey:pent-5": [
    {
     "id": "bourdaloue-dominicales-piete",
     "title": "On True and False Piety",
     "author": "Louis Bourdaloue",
     "url": "sermons/bourdaloue-dominicales-piete.html"
+   },
+   {
+    "id": "liguori-cycle-34",
+    "title": "On the Sin of Anger",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-34.html"
+   }
+  ],
+  "dayKey:easter-jubilate": [
+   {
+    "id": "bourdaloue-dominicales-divertissemens",
+    "title": "On Worldly Diversions",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-dominicales-divertissemens.html"
+   },
+   {
+    "id": "liguori-cycle-24",
+    "title": "On the Value of Time",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-24.html"
+   }
+  ],
+  "dayKey:gaudete": [
+   {
+    "id": "bourdaloue-avent-conscience",
+    "title": "On an Erroneous Conscience",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-avent-conscience.html"
+   },
+   {
+    "id": "liguori-advent-03",
+    "title": "On the Means Necessary for Salvation",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-advent-03.html"
    }
   ],
   "dayKey:friday-after-ash-wednesday": [
@@ -3795,6 +3923,18 @@
     "title": "On Temptations",
     "author": "Louis Bourdaloue",
     "url": "sermons/bourdaloue-careme-tentations.html"
+   },
+   {
+    "id": "liguori-cycle-15",
+    "title": "On the Number of Sins beyond Which God Pardons No More",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-15.html"
+   },
+   {
+    "id": "isaac-lent-1-30",
+    "title": "On the First Sunday of Lent I",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-lent-1-30.html"
    }
   ],
   "dayKey:cibavit": [
@@ -3817,6 +3957,12 @@
     "title": "On the Thoughts of Death",
     "author": "Louis Bourdaloue",
     "url": "sermons/bourdaloue-careme-mort.html"
+   },
+   {
+    "id": "bernard-ash-wednesday-01",
+    "title": "On Anointing the Head and Washing the Face",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-ash-wednesday-01.html"
    }
   ],
   "dayKey:lent-2": [
@@ -3825,6 +3971,12 @@
     "title": "On the Law of Christ",
     "author": "Louis Bourdaloue",
     "url": "sermons/bourdaloue-careme-loi.html"
+   },
+   {
+    "id": "liguori-cycle-16",
+    "title": "On Heaven",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-16.html"
    }
   ],
   "dayKey:trinity": [
@@ -3833,6 +3985,18 @@
     "title": "On the Most Holy Trinity: Faith, Hope and Charity",
     "author": "Louis Bourdaloue",
     "url": "sermons/bourdaloue-mysteres-trinite.html"
+   },
+   {
+    "id": "liguori-cycle-30",
+    "title": "On Charity to Our Neighbour",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-30.html"
+   },
+   {
+    "id": "liguori-cycle-29",
+    "title": "On the Love of the Three Divine Persons for Man",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-29.html"
    }
   ],
   "dayKey:pent-14": [
@@ -3849,6 +4013,42 @@
     "title": "Dangers to Eternal Salvation",
     "author": "Alphonsus de Liguori",
     "url": "sermons/liguori-cycle-09.html"
+   }
+  ],
+  "dayKey:pent-4": [
+   {
+    "id": "liguori-cycle-33",
+    "title": "Death Is Certain and Uncertain",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-33.html"
+   },
+   {
+    "id": "bernard-after-pentecost-04",
+    "title": "On David, Goliath, and the Five Stones",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-after-pentecost-04.html"
+   }
+  ],
+  "dayKey:quinquagesima": [
+   {
+    "id": "liguori-quinquagesima",
+    "title": "Delusions of Sinners",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-quinquagesima.html"
+   },
+   {
+    "id": "isaac-quinquagesima-27",
+    "title": "On Quinquagesima Sunday I",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-quinquagesima-27.html"
+   }
+  ],
+  "dayKey:sunday-octave-nativity": [
+   {
+    "id": "liguori-sunday-octave-nativity",
+    "title": "In What True Wisdom Consists",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-sunday-octave-nativity.html"
    }
   ],
   "dayKey:holy-family": [
@@ -3873,12 +4073,144 @@
     "url": "sermons/liguori-cycle-42.html"
    }
   ],
+  "dayKey:quasimodo": [
+   {
+    "id": "liguori-cycle-22",
+    "title": "On Avoiding the Occasions of Sin",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-22.html"
+   },
+   {
+    "id": "bernard-easter-octave-01",
+    "title": "On the Faith That Overcomes and the Three Witnesses in Heaven and on Earth",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-easter-octave-01.html"
+   }
+  ],
+  "dayKey:pent-18": [
+   {
+    "id": "liguori-cycle-47",
+    "title": "On Bad Thoughts",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-47.html"
+   }
+  ],
+  "dayKey:pent-23": [
+   {
+    "id": "liguori-cycle-53",
+    "title": "On Blasphemy",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-53.html"
+   },
+   {
+    "id": "liguori-cycle-52",
+    "title": "On Impenitence",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-52.html"
+   },
+   {
+    "id": "newman-occasions-04",
+    "title": "The Secret Power of Divine Grace",
+    "author": "John Henry Newman",
+    "url": "sermons/newman-occasions-04.html"
+   }
+  ],
+  "dayKey:lent-3": [
+   {
+    "id": "liguori-cycle-17",
+    "title": "On Concealing Sins in Confession",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-17.html"
+   },
+   {
+    "id": "massillon-petit-careme-lent-3",
+    "title": "On the Misfortune of the Great Who Abandon God",
+    "author": "Jean-Baptiste Massillon",
+    "url": "sermons/massillon-petit-careme-lent-3.html"
+   }
+  ],
+  "dayKey:pent-2": [
+   {
+    "id": "liguori-cycle-31",
+    "title": "On Holy Communion",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-31.html"
+   }
+  ],
+  "dayKey:sunday-after-ascension": [
+   {
+    "id": "liguori-cycle-27",
+    "title": "On Human Respect",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-27.html"
+   },
+   {
+    "id": "newman-occasions-01",
+    "title": "Intellect, the Instrument of Religious Training",
+    "author": "John Henry Newman",
+    "url": "sermons/newman-occasions-01.html"
+   }
+  ],
+  "dayKey:pent-16": [
+   {
+    "id": "liguori-cycle-45",
+    "title": "On Impurity",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-45.html"
+   }
+  ],
+  "dayKey:easter-cantate": [
+   {
+    "id": "liguori-cycle-25",
+    "title": "On Obedience to Your Confessor",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-25.html"
+   }
+  ],
+  "dayKey:easter-misericordia": [
+   {
+    "id": "liguori-cycle-23",
+    "title": "On Scandal",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-23.html"
+   }
+  ],
   "dayKey:pent-12": [
    {
     "id": "liguori-pentecost-12",
     "title": "On the Abuse of Divine Mercy",
     "author": "Alphonsus de Liguori",
     "url": "sermons/liguori-pentecost-12.html"
+   }
+  ],
+  "dayKey:populus-sion": [
+   {
+    "id": "liguori-advent-02",
+    "title": "On the Advantages of Tribulations",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-advent-02.html"
+   }
+  ],
+  "dayKey:easter-vocem": [
+   {
+    "id": "liguori-cycle-26",
+    "title": "On the Conditions of Prayer",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-26.html"
+   }
+  ],
+  "dayKey:passion": [
+   {
+    "id": "liguori-cycle-19",
+    "title": "On the Danger to Which Tepidity Exposes the Soul",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-19.html"
+   },
+   {
+    "id": "massillon-petit-careme-passion",
+    "title": "On the Falsity of Human Glory",
+    "author": "Jean-Baptiste Massillon",
+    "url": "sermons/massillon-petit-careme-passion.html"
    }
   ],
   "dayKey:epiph-6": [
@@ -3895,12 +4227,34 @@
     "url": "sermons/newman-occasions-03.html"
    }
   ],
+  "dayKey:pent-9": [
+   {
+    "id": "liguori-cycle-38",
+    "title": "On the Death of the Sinner",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-38.html"
+   }
+  ],
   "dayKey:pent-7": [
    {
     "id": "liguori-pentecost-07",
     "title": "On the Education of Children",
     "author": "Alphonsus de Liguori",
     "url": "sermons/liguori-pentecost-07.html"
+   }
+  ],
+  "dayKey:pent-10": [
+   {
+    "id": "liguori-cycle-39",
+    "title": "On the Efficacy and Necessity of Prayer",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-39.html"
+   },
+   {
+    "id": "newman-occasions-02",
+    "title": "The Religion of the Pharisee, the Religion of Mankind",
+    "author": "John Henry Newman",
+    "url": "sermons/newman-occasions-02.html"
    }
   ],
   "dayKey:pent-21": [
@@ -3911,6 +4265,52 @@
     "url": "sermons/liguori-cycle-50.html"
    }
   ],
+  "dayKey:ad-te-levavi": [
+   {
+    "id": "liguori-advent-01",
+    "title": "On the General Judgment",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-advent-01.html"
+   }
+  ],
+  "dayKey:septuagesima": [
+   {
+    "id": "liguori-septuagesima",
+    "title": "On the Importance of Salvation",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-septuagesima.html"
+   },
+   {
+    "id": "isaac-septuagesima-17",
+    "title": "On Septuagesima Sunday II",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-septuagesima-17.html"
+   }
+  ],
+  "dayKey:pent-17": [
+   {
+    "id": "liguori-cycle-46",
+    "title": "On the Love of God",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-46.html"
+   }
+  ],
+  "dayKey:pent-3": [
+   {
+    "id": "liguori-cycle-32",
+    "title": "On the Mercy of God towards Sinners",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-32.html"
+   }
+  ],
+  "dayKey:pent-19": [
+   {
+    "id": "liguori-cycle-48",
+    "title": "On the Pain of Loss Which the Damned Suffer in Hell",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-48.html"
+   }
+  ],
   "dayKey:epiph-5": [
    {
     "id": "liguori-cycle-10",
@@ -3919,12 +4319,42 @@
     "url": "sermons/liguori-cycle-10.html"
    }
   ],
+  "dayKey:pent-8": [
+   {
+    "id": "liguori-cycle-37",
+    "title": "On the Particular Judgment",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-37.html"
+   }
+  ],
+  "dayKey:pent-15": [
+   {
+    "id": "liguori-cycle-44",
+    "title": "On the Practical Death, or on What Ordinarily Happens at the Death of Men of the World",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-44.html"
+   }
+  ],
   "dayKey:pent-20": [
    {
     "id": "liguori-cycle-49",
     "title": "On the Predominant Passion",
     "author": "Alphonsus de Liguori",
     "url": "sermons/liguori-cycle-49.html"
+   }
+  ],
+  "dayKey:laetare": [
+   {
+    "id": "liguori-cycle-18",
+    "title": "On the Tender Compassion Which Jesus Christ Entertains towards Sinners",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-18.html"
+   },
+   {
+    "id": "massillon-petit-careme-laetare",
+    "title": "On the Humanity of the Great toward the People",
+    "author": "Jean-Baptiste Massillon",
+    "url": "sermons/massillon-petit-careme-laetare.html"
    }
   ],
   "dayKey:sexagesima": [
@@ -3939,6 +4369,14 @@
     "title": "St. Paul's Gift of Sympathy",
     "author": "John Henry Newman",
     "url": "sermons/newman-occasions-08.html"
+   }
+  ],
+  "dayKey:pent-11": [
+   {
+    "id": "liguori-cycle-40",
+    "title": "On the Vice of Speaking Immodestly",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-40.html"
    }
   ],
   "dayKey:pent-22": [
@@ -3957,36 +4395,12 @@
     "url": "sermons/bourdaloue-careme-jugement.html"
    }
   ],
-  "dayKey:pent-10": [
-   {
-    "id": "newman-occasions-02",
-    "title": "The Religion of the Pharisee, the Religion of Mankind",
-    "author": "John Henry Newman",
-    "url": "sermons/newman-occasions-02.html"
-   }
-  ],
   "dayKey:thomas-apostle": [
    {
     "id": "newman-occasions-05",
     "title": "Dispositions for Faith",
     "author": "John Henry Newman",
     "url": "sermons/newman-occasions-05.html"
-   }
-  ],
-  "dayKey:pent-23": [
-   {
-    "id": "newman-occasions-04",
-    "title": "The Secret Power of Divine Grace",
-    "author": "John Henry Newman",
-    "url": "sermons/newman-occasions-04.html"
-   }
-  ],
-  "dayKey:sunday-after-ascension": [
-   {
-    "id": "newman-occasions-01",
-    "title": "Intellect, the Instrument of Religious Training",
-    "author": "John Henry Newman",
-    "url": "sermons/newman-occasions-01.html"
    }
   ],
   "dayKey:rosary": [
@@ -3997,12 +4411,34 @@
     "url": "sermons/newman-occasions-15.html"
    }
   ],
+  "dayKey:octave-nativity": [
+   {
+    "id": "bernard-circumcision-01",
+    "title": "On the Circumcision",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-circumcision-01.html"
+   }
+  ],
   "dayKey:christmas-vigil": [
    {
     "id": "bernard-nativity-vigil-01",
     "title": "On the Joy His Birth Should Inspire",
     "author": "Bernard of Clairvaux",
     "url": "sermons/bernard-nativity-vigil-01.html"
+   },
+   {
+    "id": "bernard-nativity-vigil-04",
+    "title": "On the Miraculous Nature of the Nativity",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-nativity-vigil-04.html"
+   }
+  ],
+  "dayKey:nos-autem": [
+   {
+    "id": "bernard-holy-thursday-01",
+    "title": "On Baptism, the Sacrament of the Altar, and the Washing of Feet",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-holy-thursday-01.html"
    }
   ],
   "dayKey:s-03-21": [
@@ -4024,48 +4460,36 @@
     "author": "Aelred of Rievaulx",
     "url": "sermons/aelred-benedict-07.html"
    }
+  ],
+  "dayKey:pent-6": [
+   {
+    "id": "bernard-after-pentecost-06",
+    "title": "On the Feeding of the Multitude with Seven Loaves",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-after-pentecost-06.html"
+   }
+  ],
+  "dayKey:baptism-lord": [
+   {
+    "id": "bernard-baptism-01",
+    "title": "On the Octave of the Epiphany",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-baptism-01.html"
+   }
+  ],
+  "dayKey:holy-wednesday": [
+   {
+    "id": "bernard-holy-wednesday-01",
+    "title": "On the Passion of the Lord",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-holy-wednesday-01.html"
+   }
   ]
  },
  "coverage": {
   "observances": 131,
-  "with_sermons": 46,
+  "with_sermons": 78,
   "without_sermons": [
-   {
-    "key": "ad-te-levavi",
-    "title": "First Sunday of Advent"
-   },
-   {
-    "key": "populus-sion",
-    "title": "Second Sunday of Advent"
-   },
-   {
-    "key": "gaudete",
-    "title": "Third Sunday of Advent (Gaudete)"
-   },
-   {
-    "key": "rorate",
-    "title": "Fourth Sunday of Advent"
-   },
-   {
-    "key": "septuagesima",
-    "title": "Septuagesima Sunday"
-   },
-   {
-    "key": "quinquagesima",
-    "title": "Quinquagesima Sunday"
-   },
-   {
-    "key": "lent-3",
-    "title": "Third Sunday of Lent"
-   },
-   {
-    "key": "laetare",
-    "title": "Fourth Sunday of Lent (Laetare)"
-   },
-   {
-    "key": "passion",
-    "title": "Passion Sunday"
-   },
    {
     "key": "holy-monday",
     "title": "Monday of Holy Week"
@@ -4073,14 +4497,6 @@
    {
     "key": "holy-tuesday",
     "title": "Tuesday of Holy Week"
-   },
-   {
-    "key": "holy-wednesday",
-    "title": "Wednesday of Holy Week"
-   },
-   {
-    "key": "nos-autem",
-    "title": "Holy Thursday"
    },
    {
     "key": "good-friday",
@@ -4113,26 +4529,6 @@
    {
     "key": "easter-saturday",
     "title": "Easter Saturday"
-   },
-   {
-    "key": "quasimodo",
-    "title": "Low Sunday"
-   },
-   {
-    "key": "easter-misericordia",
-    "title": "Second Sunday after Easter"
-   },
-   {
-    "key": "easter-jubilate",
-    "title": "Third Sunday after Easter"
-   },
-   {
-    "key": "easter-cantate",
-    "title": "Fourth Sunday after Easter"
-   },
-   {
-    "key": "easter-vocem",
-    "title": "Fifth Sunday after Easter"
    },
    {
     "key": "pentecost-vigil",
@@ -4173,18 +4569,6 @@
    {
     "key": "christ-king",
     "title": "Our Lord Jesus Christ the King"
-   },
-   {
-    "key": "sunday-octave-nativity",
-    "title": "Sunday within the Octave of the Nativity"
-   },
-   {
-    "key": "octave-nativity",
-    "title": "The Octave Day of the Nativity"
-   },
-   {
-    "key": "baptism-lord",
-    "title": "The Commemoration of the Baptism of the Lord"
    },
    {
     "key": "chair-peter",
@@ -4317,58 +4701,6 @@
    {
     "key": "holy-innocents",
     "title": "The Holy Innocents, Martyrs"
-   },
-   {
-    "key": "epiph-2",
-    "title": "Second Sunday after Epiphany"
-   },
-   {
-    "key": "pent-2",
-    "title": "Second Sunday after Pentecost"
-   },
-   {
-    "key": "pent-3",
-    "title": "Third Sunday after Pentecost"
-   },
-   {
-    "key": "pent-4",
-    "title": "Fourth Sunday after Pentecost"
-   },
-   {
-    "key": "pent-6",
-    "title": "Sixth Sunday after Pentecost"
-   },
-   {
-    "key": "pent-8",
-    "title": "Eighth Sunday after Pentecost"
-   },
-   {
-    "key": "pent-9",
-    "title": "Ninth Sunday after Pentecost"
-   },
-   {
-    "key": "pent-11",
-    "title": "Eleventh Sunday after Pentecost"
-   },
-   {
-    "key": "pent-15",
-    "title": "Fifteenth Sunday after Pentecost"
-   },
-   {
-    "key": "pent-16",
-    "title": "Sixteenth Sunday after Pentecost"
-   },
-   {
-    "key": "pent-17",
-    "title": "Seventeenth Sunday after Pentecost"
-   },
-   {
-    "key": "pent-18",
-    "title": "Eighteenth Sunday after Pentecost"
-   },
-   {
-    "key": "pent-19",
-    "title": "Nineteenth Sunday after Pentecost"
    }
   ]
  },
@@ -4408,6 +4740,9 @@
    "dedication-lateran": "dedication-lateran",
    "andrew": "andrew",
    "immaculate-conception": "immaculate-conception"
-  }
+  },
+  "exclude_sermons": [
+   "liguori-cycle-30"
+  ]
  }
 }

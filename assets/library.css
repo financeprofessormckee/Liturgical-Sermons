@@ -96,7 +96,7 @@ details.apparatus>summary{font:.78rem/1.7 system-ui,sans-serif;padding:.35rem 0}
 .reader[data-mode=reading] .note .block-meta{display:none}
 .reader[data-mode=reading] .reading-omission{display:none}
 .epigraph-latin{display:block}
-.reader[data-mode=reading] .english-text .epigraph-latin{display:none}
+.english-text .epigraph-latin{display:none}
 .note-marker{font:normal .67em/1 system-ui,sans-serif;vertical-align:super;margin-left:.12em;white-space:nowrap}
 .note-marker a{padding:.1em .18em;text-decoration:none;scroll-margin-top:4rem}
 .note-marker a:hover{text-decoration:underline}
@@ -113,8 +113,6 @@ details.apparatus>summary{font:.78rem/1.7 system-ui,sans-serif;padding:.35rem 0}
 .information-main h2{font-size:1.4rem;font-weight:normal}
 .information-main label{font:.8rem system-ui,sans-serif}
 .information-main select{margin:.5rem 0}
-.source-entry{border-top:1px solid var(--line);padding:1rem 0;margin-top:1.5rem;font-size:.85rem}
-.source-entry h2{font-size:1.2rem}
 .phone-text-switch{display:none}
 @media screen and (max-width:700px){
   .reader[data-view=parallel] .phone-text-switch{display:flex;position:sticky;top:0;z-index:2;gap:.4rem;padding:.4rem 0;background:var(--paper);border-bottom:1px solid var(--line)}
@@ -144,18 +142,140 @@ details.apparatus>summary{font:.78rem/1.7 system-ui,sans-serif;padding:.35rem 0}
   .reader{max-width:none!important}
 }
 .author-panel nav{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin:.4rem 0 .8rem}.author-panel nav a{font:.85rem system-ui,sans-serif}.author-panel>a{margin-right:1rem}
-.index-group{border-top:1px solid var(--line);padding:1rem 0}.index-group h2{font-size:1.25rem;font-weight:normal;margin:.2rem 0 .6rem}.index-group ul{list-style:none;padding:0;margin:0}.index-group li{padding:.3rem 0;line-height:1.6}.scripture-ref{font:600 .8rem system-ui,sans-serif;margin-right:.6rem}.calendar-panel[aria-label="Books of the Bible"]{display:flex;flex-wrap:wrap;gap:.25rem .8rem;margin:0 0 1.5rem;font:.8rem/1.6 system-ui,sans-serif}
+.index-group{border-top:1px solid var(--line);padding:1rem 0}.index-group h2{font-size:1.25rem;font-weight:normal;margin:.2rem 0 .6rem}.index-group ul{list-style:none;padding:0;margin:0}.index-group li{padding:.3rem 0;line-height:1.6}
+.browse-jumps{display:flex;flex-wrap:wrap;gap:.35rem 1rem;margin:0 0 1rem;font:.8rem/1.5 system-ui,sans-serif}
+.browse-jumps a,.browse-jumps span{padding:.2rem 0}
+.grouped-listing>.back-nav{margin-bottom:.75rem}
+.grouped-listing>.intro{padding-bottom:1rem}
+.browse-group{border-top:1px solid var(--line);padding:.9rem 0;scroll-margin-top:1rem}
+.browse-group h2,.browse-group h4{margin:0 0 .3rem;font-weight:normal}
+.browse-group h2{font-size:1.25rem}.browse-group h4{font-size:1rem}
+.browse-group .muted,.scripture-books .muted{font: .72rem/1.5 system-ui,sans-serif}
+.sermon-rows,.scripture-books{list-style:none;padding:0;margin:0}
+.sermon-rows li,.scripture-books li{padding:.2rem 0;overflow-wrap:anywhere}
+.scripture-books{columns:15rem;column-gap:2rem}
+.scripture-books li{break-inside:avoid;scroll-margin-top:1rem}
+.scripture-books li:target{background:var(--panel)}
+.more-sermons{margin-top:.25rem}
+.more-sermons summary{width:fit-content;padding:.25rem 0;font-size:.75rem}
+.calendar-sermon-groups{margin:.45rem 0 .8rem}
+.calendar-sermon-groups .browse-group{padding:.55rem 0}
+.calendar-sermon-groups .calendar-sermons{list-style:none;padding:0}
+.directory-filter{display:block;max-width:26rem;margin:0 0 1rem;font: .8rem/1.5 system-ui,sans-serif}
+.directory-filter input{display:block;margin-top:.3rem}
+.directory-status:empty{margin:0}
+.facet{min-width:0}
+.facet label{display:block}
+.facet-option-filter{margin-bottom:.35rem}
+.facet-option-filter input{display:block;margin-top:.2rem;padding:.35rem .5rem;font-size:.85rem}
+.results-pages{margin:1rem 0;gap:.35rem .6rem}
+.results-pages a{min-width:2rem;padding:.35rem .45rem;text-align:center}
+.results-pages a[aria-current="page"]{border:1px solid var(--line);background:var(--panel);font-weight:600}
+#results-heading{scroll-margin-top:.8rem}
+#results-heading:focus{outline:2px solid var(--focus);outline-offset:4px}
 .day-card{--day:var(--line);background:var(--panel);border:1px solid var(--line);border-left:.55rem solid var(--day);padding:1.2rem 1.4rem;scroll-margin-top:1rem}.day-card h2{font-size:clamp(1.45rem,3vw,2rem);font-weight:normal;line-height:1.25;margin:.3rem 0}.day-card h3{font-size:1rem;margin:1.1rem 0 .2rem}.day-card p{margin:.4rem 0}.calendar-sermons{margin:.2rem 0;padding-left:1.1rem}.calendar-sermons li{padding:.15rem 0}.calendar-chant{margin-top:1rem!important;font:.85rem system-ui,sans-serif}
 [data-colour=white]{--day:#efe6cf}[data-colour=red]{--day:#a3262e}[data-colour=violet]{--day:#6a3d8f}[data-colour=green]{--day:#2f7044}[data-colour=rose]{--day:#d98aa0}[data-colour=black]{--day:#111}[data-colour=none]{--day:var(--line)}
-.week-heading{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.5rem 1rem;margin-top:2rem}.week-heading h2{font-size:1.25rem;font-weight:normal;margin:0}.week-strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.3rem;margin-top:.6rem}.week-strip button{min-height:3.4rem;padding:.35rem .1rem;background:var(--control);color:var(--ink);border:1px solid var(--border);border-bottom:.3rem solid var(--day);font-family:system-ui,sans-serif;cursor:pointer}.week-strip button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:1px}.week-strip button[aria-current=date] .week-day{text-decoration:underline}.week-name,.week-day{display:block}.week-name{font-size:.65rem;color:var(--muted)}.week-day{font-size:1rem}
-.calendar-year button{display:grid;grid-template-columns:4.2rem minmax(0,1fr) auto;gap:.2rem .7rem;width:100%;padding:.4rem .5rem;background:none;color:var(--ink);border:0;border-left:.3rem solid var(--day);font:inherit;text-align:left;cursor:pointer}.calendar-year button:hover,.calendar-year button[aria-current=true]{background:var(--panel)}.year-date{font:.75rem/1.9 system-ui,sans-serif;color:var(--muted)}.calendar-main .index-group h3{font-size:1.05rem;font-weight:normal;margin:.2rem 0 .4rem}
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.month-grid{width:100%;margin-top:.6rem;border-collapse:separate;border-spacing:.2rem;table-layout:fixed}.month-grid th{font:.65rem system-ui,sans-serif;color:var(--muted);font-weight:normal;text-align:left;padding:0 .2rem}.month-grid td{padding:0;vertical-align:top}.month-grid button{display:block;width:100%;min-height:4.6rem;padding:.3rem .35rem;background:var(--control);color:var(--ink);border:1px solid var(--border);border-bottom:.3rem solid var(--day);font-family:system-ui,sans-serif;text-align:left;cursor:pointer}.month-grid button.outside{background:none;color:var(--muted)}.month-grid button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:1px}.month-grid button[aria-current=date] .month-day{text-decoration:underline}.month-grid button:active,.week-strip button:active{transform:translateY(1px)}.month-grid button:focus-visible,.week-strip button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.month-mark{display:none;color:var(--accent)}.month-count{display:block;margin-top:.15rem;font-size:.62rem;color:var(--muted)}.month-key{display:none}
+.month-grid{width:100%;margin-top:.6rem;border-collapse:separate;border-spacing:.2rem;table-layout:fixed}.month-grid th{font:.65rem system-ui,sans-serif;color:var(--muted);font-weight:normal;text-align:left;padding:0 .2rem}.month-grid td{padding:0;vertical-align:top}.month-grid button{display:block;width:100%;min-height:4.6rem;padding:.3rem .35rem;background:var(--control);color:var(--ink);border:1px solid var(--border);border-bottom:.3rem solid var(--day);font-family:system-ui,sans-serif;text-align:left;cursor:pointer}.month-grid button.outside{background:none;color:var(--muted)}.month-grid button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:1px}.month-grid button[aria-current=date] .month-day{text-decoration:underline}.month-grid button:active,.week-strip button:active{transform:translateY(1px)}.month-grid button:focus-visible,.week-strip button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}.month-mark{display:none;color:var(--accent)}.month-count{display:block;margin-top:.15rem;font-size:.62rem;color:var(--muted)}.month-key{display:none}
 .month-day{display:block;font-size:.85rem;font-variant-numeric:tabular-nums}.month-title{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-top:.15rem;font-size:.68rem;line-height:1.25}
-@media(hover:hover){.month-grid button:hover,.week-strip }
+@media(hover:hover){.month-grid button:hover{background:var(--panel)}}
 @media(max-width:600px){.month-grid{border-spacing:.12rem}.month-grid button{min-height:2.9rem;padding:.25rem}.month-title,.month-count{display:none}.month-mark{display:inline}.month-key{display:block}}
-@media(max-width:600px){.calendar-year button{grid-template-columns:3.6rem minmax(0,1fr)}.calendar-year button .muted{grid-column:2}.day-card{padding:1rem}}
-.calendar-switch{display:inline-flex;margin-top:.4rem;border:1px solid var(--border)}.calendar-switch button{font-size:.8rem;padding:.4rem .9rem;min-height:2.5rem;background:var(--control);color:var(--ink);border:0;cursor:pointer}.calendar-switch button+button{border-left:1px solid var(--border)}.calendar-switch button[aria-pressed=true]{background:var(--accent);color:var(--paper);font-weight:600;text-decoration:underline;text-underline-offset:.2em}.calendar-switch button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:600px){.day-card{padding:1rem}}
+.calendar-switch{display:inline-flex;margin-top:.4rem;border:1px solid var(--border)}.calendar-switch button{font-size:.8rem;padding:.4rem .9rem;min-height:2.5rem;background:var(--control);color:var(--ink);border:0;cursor:pointer}.calendar-switch button+button{border-left:1px solid var(--border)}.calendar-switch button[aria-pressed=true]{background:var(--accent);color:var(--paper);font-weight:600;text-decoration:underline;text-underline-offset:.2em}.calendar-switch button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .author-bio{max-width:44rem;margin:0 0 2.2rem}.author-bio p{line-height:1.65;margin:0 0 .6rem}.author-bio .muted{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:.75rem}
 @media(hover:hover){button:hover{background:var(--panel)}}button:active{transform:translateY(1px)}button:disabled,[aria-disabled=true]{color:var(--muted);border-color:var(--line);cursor:not-allowed}@media(max-width:700px){button{min-height:2.75rem}}
 :lang(la){font-feature-settings:"locl" 0;font-language-override:"ENG"}
+.translator-note{max-width:44rem;font-size:.9rem;line-height:1.6;margin:0 0 1.2rem}
+
+/* Index pages: a bibliography by volume, a concordance by chapter, one calendar view at a time. */
+.library-main.index-main{padding-top:1rem}
+.index-main .back-nav{margin-bottom:.5rem}
+.index-main .intro{padding:1.2rem 0 1.2rem}
+.information-main h3,.information-main h4{font-weight:normal}
+.information-main [id]{scroll-margin-top:1rem}
+.bibliography{margin-top:2.5rem}
+.source-author{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:0 2rem;border-top:1px solid var(--line);padding:1rem 0}
+.source-author h3{font-size:1.05rem;line-height:1.5;margin:0}
+.source-volume+.source-volume{margin-top:1.4rem}
+.source-volume h4{font-size:1rem;line-height:1.5;margin:0}
+.source-volume p{font:.74rem/1.55 system-ui,sans-serif;margin:.25rem 0;color:var(--muted)}
+.cited-edition{color:var(--muted)}
+.source-volume details{margin-top:.1rem}
+.source-volume summary{width:fit-content;font-size:.75rem;padding:.3rem 0}
+.source-rows{list-style:none;margin:.3rem 0 0;padding:0}
+.source-rows li{border-top:1px solid var(--line);padding:.5rem .4rem;line-height:1.45}
+.source-rows li:target{background:var(--panel)}
+.source-citation{display:block;font-size:.8rem}
+.source-scan{display:block;font:.72rem/1.6 system-ui,sans-serif}.source-scan .muted{font-size:inherit}
+.testament{border-top:1px solid var(--line);padding:1rem 0}
+.testament h2{font-size:1.25rem;font-weight:normal;margin:0 0 .5rem}
+.chapter-picker{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5rem,1fr));gap:.2rem;margin-bottom:1.5rem;font:.82rem/1 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.chapter-picker a{display:grid;place-items:center;min-height:2.2rem;border:1px solid transparent;text-decoration:none}
+.chapter-picker .wide{grid-column:span 4;padding:0 .5rem}
+.chapter-picker a[aria-current]{background:var(--accent);border-color:var(--accent);color:var(--paper);font-weight:600;text-decoration:underline}
+.chapter-picker a:active{transform:translateY(1px)}
+.chapter{border-top:1px solid var(--line);padding:.45rem 0;scroll-margin-top:1rem}
+.chapter:focus,#all-chapters:focus{outline:none}
+.chapter h2{font-size:1.5rem;line-height:1.35;font-weight:normal;margin:0 0 .1rem}
+.chapter .muted{font:.72rem/1.5 system-ui,sans-serif}
+.references{margin:0}
+.reference{display:grid;grid-template-columns:14rem minmax(0,1fr);gap:0 1.2rem;padding:.08rem 0;font-size:.95rem;line-height:1.4}
+.reference dt{overflow-wrap:anywhere}
+.reference dd{margin:0}
+.reference-note{color:var(--muted);font:.7rem/1.4 system-ui,sans-serif}
+.chapter-onward{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem;border-top:1px solid var(--line);padding-top:1rem;font:.8rem/1.5 system-ui,sans-serif}
+.chapter-onward a{padding:.4rem 0}
+.chapter-onward button{font-size:.8rem}
+.day-card .muted,.index-group .muted{font:.75rem/1.5 system-ui,sans-serif}
+.reference .sermon-rows li{padding:0}
+.calendar-note details{margin:.2rem 0 .6rem}
+.calendar-note summary{width:fit-content;font-size:.75rem;padding:.25rem 0}
+.calendar-note p{margin:.3rem 0;max-width:80ch}
+.season-sermons summary{width:fit-content;padding:.3rem 0}
+.season-sermons h3{display:inline;margin:0;font-family:'EB Garamond',Georgia,serif;font-size:1rem}
+.calendar-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;margin:1.6rem 0 .6rem}
+.calendar-bar h2{flex:1 1 16rem;font-size:1.25rem;font-weight:normal;margin:0}
+.calendar-bar .calendar-switch{margin:0}
+.calendar-steps{display:flex;gap:.3rem}
+.calendar-steps button{font-size:.8rem;min-height:2.5rem;padding:.4rem .8rem}
+.calendar-rows{list-style:none;margin:0;padding:0}
+.calendar-rows button{display:grid;grid-template-columns:4.2rem minmax(0,1fr);gap:0 .7rem;width:100%;padding:.25rem .5rem;background:none;color:var(--ink);border:0;border-radius:0;border-left:.3rem solid var(--day);font:inherit;line-height:1.4;text-align:left;cursor:pointer}
+.calendar-rows button[aria-pressed=true]{background:var(--panel)}
+.calendar-rows button[aria-pressed=true] .row-title{font-weight:600}
+.calendar-rows li{padding:.12rem 0;break-inside:avoid}
+.calendar-rows .row-date{font:.75rem/1.9 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--muted)}
+.calendar-rows .muted{grid-column:2;font:.72rem/1.4 system-ui,sans-serif}
+#week-view .calendar-rows button{grid-template-columns:7rem minmax(0,1fr) auto}
+#week-view .calendar-rows .muted{grid-column:auto;line-height:1.9}
+.year-season{margin:0;border-top:1px solid var(--line)}
+.year-season summary{display:grid;grid-template-columns:1rem 13rem minmax(0,1fr) auto;gap:0 .7rem;align-items:baseline;padding:.5rem 0;color:var(--ink)}
+.year-season summary::-webkit-details-marker{display:none}
+.year-season summary::before{content:"\25B6";color:var(--accent);font-size:.6rem}
+.year-season[open] summary::before{content:"\25BC"}
+.year-season h3{font:400 1.05rem/1.5 'EB Garamond',Georgia,serif;margin:0}
+.season-dates,.season-count{font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.year-season .calendar-rows{padding-bottom:1rem}
+@media(hover:hover){.calendar-rows button:hover,.chapter-picker a:not([aria-current]):hover{background:var(--panel)}summary:hover,.year-season summary:hover h3{text-decoration:underline;text-underline-offset:.2em}}
+summary:active{transform:translateY(1px)}
+@media(min-width:701px){.source-author h3{position:sticky;top:1rem;align-self:start}}
+@media(min-width:800px){.year-season .calendar-rows{columns:2;column-gap:2rem}.directory-columns .index-group ul{columns:2;column-gap:2rem}.directory-columns .index-group li{break-inside:avoid;padding:.15rem 0}}
+@media(max-width:700px){
+  .source-author{grid-template-columns:minmax(0,1fr)}
+  .source-author h3{font-size:1.2rem;margin-bottom:.3rem}
+  .source-volume summary,.more-sermons summary,.season-sermons summary,.calendar-note summary{min-height:2.75rem;padding:.7rem 0}
+  .scripture-books{columns:2;column-gap:1.2rem}
+  .scripture-books .muted{display:block;line-height:1.3}
+  .chapter-picker{grid-template-columns:repeat(auto-fill,minmax(2.75rem,1fr))}
+  .chapter-picker a{min-height:2.75rem}
+  .chapter-picker .wide{grid-column:span 3}
+  .reference{grid-template-columns:minmax(0,1fr);padding:.65rem 0 .1rem}
+  .reference .sermon-rows li{padding:.3rem 0}
+  .source-scan a,.information-main .browse-jumps a{display:inline-block;padding:.5rem 0}
+  .calendar-steps{flex:1 1 100%}
+  .calendar-steps button{flex:1 1 0}
+  #week-view .calendar-rows button{grid-template-columns:4.2rem minmax(0,1fr)}
+  #week-view .calendar-rows .muted{grid-column:2}
+  .year-season summary{grid-template-columns:1rem minmax(0,1fr) auto;padding:.6rem 0}
+  .season-count{grid-column:2/-1}
+}
+@media print{.chapter-picker,.chapter-onward,.calendar-bar,.browse-jumps{display:none}}

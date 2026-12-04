@@ -21,15 +21,17 @@ that have no accessible English translation. Selection is described in the
 
 ## The collection at present
 
-151 sermons by 6 authors. 118 are translated from French, Italian, Latin. 33 are English originals.
+218 sermons by 8 authors. 185 are translated from French, Italian, Latin. 33 are English originals.
 
 | Author | Sermons | Original language | Period |
 | --- | --- | --- | --- |
 | Aelred of Rievaulx | 25 | Latin | 12th century |
-| Bernard of Clairvaux | 3 | Latin | 12th century |
+| Bernard of Clairvaux | 21 | Latin | 12th century |
 | Guerric of Igny | 55 | Latin | 12th century |
-| Louis Bourdaloue | 22 | French | 17th–18th century |
-| Alphonsus de Liguori | 13 | Italian | 18th century |
+| Isaac of Stella | 3 | Latin | 12th century |
+| Louis Bourdaloue | 26 | French | 17th–18th century |
+| Alphonsus de Liguori | 52 | Italian | 18th century |
+| Jean-Baptiste Massillon | 3 | French | 18th century |
 | John Henry Newman | 33 | English | 19th century |
 
 The machine-readable [catalog.json](catalog.json) lists every sermon with its
@@ -54,7 +56,11 @@ place to look for current figures.
 - **Edition and translation.** Each sermon gives its full citation, a link to the
   digitized edition, the date of the book and the approximate date of the sermon.
 - **Browsing.** The library can be filtered by author, century, original language,
-  historical occasion, topic and the traditional (1962) calendar.
+  historical occasion, topic and the traditional (1962) calendar. The collections
+  pages gather the sermons for each day and season.
+- **Calendar.** The calendar page gives each day of the 1962 calendar and the sermons
+  for it, by week, month or year, with a switch to the modern calendar for the feasts
+  the two share.
 - **Search.** Search covers the original and English texts, the introductions,
   notes and Scripture references. Accents and capitals are ignored.
 - **Permanent links.** Every paragraph and note has its own link.
@@ -97,10 +103,10 @@ the generated files are overwritten at the next update; see
 ## Plans
 
 More sermons and more authors will be added, including complete cycles where
-the editions allow. I also intend to connect the library to the liturgical
-calendar in the manner of [Chant of the Day](https://github.com/financeprofessormckee/Chant-Of-The-Day),
-so that each day of the year points to its sermons. Other possibilities under consideration are a cross-sermon index
-of Scripture and help with vocabulary in the original languages while reading.
+the editions allow. The calendar links to the day's chant on
+[Chant of the Day](https://github.com/financeprofessormckee/Chant-Of-The-Day).
+Help with vocabulary in the original languages while reading is under
+consideration.
 
 ## Corrections
 

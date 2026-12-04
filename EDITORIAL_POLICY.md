@@ -95,6 +95,10 @@ original and English texts are kept in corresponding blocks.
 Historical translations may use different paragraph boundaries; Scholar mode
 groups corresponding passages and identifies omissions without supplying AI prose.
 
+Latin printed in a French sermon stays in Latin in the AI translation. Where the
+preacher renders it in French, that rendering is translated; where he does not, an
+English gloss follows in brackets.
+
 Sermons written in English, such as Newman's, are presented as English originals.
 They are checked against the edition and are not described as translations.
 

@@ -18,11 +18,13 @@
   const preferenceKey = 'liturgical-sermons-english-preference';
   let preference;
   try { preference = localStorage.getItem(preferenceKey); } catch (error) { /* Storage is optional. */ }
-  const historicalVersion = availableVersions.find(value => value !== 'ai');
+  // Readers remember "historical", not an edition: it opens the sermon's default edition where that is historical.
+  const defaultVersion = reader.dataset.defaultTranslation;
+  const historicalVersion = [defaultVersion, ...availableVersions].find(value => value !== 'ai' && availableVersions.includes(value));
   const explicitVersion = params.get('translation');
   let activeTranslation = availableVersions.includes(explicitVersion) ? explicitVersion :
     preference === 'ai' ? 'ai' : preference === 'historical' && historicalVersion ? historicalVersion :
-    availableVersions.includes(reader.dataset.defaultTranslation) ? reader.dataset.defaultTranslation : 'ai';
+    availableVersions.includes(defaultVersion) ? defaultVersion : 'ai';
   let activeView;
   const phoneButtons = [];
   function showPhoneText(side) {
@@ -77,6 +79,9 @@
     }
     showTranslation();
   }
+  // The passage of one historical edition that shares an original block with the given IDs.
+  const passageIn = (version, ids) => [...reader.querySelectorAll('[data-original-ids]')].find(node =>
+    node.closest('[data-version]')?.dataset.version === version && node.dataset.originalIds.split(' ').some(id => id && ids.includes(id)));
   const normalizedView = view => ["parallel", "original"].includes(view) ? view : "english";
   function revealHash() {
     try {
@@ -84,8 +89,7 @@
       if (!target) return;
       const version = target.closest?.('[data-version]')?.dataset.version;
       if (version && version !== activeTranslation && reader.dataset.view !== 'original') {
-        const mapped = version === 'ai' && activeTranslation !== 'ai' ?
-          [...reader.querySelectorAll('[data-original-ids]')].find(node => node.dataset.originalIds?.split(' ').includes(target.id)) : null;
+        const mapped = version === 'ai' && activeTranslation !== 'ai' ? passageIn(activeTranslation, [target.id]) : null;
         if (mapped) target = mapped;
         else changeTranslation(version);
       }
@@ -172,9 +176,8 @@
           const next = new URL(location.href);
           if (activeTranslation === 'ai') next.hash = group?.dataset.originalIds.split(' ')[0] || 'sermon-text';
           else {
-            const sourceId = target?.closest?.('.reading-block')?.id || target.id;
-            const mapped = [...reader.querySelectorAll('[data-original-ids]')].find(node => node.dataset.originalIds?.split(' ').includes(sourceId));
-            next.hash = mapped?.id || 'sermon-text';
+            const sourceIds = group ? group.dataset.originalIds.split(' ') : [target.closest?.('.reading-block')?.id || target.id];
+            next.hash = passageIn(activeTranslation, sourceIds)?.id || 'sermon-text';
           }
           history.replaceState(null, '', next);
         }

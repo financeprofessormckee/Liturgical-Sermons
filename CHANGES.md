@@ -4,6 +4,15 @@ Corrections and revisions made after publication, most recent first. Each entry
 gives the date, the sermon and passage affected, and the nature of the change.
 Changes to the site that do not touch the texts are listed briefly.
 
+## 2026-12-05
+
+- Note markers in the English translation of 24 sermons (16 by Bourdaloue, five by
+  Bernard of Clairvaux and three by Massillon) now follow the phrase they annotate,
+  as in the original, instead of standing at the end of the paragraph.
+- Bernard of Clairvaux, On Qui habitat, Sermon I: the series heading and preface,
+  which introduce all seventeen sermons on Psalm 90, are removed with their two
+  footnotes. The page now opens at Sermon I and cites cols. 186–189.
+
 ## 2026-12-04
 
 - Added nine Lenten sermons by Isaac of Stella, XXXI to XXXIX, each with an AI

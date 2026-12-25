@@ -3,6 +3,11 @@
   const form = document.querySelector("#library-controls");
   const status = document.querySelector("#search-status");
   const core = window.LibrarySearch;
+  // The notice starts hidden, so screen readers need a live region that is already on the page to announce it.
+  const live = document.createElement("div");
+  live.setAttribute("role", "status");
+  status.replaceWith(live);
+  live.append(status);
   try {
     if (!core) throw new Error("Search unavailable");
     // The landing page carries no sermon list. Passage-free metadata loads on the first search or filter,

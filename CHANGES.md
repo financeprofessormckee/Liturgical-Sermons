@@ -46,6 +46,50 @@ Changes to the site that do not touch the texts are listed briefly.
   - isaac-epiphany-octave-sunday-07, s004: "troubled and terrified" ("conterriti" for
     "contriti").
   - isaac-after-epiphany-4-15, s004: "we were unclean" ("fuimus" for "sumus").
+- Isaac of Stella: the Latin of every sermon was compared with the page images of two
+  copies of the edition (Patrologia Latina 194). 68 more misread words in 31 sermons now
+  follow the print. Many are spellings or word forms that leave the English as it was. The
+  English changes in these places:
+  - isaac-after-epiphany-3-11, s003: the leper "confesses two things" ("Duo" for "Deo").
+  - isaac-ascension-42, s005: "enacted again and again" ("actitatur" for "actuatur").
+  - isaac-easter-40, s002: "may be made drunk" ("inebrientur" for "inebriantur").
+  - isaac-epiphany-octave-sunday-07, s004: "truly did not fail" ("vere" for "vero") and
+    "infuses a good soul" ("infundit" for "infudit").
+  - isaac-john-baptist-48, s002: "the more devoutly anyone is heard" ("auditur" for
+    "auditor"). In s004, "because they neglected" ("quia" for "quæ").
+  - isaac-lent-1-30, s004: "be ignorant of its office" ("ignorare" for "ignoratum").
+  - isaac-pentecost-43, s006: the serpent "inflicted" the seeds of crookedness
+    ("inflixit" for "infixit").
+  - isaac-peter-and-paul-49, s002: "by that same death" ("eadem" for "ea jam") and "with
+    what measure they have measured" ("fuerint" for "fueritis"). In s003, "what they are
+    unwilling to possess" ("nolint" for "noluerint"), and "whoever withholds nothing from
+    anyone leaves absolutely everything to everyone", which was garbled in the English.
+  - isaac-peter-and-paul-50, s002: "amid the idleness of paradise" ("paradisi" for
+    "paradiso").
+  - isaac-quinquagesima-28, s004: the man "uses only the woman's eyes" ("coutitur" for
+    "contitur").
+  - isaac-quinquagesima-29, s005: "ground between hope and fear" ("permolor" for
+    "permutor").
+  - isaac-septuagesima-16, s007: to love God with the whole heart "is the eternal way"
+    ("æterna", formerly marked illegible). In s005, the edition's citation is Genesis 3. In
+    s008, the singular "as a person comes forth" ("exeunti" for "exeuntes") and "surely"
+    ("utique" for "atque").
+  - isaac-septuagesima-17, s003: "both are children of night" ("utrique" for "utique"). In
+    s004, "conscience, accusing itself, is found to be the first laborer" ("seipsam" for
+    "seipsum"). In s006, "the heart is found to have two" chambers ("inveniatur" for
+    "invenitur"). In s007, "begins with pain" ("orditur" for "oritur").
+  - isaac-sexagesima-22, s003: darkness "arises in us" ("fiunt" for "fluunt").
+  - isaac-sexagesima-23, s005: two things "present themselves" ("occurrunt" for
+    "concurrunt"), and "with a borrowed name" ("mutuato" for "mutato").
+  - isaac-sexagesima-24, s005: "does it not make it" ("facit" for "fecit") and "its
+    shining" ("lucere" for "lucem").
+  - isaac-sexagesima-25, s004: "reasonable love" ("rationabilis" for "rationalis").
+  - isaac-sexagesima-26, s004: the sower "was not unaware" ("nesciit" for "nescit").
+  - Three editorial notes that described misreadings are removed: in isaac-lent-2-37,
+    isaac-quinquagesima-28 and isaac-septuagesima-16.
+  - Seven editorial notes are added on misprints and misplaced citations in the edition: in
+    isaac-john-baptist-46, isaac-peter-and-paul-50, isaac-quinquagesima-28,
+    isaac-septuagesima-16 (two) and isaac-sexagesima-24 (two).
 - Site: changing a reading control no longer moves the reader into the text, screen readers
   now hear search progress and the right language for excerpts and labels, and the search
   box hint has more contrast. Reported in issue #2.

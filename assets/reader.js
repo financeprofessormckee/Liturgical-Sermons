@@ -121,7 +121,8 @@
       requestAnimationFrame(() => { target.scrollIntoView(); target.focus({preventScroll: true}); });
     } catch (error) { /* Invalid fragments leave the complete text available. */ }
   }
-  function apply(view) {
+  // `reveal` is false when a reading control made the change: focus stays on the control (WCAG 3.2.2).
+  function apply(view, reveal = true) {
     const selected = normalizedView(view);
     activeView = selected;
     const scholar = selected !== "english";
@@ -134,7 +135,7 @@
       document.querySelector("#scholar-text-control").hidden = !scholar;
     }
     apparatus.forEach(details => { details.open = scholar; });
-    revealHash();
+    if (reveal) revealHash();
   }
   function change(view, readerChoice = false) {
     const next = new URL(location.href);
@@ -157,7 +158,7 @@
     if (view === "english") next.searchParams.delete("view");
     else next.searchParams.set("view", view);
     history.replaceState(null, "", next);
-    apply(view);
+    apply(view, !readerChoice);
   }
   addPhoneSwitches();
   showPhoneText('english');
@@ -182,7 +183,6 @@
           history.replaceState(null, '', next);
         }
       } catch (error) { /* An invalid fragment does not prevent selecting a translation. */ }
-      revealHash();
     });
   }
   controls.addEventListener("change", event => change(event.target.value === "reading" ? "english" : scholarText?.value || "parallel", true));

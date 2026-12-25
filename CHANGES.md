@@ -4,6 +4,28 @@ Corrections and revisions made after publication, most recent first. Each entry
 gives the date, the sermon and passage affected, and the nature of the change.
 Changes to the site that do not touch the texts are listed briefly.
 
+## 2026-12-25
+
+- Aelred of Rievaulx, On the Nativity of the Lord (aelred-christmas-02), paragraph s011: the English now gives both
+  halves of Gregory's saying, "that neither should strictness be rigid nor compassion
+  lax." The first half was missing. Reported in issue #6.
+- Guerric of Igny, Nativity Sermon V, paragraph 4: the shepherds' faith is built up "so as
+  to become more grateful for so great a condescension", not "more pleasing to" it.
+  Reported in issue #7.
+- Guerric of Igny, Nativity Sermon III, paragraphs 4 and 5: "perish for me" and "perish for
+  you" now read "be lost to me" and "be lost to you", the sense of the Latin. Reported in
+  issue #8.
+- Aelred of Rievaulx, On the Epiphany of the Lord (aelred-epiphany-03), paragraph s007: the
+  light of the Church is now "the light that enlightens every man coming into this world",
+  the relative clause Aelred quotes from John 1:9. Reported in issue #9.
+- A word, or part of one, repeated where the printed page or column breaks was removed from
+  the original text in eight places: Guerric's Epiphany Sermons II and III; Bourdaloue's
+  On the Last Judgment (twice), On the Law of Christ and On Worldly Diversions (twice);
+  and Massillon's On the Falsity of Human Glory. Reported in issue #10.
+- Site: changing a reading control no longer moves the reader into the text, screen readers
+  now hear search progress and the right language for excerpts and labels, and the search
+  box hint has more contrast. Reported in issue #2.
+
 ## 2026-12-20
 
 - Bernard of Clairvaux, On the Magi, paragraph 2: the English now gives Christ's three

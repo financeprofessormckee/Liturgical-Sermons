@@ -22,6 +22,30 @@ Changes to the site that do not touch the texts are listed briefly.
   the original text in eight places: Guerric's Epiphany Sermons II and III; Bourdaloue's
   On the Last Judgment (twice), On the Law of Christ and On Worldly Diversions (twice);
   and Massillon's On the Falsity of Human Glory. Reported in issue #10.
+- Isaac of Stella, Quinquagesima I, paragraph s006: the English now reads "lest we find the
+  Judge cruel and hard", not "lest we offend the Judge who is cruel and hard", and "nor meet
+  another judge". The pleasures and the filth now belong to the world the monks have left,
+  as in the Latin. The Latin also now has the printed "Pater fit" for "Pater sit", and the
+  English "He becomes father". Reported in issue #13, except the last.
+- Isaac of Stella: thirteen misread Latin words in eight sermons now follow the printed
+  edition, and the English follows them. Reported in issue #14.
+  - On the Nativity of St John the Baptist I, s002: "in oculis suis" (in his own eyes) for
+    "in ovibus suis" (among his sheep), and "haud inficiamur" (we do not deny) for "haud
+    inferamur" (let us not infer). The editorial note on the second word is removed.
+  - isaac-after-epiphany-4-13, s007: every evil "breaks forth" from the north wind
+    ("panditur" for "patitur"), and the bride had felt "its fury" ("furorem" for "honorem").
+  - isaac-peter-and-paul-50, s004: "nothing untried" ("intentatum" for "intactum"), and
+    "always gluttons; for what comes to them easily they easily squander" ("manduci" for
+    "manducantes" and "de facili" for "de facie"). In s005, "why they themselves were made"
+    ("facti" for "tacti").
+  - isaac-septuagesima-17, s007: delight "receives first" ("prius" for "plus"). In s008,
+    "forced labour" ("angaria" for "angustia").
+  - isaac-after-epiphany-octave-1-10, s006: "glutted with the earlier wine" ("priori" for
+    "primi").
+  - isaac-lent-3-39, s002: "a deep and just judgment" ("Alto" for "Alio").
+  - isaac-epiphany-octave-sunday-07, s004: "troubled and terrified" ("conterriti" for
+    "contriti").
+  - isaac-after-epiphany-4-15, s004: "we were unclean" ("fuimus" for "sumus").
 - Site: changing a reading control no longer moves the reader into the text, screen readers
   now hear search progress and the right language for excerpts and labels, and the search
   box hint has more contrast. Reported in issue #2.

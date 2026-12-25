@@ -23,6 +23,7 @@
 :root[data-theme=dark]{--paper:#1c2022;--ink:#eee7db;--muted:#bdb3a6;--accent:#efacb7;--line:#62605b;--panel:#292e30;--focus:#8ed9e7;--control:#23282a;--border:#9c9185;color-scheme:dark}
 @media(prefers-color-scheme:dark){:root:not([data-theme]){--paper:#1c2022;--ink:#eee7db;--muted:#bdb3a6;--accent:#efacb7;--line:#62605b;--panel:#292e30;--focus:#8ed9e7;--control:#23282a;--border:#9c9185;color-scheme:dark}}
 button,select,input[type=search]{background:var(--control);border-color:var(--border)}
+::placeholder{color:var(--muted);opacity:1}
 .site-header{align-items:center;gap:1.5rem}
 .site-header>div{display:grid;gap:.15rem}
 .site-header nav{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;font: .72rem system-ui,sans-serif}

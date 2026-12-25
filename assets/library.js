@@ -67,6 +67,8 @@
     const prompt = document.querySelector("#browse-prompt");
     const pages = document.querySelector("#search-pages");
     const resultsHeading = document.querySelector("#results-heading");
+    // An excerpt's language follows its label: a French sermon can open with a Latin epigraph.
+    const ORIGINAL_LANGUAGES = {"Latin original": "la", "French original": "fr", "Italian original": "it"};
     function element(tag, className, text) {
       const node = document.createElement(tag);
       if (className) node.className = className;
@@ -90,7 +92,9 @@
       const snippet = core.excerpt(doc, state.q);
       target.hidden = !snippet;
       if (snippet) {
-        target.append(document.createTextNode(snippet.text + " "));
+        const text = element("span", "", snippet.text);
+        if (ORIGINAL_LANGUAGES[snippet.label]) text.lang = ORIGINAL_LANGUAGES[snippet.label];
+        target.append(text, " ");
         const link = element("a", "", "Read passage · " + snippet.label);
         link.href = base + "#" + encodeURIComponent(snippet.anchor);
         if (snippet.translation_id) {

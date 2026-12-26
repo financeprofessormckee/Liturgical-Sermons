@@ -4,8 +4,83 @@ Corrections and revisions made after publication, most recent first. Each entry
 gives the date, the sermon and passage affected, and the nature of the change.
 Changes to the site that do not touch the texts are listed briefly.
 
+## 2026-12-26
+
+- Bourdaloue, On the Passion III (bourdaloue-mysteres-passion-03), s018. The AI
+  translation now says “which you expressed by your name of Christ”.
+- Bourdaloue, On the Blessed Sacrament (bourdaloue-mysteres-sacrement), p013 and p016. It
+  now says “his most intimate familiarity” and “her sorrow”.
+- Bourdaloue, On Worldly Diversions (bourdaloue-dominicales-divertissemens), s019. It now
+  says “the substance of the poor”.
+- Bourdaloue, On True and False Piety (bourdaloue-dominicales-piete), s013. Works of
+  counsel “are only the completion” of the law.
+- Bourdaloue, On Predestination (bourdaloue-careme-predestination), p004. The AI
+  translation now says “whatever I shall ever be before God, I shall be through grace”.
+- Bourdaloue, On the Judgment of God (bourdaloue-careme-jugement), s014; On Final
+  Impenitence (bourdaloue-careme-impenitence), s034; and On the Thoughts of Death
+  (bourdaloue-careme-mort), s029. It now has “said holy Job”, “her discipline” and “his
+  Priests”.
+- Massillon, On the Misfortune of the Great Who Abandon God, s018 and s021. The passions
+  “cause all our misfortunes” and “inflict more painful and deeper wounds”.
+- Massillon, On the Triumph of Religion, s039 and s048; On the Vices and Virtues of the
+  Great, s019; and On the Examples of the Great, s008 and s026. The AI translation now
+  follows the printed “ne sont plus”, “pussent”, “censures”, “sera” and “sont”.
+- Liguori, On the Danger to Which Tepidity Exposes the Soul (liguori-cycle-19), s012. The AI
+  translation now says that the soul “will easily abandon” its devotions.
+- Liguori, On the Tender Compassion Which Jesus Christ Entertains towards Sinners
+  (liguori-cycle-18), s009, and On the Miserable State of Relapsing Sinners
+  (liguori-cycle-21), s006. It now has “have given us” and “the enemy”.
+- Liguori, On the Love of God (liguori-cycle-46), s020; On Impenitence
+  (liguori-cycle-52), s017; and On Blasphemy (liguori-cycle-53), s014. It now has “so that
+  He Himself may then do all the rest”, “do you therefore wish to be wicked?” and
+  “cripple him with blows”.
+- Liguori, All Ends, and Soon Ends (liguori-pentecost-14), s005. In Isaiah 40:6 the
+  printed Latin has “Et dixi”, “And I said”.
+- Liguori, the Sunday in the Octave of the Nativity (liguori-sunday-octave-nativity), s018. The devil “promises us”
+  some pleasure.
+- Liguori, all 52 sermons. The Italian and Latin follow the spelling of the 1846
+  edition, with notes on its misprints.
+- Bourdaloue, the other sermons from Mystères I and Carême I to III; Massillon; Bossuet, Garnier I;
+  Francis de Sales; Newman, eleven
+  sermons. The original text follows the spelling of the printed editions, with notes on
+  their misprints.
+
 ## 2026-12-25
 
+- Bourdaloue, On an Erroneous Conscience (bourdaloue-avent-conscience), s011. The AI
+  translation now says that the law must be applied to us in particular.
+- Bourdaloue, On the Last Judgment (bourdaloue-avent-jugement), s029. The elect
+  “make in the world no figure” to distinguish them.
+- Bourdaloue, On Penance (bourdaloue-avent-penitence), s013 and s046. Worldly
+  pleasures “make up” the sweetness of life. “The latter” and “the former” now name the
+  right groups: the first are being converted, the second kept in perseverance.
+- Bourdaloue, On the Most Holy Trinity (bourdaloue-mysteres-trinite), p001. The
+  speaker is a child who as yet does nothing but stammer.
+- Bourdaloue, the same four sermons with On Scandal and On the Ascension. The French
+  and Latin follow the spelling of the printed editions.
+- Louis Bourdaloue, On Faith (bourdaloue-dominicales-foy), s020. The AI translation
+  now says that it would be more honorable for faith if most men were thought to have
+  none, and that we no longer know what Christians are.
+- Bourdaloue, On Matrimony (bourdaloue-dominicales-mariage), s029. The AI translation
+  now asks how one can attain evangelical poverty.
+- Bourdaloue, the same two sermons. The French and Latin follow the spelling of the
+  1725 edition, with notes on its misprints.
+- Bernard of Clairvaux, Advent I, s013. In Lamentations 4:20, “we shall live
+  among the nations” follows the printed future tense, “vivemus”.
+- Bernard, Fourth Sunday after Pentecost, s008. “Actitari” refers to what the
+  hearers often sense taking place within themselves.
+- Bernard, Vigil of the Nativity IV, s009. “He says” introduces the Apostle’s
+  words in Galatians 6:14.
+- Bernard, Latin readings and notes. The following passages now follow the
+  1879 edition, including its misprints.
+  - Advent I, s007, s009 and s012–s014, and II, s004
+  - Fourth Sunday after Pentecost, s005
+  - Sixth Sunday after Pentecost, s004, and Ascension IV, s003, s004 and s012
+  - Ash Wednesday I, s007 and s010, and the Baptism of the Lord, s005 and s007
+  - Epiphany I, s007 and s009, and III, s005–s008
+  - Holy Wednesday, s014, Holy Thursday, s002, and the Octave of Easter, s008
+  - On Qui habitat I, s009–s010, and Missus est II, s005–s007 and s013
+  - Nativity I, s004 and s007, and Vigil of the Nativity I, s004
 - Aelred of Rievaulx, On the Nativity of the Lord (aelred-christmas-02), paragraph s011: the English now gives both
   halves of Gregory's saying, "that neither should strictness be rigid nor compassion
   lax." The first half was missing. Reported in issue #6.
@@ -90,6 +165,63 @@ Changes to the site that do not touch the texts are listed briefly.
   - Seven editorial notes are added on misprints and misplaced citations in the edition: in
     isaac-john-baptist-46, isaac-peter-and-paul-50, isaac-quinquagesima-28,
     isaac-septuagesima-16 (two) and isaac-sexagesima-24 (two).
+- Guerric of Igny: the Latin of every sermon was compared with the page images of the
+  edition (Patrologia Latina 185). 22 misread words in 20 sermons now follow the print.
+  Most are spellings, or misprints in the edition that had been silently corrected. The
+  English changes in these places:
+  - guerric-advent-05, p001: "it is called eternal life" ("vita" for "via").
+  - guerric-annunciation-01, p004: the edition's citation is Luke 6:19, not 6:49. The
+    editorial note that called it an error is corrected.
+  - guerric-epiphany-01, p007: the edition's citation is James 1:6, with a note that the
+    words are James 1:5. In the same place, "My gifts, what I have given" replaces "My gifts,
+    my offerings".
+  - guerric-john-baptist-nativity-04, p004: "the delicacy of the pampered" ("teneritudo" for
+    "tenuitudo").
+  - guerric-nativity-02, p002: "the Bridegroom has transferred her whole dowry to his new
+    bride" ("Sponsus" for "Sponsam").
+  - guerric-resurrection-03, p001: "the first resurrection too, that of souls, as he did the
+    second, that of bodies" ("ut" for "et").
+  - Eight editorial notes are added on misprints and a misplaced citation in the edition: in
+    guerric-advent-02, guerric-annunciation-03, guerric-benedict-03, guerric-epiphany-01,
+    guerric-nativity-05, guerric-palms-03, guerric-pentecost-02 and guerric-peter-paul-03.
+- Aelred of Rievaulx: the Latin of every sermon was compared with the page images of the
+  edition (Patrologia Latina 195). 52 corrections in 23 sermons make it follow the print.
+  About half are spellings or word forms that leave the English as it was. The English
+  changes in these places:
+  - aelred-advent-01, s002: it is Christ's "visible presence in the flesh" that was "long
+    awaited and ardently longed for" ("optatam" for "optatum").
+  - aelred-assumption-17, s002: "which one of you" ("unus", which had been left out).
+  - aelred-assumption-18, s009: sadness "had almost eclipsed" Mary's reason ("absconderat"
+    for "abscondebat"). In the same place, she "wished to rescue her Son from that death, to
+    silence the mockery of the Jews", which the English had put in the passive.
+  - aelred-benedict-05, s004: "scourge such a man" ("talem" for "eum"). In s007, "not loving
+    his own will" ("amans" for "amat"). In s009, "those who are struck on the cheek"
+    ("percussi" for "percussus") and "you have taken wise counsel" ("sapiens" for
+    "sapienter").
+  - aelred-benedict-07, s004: "Nor let the monks complain", not "us monks" ("querantur" for
+    "queramur").
+  - aelred-blessed-virgin-mary-25, s002: the soul is "quick to slip into sin", not "fickle in
+    sinning". The Latin there is unchanged.
+  - aelred-easter-11, s004: the edition's citation is Isaiah 10, with a note that the passage
+    is Isaiah 20:2. In s005, "his passion" ("suae" for "Domini"). In s010, the disciples "fled
+    at his passion" ("in" for "a").
+  - aelred-easter-12, s006: "Therefore the work of our salvation" ("Ideo" for "Hoc").
+  - aelred-john-baptist-14, s007: chastity "merits" the embrace of "him who is beautiful in
+    form" ("mereatur" for "mercatur"). "The Bridegroom" is not in the text.
+  - aelred-nativity-of-mary-19, s007: Mary "was called" Aaron's sister ("vocabatur" for
+    "vocatur").
+  - aelred-nativity-of-mary-20, s002: "would in no way wish to despise" ("velit" for "vult").
+    In s003, "thy father and mother" (the second "tuam" is not printed).
+  - aelred-nativity-of-mary-21, s015: our good "began from this feast" ("incepit" for
+    "incipit").
+  - aelred-palm-sunday-09, s008: "let each one think as he wishes" ("quisque" for "quisquis").
+  - aelred-palm-sunday-10, s006: "that blessing given" ("danda" for "reddita"). In s011, "the
+    Lord preserves the little ones" ("Custodiens" for "Custodiet").
+  - aelred-peter-and-paul-16, s002: "If there ceased to be prophets" ("esse", formerly read as
+    a damaged "omnes"). In s006, "if while in health he turns to God" ("sanitate" for
+    "senectute").
+  - Five editorial notes are added on misprints and a wrong citation in the edition: one in
+    aelred-easter-11, two in aelred-epiphany-03 and two in aelred-nativity-of-mary-21.
 - Site: changing a reading control no longer moves the reader into the text, screen readers
   now hear search progress and the right language for excerpts and labels, and the search
   box hint has more contrast. Reported in issue #2.

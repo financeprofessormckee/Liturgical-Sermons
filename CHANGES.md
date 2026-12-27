@@ -4,6 +4,19 @@ Corrections and revisions made after publication, most recent first. Each entry
 gives the date, the sermon and passage affected, and the nature of the change.
 Changes to the site that do not touch the texts are listed briefly.
 
+## 2026-12-27
+
+- Bourdaloue, On Penance (bourdaloue-avent-penitence), s020; On the Thoughts of Death
+  (bourdaloue-careme-mort), s012; and On Ambition (bourdaloue-careme-ambition), p019. The AI
+  translation now has “dangers in which one knows that”, “when, in God’s presence, I set before
+  myself the picture of death” and “made the great only for the lowly”.
+- Bourdaloue, On Final Impenitence (bourdaloue-careme-impenitence) and On Scandal
+  (bourdaloue-avent-scandale). One note on Carroll’s translation in each sermon is corrected.
+- Aelred, On the Nativity of Saint John the Baptist (aelred-john-baptist-14), s004 and s006. Human
+  flesh, not the Godhead, was long barren, and the enemies are the passions themselves.
+- Aelred, Palm Sunday II (aelred-palm-sunday-10), s008. The promise to the Jews was made under
+  oath, and mercy “could not do so without truth”.
+
 ## 2026-12-26
 
 - Bourdaloue, On the Passion III (bourdaloue-mysteres-passion-03), s018. The AI

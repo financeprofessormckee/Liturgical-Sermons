@@ -4,6 +4,11 @@ Corrections and revisions made after publication, most recent first. Each entry
 gives the date, the sermon and passage affected, and the nature of the change.
 Changes to the site that do not touch the texts are listed briefly.
 
+## 2026-12-29
+
+- Modern calendar: rose now appears only on Gaudete and Laetare Sundays, Palm Sunday is red, and
+  Sundays in Ordinary Time take precedence over saints’ days. No sermon text changed.
+
 ## 2026-12-27
 
 - Bourdaloue, On Penance (bourdaloue-avent-penitence), s020; On the Thoughts of Death

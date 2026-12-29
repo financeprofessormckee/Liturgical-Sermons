@@ -37,7 +37,7 @@
  *     Trinity.
  *
  * Sanctoral precedence (the fixed feasts the Diocese of La Crosse lists):
- *   Fixed/sanctoral feasts override Ordinary-Time Sundays and every ferial day.
+ *   Only solemnities and Feasts of the Lord override Ordinary-Time Sundays.
  *   They do NOT override the Sundays of Advent, Lent, or Easter, the Triduum, or
  *   the marquee movable solemnities. When a feast is impeded by one of those it is
  *   simply not shown — there is no automatic transferral (a documented V2 gap). A
@@ -151,7 +151,7 @@
   // Jan 1 (Mary), Dec 24 (Christmas Vigil), Dec 25, Nov 2 are handled as
   // marquee days in resolve(); everything else lives here. `color` defaults white.
   var SANCTORAL = {
-    "2-2":  { key: "candlemas", title: "The Presentation of the Lord", rank: "Feast", link: "https://en.wikipedia.org/wiki/Presentation_of_Jesus_at_the_Temple" },
+    "2-2":  { key: "candlemas", ofTheLord: true, title: "The Presentation of the Lord", rank: "Feast", link: "https://en.wikipedia.org/wiki/Presentation_of_Jesus_at_the_Temple" },
     "3-19": { key: "joseph", title: "Saint Joseph, Spouse of the Blessed Virgin Mary", rank: "Solemnity", link: "https://en.wikipedia.org/wiki/Saint_Joseph" },
     "3-25": { key: "annunciation", title: "The Annunciation of the Lord", rank: "Solemnity", link: "https://en.wikipedia.org/wiki/Annunciation" },
     "5-14": { key: "common-apostles", title: "St. Matthias, Apostle", rank: "Feast", color: "red", link: "https://en.wikipedia.org/wiki/Matthias" },
@@ -162,14 +162,14 @@
     "6-28": { key: "peter-paul-vigil", title: "Sts. Peter and Paul, Apostles (Vigil)", rank: "Feast", link: "https://en.wikipedia.org/wiki/Feast_of_Saints_Peter_and_Paul" },
     "6-29": { key: "peter-paul", title: "Sts. Peter and Paul, Apostles", rank: "Solemnity", color: "red", link: "https://en.wikipedia.org/wiki/Feast_of_Saints_Peter_and_Paul" },
     "7-25": { key: "common-apostles", title: "St. James, Apostle", rank: "Feast", color: "red", link: "https://en.wikipedia.org/wiki/James,_son_of_Zebedee" },
-    "8-6":  { key: "transfiguration", title: "The Transfiguration of the Lord", rank: "Feast", link: "https://en.wikipedia.org/wiki/Transfiguration_of_Jesus" },
+    "8-6":  { key: "transfiguration", ofTheLord: true, title: "The Transfiguration of the Lord", rank: "Feast", link: "https://en.wikipedia.org/wiki/Transfiguration_of_Jesus" },
     "8-10": { key: "lawrence", title: "St. Lawrence, Deacon and Martyr", rank: "Feast", color: "red", link: "https://en.wikipedia.org/wiki/Lawrence_of_Rome" },
     "8-24": { key: "common-apostles", title: "St. Bartholomew, Apostle", rank: "Feast", color: "red", link: "https://en.wikipedia.org/wiki/Bartholomew_the_Apostle" },
     "8-14": { key: "assumption-vigil", title: "The Assumption of the Blessed Virgin Mary (Vigil)", rank: "Feast", link: "https://en.wikipedia.org/wiki/Assumption_of_Mary" },
     "8-15": { key: "assumption", title: "The Assumption of the Blessed Virgin Mary", rank: "Solemnity", link: "https://en.wikipedia.org/wiki/Assumption_of_Mary",
       options: [{ label: "Option 1", key: "assumption" }, { label: "Option 2", key: "assumption-opt2" }] },
     "9-8":  { key: "nativity-mary", title: "The Nativity of the Blessed Virgin Mary", rank: "Feast", link: "https://en.wikipedia.org/wiki/Nativity_of_Mary" },
-    "9-14": { key: "triumph-cross", title: "The Exaltation of the Holy Cross", rank: "Feast", color: "red", link: "https://en.wikipedia.org/wiki/Feast_of_the_Cross" },
+    "9-14": { key: "triumph-cross", ofTheLord: true, title: "The Exaltation of the Holy Cross", rank: "Feast", color: "red", link: "https://en.wikipedia.org/wiki/Feast_of_the_Cross" },
     "9-15": { key: "sorrows", title: "Our Lady of Sorrows", rank: "Memorial", color: "white", link: "https://en.wikipedia.org/wiki/Our_Lady_of_Sorrows" },
     "7-3":  { key: "thomas-apostle", title: "St. Thomas, Apostle", rank: "Feast", color: "red", link: "https://en.wikipedia.org/wiki/Thomas_the_Apostle" },
     "9-21": { key: "matthew", title: "St. Matthew, Apostle and Evangelist", rank: "Feast", color: "red", link: "https://en.wikipedia.org/wiki/Matthew_the_Apostle" },
@@ -177,7 +177,7 @@
     "10-18": { key: "luke", commonKey: "common-apostles", title: "St. Luke, Evangelist", rank: "Feast", color: "red", link: "https://en.wikipedia.org/wiki/Luke_the_Evangelist" },
     "10-28": { key: "common-apostles", title: "Sts. Simon and Jude, Apostles", rank: "Feast", color: "red", link: "https://en.wikipedia.org/wiki/Jude_the_Apostle" },
     "11-1": { key: "all-saints", title: "All Saints", rank: "Solemnity", link: "https://en.wikipedia.org/wiki/All_Saints%27_Day" },
-    "11-9": { key: "dedication-lateran", title: "The Dedication of the Lateran Basilica", rank: "Feast", link: "https://en.wikipedia.org/wiki/Archbasilica_of_Saint_John_Lateran" },
+    "11-9": { key: "dedication-lateran", ofTheLord: true, title: "The Dedication of the Lateran Basilica", rank: "Feast", link: "https://en.wikipedia.org/wiki/Archbasilica_of_Saint_John_Lateran" },
     "11-18": { key: "dedication-peter-paul-basilicas", title: "The Dedication of the Basilicas of Sts. Peter and Paul, Apostles", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica" },
     "11-30": { key: "andrew", title: "St. Andrew, Apostle", rank: "Feast", color: "red", link: "https://en.wikipedia.org/wiki/Andrew_the_Apostle" },
     "12-8": { key: "immaculate-conception", title: "The Immaculate Conception of the Blessed Virgin Mary", rank: "Solemnity", link: "https://en.wikipedia.org/wiki/Immaculate_Conception" },
@@ -318,7 +318,7 @@
       var aw = 1 + daysBetween(A.adventOne, sundayOnOrBefore(date)) / 7;
       var key = "ad-te-levavi", color = "violet";
       if (aw === 2) { key = "populus-sion"; }
-      else if (aw === 3) { key = "gaudete"; color = "rose"; }
+      else if (aw === 3) { key = "gaudete"; if (isSun) color = "rose"; }
       else if (aw === 4) { key = "rorate"; }
       var sundayKey = key; // every Advent Sunday now has an authored introit
       // A fixed feast (e.g. the Immaculate Conception, Dec 8) displaces an Advent
@@ -407,7 +407,7 @@
       var lentWeek = 1 + daysBetween(addDays(A.ashWednesday, 4), ls) / 7; // Lent I = first Sun
       var isPalm = sameDay(ls, A.palmSunday);
       var lentKey = isPalm ? "palm" : lentWeek === 4 ? "laetare" : "lent-" + lentWeek;
-      var color2 = lentWeek === 4 ? "rose" : "violet";
+      var color2 = isPalm && isSun ? "red" : lentWeek === 4 && isSun ? "rose" : "violet";
       var title = isPalm ? "Palm Sunday of the Passion of the Lord"
         : ferialTitle(lentWeek, "of Lent", date);
       // cycle letter lets resolveKey pick the Scrutiny-Mass -b/-c variants
@@ -487,12 +487,11 @@
         season: "ordinary", color: "white", rank: "Solemnity", dayKey: "christ-king", seasonKey: "season-ordinary",
         link: "https://en.wikipedia.org/wiki/Feast_of_Christ_the_King" });
     }
-    // Fixed feasts of the Lord and the saints outrank the green Ordinary-Time
-    // Sunday they fall on, as well as every OT weekday.
+    // Chant of the Day feaee324, Universal Norms no. 5.
     var otFeast = fixedFeast(date);
-    if (otFeast) return feast(otFeast, "ordinary");
-    // Unlike the fixed feasts above, a real Optional Memorial never outranks an
-    // Ordinary-Time Sunday — gate this one on `!isSun`.
+    if (otFeast && (!isSun || otFeast.rank === "Solemnity" || otFeast.ofTheLord)) {
+      return feast(otFeast, "ordinary");
+    }
     if (!isSun) { var otLesser = lesserFeast(date); if (otLesser) return feast(otLesser, "ordinary"); }
 
     var beforeLent = date < A.ashWednesday;

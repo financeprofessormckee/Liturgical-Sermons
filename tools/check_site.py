@@ -3,9 +3,10 @@
 Run from the repository root:  python tools/check_site.py [site-folder]
 
 Checks that every internal link and asset resolves to a file and fragment, that
-each HTML page has balanced tags, one <h1>, a title and a description, that
-catalog.json is complete with unique identifiers and existing pages, and that the
-sitemap lists exactly the published pages. Exits 1 with a list of problems.
+each non-note reading block links to itself, that each HTML page has balanced
+tags, one <h1>, a title and a description, that catalog.json is complete with
+unique identifiers and existing pages, and that the sitemap lists exactly the
+published pages. Exits 1 with a list of problems.
 """
 import json
 import posixpath
@@ -23,15 +24,32 @@ class Page(HTMLParser):
     def __init__(self, text):
         super().__init__(convert_charrefs=True)
         self.stack, self.problems, self.refs, self.ids = [], [], [], set()
+        self.blocks = []
         self.h1 = 0
         self.title = self.description = False
         self.feed(text)
         self.close()
         if self.stack:
             self.problems.append("unclosed tags: " + ", ".join(t for t, _ in self.stack[-5:]))
+        for line, block_id, links in self.blocks:
+            if not block_id:
+                self.problems.append(f"line {line}: reading block missing id")
+            elif links != ["#" + block_id]:
+                self.problems.append(f"line {line}: expected one permalink to #{block_id}, found {links}")
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        block = self.stack[-1][1] if self.stack else None
+        if tag in ("section", "a"):
+            classes = (attrs.get("class") or "").split()
+            if tag == "section" and "reading-block" in classes:
+                # Notes have targets for references but no paragraph permalink.
+                block = None
+                if "note" not in classes and "author-note" not in classes:
+                    block = []
+                    self.blocks.append((self.getpos()[0], attrs.get("id"), block))
+            elif tag == "a" and "permalink" in classes and block is not None:
+                block.append(attrs.get("href"))
         if "id" in attrs:
             self.ids.add(attrs["id"])
         if tag == "h1":
@@ -44,7 +62,7 @@ class Page(HTMLParser):
             if attrs.get(name) and not (tag == "link" and attrs.get("rel") == "canonical"):
                 self.refs.append(attrs[name])
         if tag not in VOID:
-            self.stack.append((tag, self.getpos()[0]))
+            self.stack.append((tag, block))
 
     def handle_startendtag(self, tag, attrs):
         self.handle_starttag(tag, attrs)

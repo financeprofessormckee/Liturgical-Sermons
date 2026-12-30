@@ -16,6 +16,10 @@ Changes to the site that do not touch the texts are listed briefly.
   “does not think so”, and the wait for pardon seems longer to the father than to the son.
 - Guerric, On the Song of Songs (guerric-canticle), p004; Resurrection II (guerric-resurrection-02),
   p005; and Rogations (guerric-rogations), p004. Phrases missing from the AI translation are restored.
+- Further wording in seven of these passages: massillon-petit-careme-palm-sunday, s022; and
+  guerric-john-baptist-nativity-03, p003; guerric-epiphany-04, p007; guerric-lent-02, p001;
+  guerric-canticle, p004; guerric-resurrection-02, p005; and guerric-rogations, p004. For example,
+  the Church “must not count on anything” where government is unstable.
 - Calendar page: the address now keeps the calendar you chose, so reloading no longer switches it.
 - Modern calendar: rose now appears only on Gaudete and Laetare Sundays, Palm Sunday is red, and
   Sundays in Ordinary Time take precedence over saints’ days. No sermon text changed.

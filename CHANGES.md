@@ -6,6 +6,17 @@ Changes to the site that do not touch the texts are listed briefly.
 
 ## 2026-12-29
 
+- Massillon, Palm Sunday (massillon-petit-careme-palm-sunday), s022; Third Sunday of Lent
+  (massillon-petit-careme-lent-3), s035; Purification (massillon-petit-careme-purification), s038;
+  and On the Vices and Virtues of the Great (massillon-petit-careme-vices-and-virtues), s030. The AI
+  translation now has “the disastrous reigns in which it grew”, “with that knowledge”, “and the men
+  of every age” and “By way of thanksgiving”.
+- Guerric, Nativity of Saint John the Baptist III (guerric-john-baptist-nativity-03), p003; Epiphany
+  IV (guerric-epiphany-04), p007; and Lent II (guerric-lent-02), p001. John is “unworthy”, Elisha
+  “does not think so”, and the wait for pardon seems longer to the father than to the son.
+- Guerric, On the Song of Songs (guerric-canticle), p004; Resurrection II (guerric-resurrection-02),
+  p005; and Rogations (guerric-rogations), p004. Phrases missing from the AI translation are restored.
+- Calendar page: the address now keeps the calendar you chose, so reloading no longer switches it.
 - Modern calendar: rose now appears only on Gaudete and Laetare Sundays, Palm Sunday is red, and
   Sundays in Ordinary Time take precedence over saints’ days. No sermon text changed.
 

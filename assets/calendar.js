@@ -198,7 +198,7 @@
     selected = date;
     const params = new URLSearchParams(location.search);
     if (date === today) params.delete("date"); else params.set("date", date);
-    if (modern()) params.set("cal", "modern"); else params.delete("cal");
+    params.set("cal", version);
     const query = params.toString();
     history.replaceState(null, "", location.pathname + (query ? "?" + query : ""));
     render();

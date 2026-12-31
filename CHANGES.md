@@ -4,6 +4,24 @@ Corrections and revisions made after publication, most recent first. Each entry
 gives the date, the sermon and passage affected, and the nature of the change.
 Changes to the site that do not touch the texts are listed briefly.
 
+## 2026-12-30
+
+- Aelred, On the Annunciation (aelred-annunciation-08), s005; and Palm Sunday II
+  (aelred-palm-sunday-10), s004. Rachel’s barrenness prefigured the virginity of “the mother of our
+  Joseph”, and a mystery of the season reveals the Gospel’s “other face”.
+- Bernard, On Turning to the Lord with the Whole Heart (bernard-ash-wednesday-02), s006; On the
+  Wedding at Cana (bernard-epiphany-sunday-01), s008; and On the Miraculous Nature of the Nativity
+  (bernard-nativity-vigil-04), s010. The AI translation now has “that one thing in Jerusalem”,
+  “neither be deprived of eternal life nor perish in hell” and “peace I leave with you”.
+- Bernard, The Mission of the Angel (bernard-missus-est-02) and On the Miraculous Nature of the
+  Nativity (bernard-nativity-vigil-04). One note on the York translation in each sermon is expanded.
+- Isaac of Stella, Nativity of St John the Baptist III (isaac-john-baptist-48), s002 and s003;
+  Quinquagesima III (isaac-quinquagesima-29), s005; Sexagesima III (isaac-sexagesima-20), s004; and
+  Sexagesima VII (isaac-sexagesima-24), s004. For example, the speaker, not God, rejoices that the
+  waves are still, and God “above all things beholds Himself”.
+- Liguori, On the Sin of Anger (liguori-cycle-34), s018; and On the Love of God (liguori-cycle-46),
+  s024. The AI translation now has “forgiving one another” and “we shall hardly ask God for it at all”.
+
 ## 2026-12-29
 
 - Massillon, Palm Sunday (massillon-petit-careme-palm-sunday), s022; Third Sunday of Lent

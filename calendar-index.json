@@ -3191,6 +3191,12 @@
     "url": "sermons/guerric-resurrection-03.html"
    },
    {
+    "id": "bourdaloue-mysteres-resurrection-01",
+    "title": "On the Resurrection of Jesus Christ I",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-mysteres-resurrection-01.html"
+   },
+   {
     "id": "liguori-cycle-21",
     "title": "On the Miserable State of Relapsing Sinners",
     "author": "Alphonsus de Liguori",
@@ -3239,6 +3245,30 @@
     "title": "Lent Sermon II",
     "author": "Guerric of Igny",
     "url": "sermons/guerric-lent-02.html"
+   },
+   {
+    "id": "bourdaloue-careme-grace",
+    "title": "On Divine Grace",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-grace.html"
+   },
+   {
+    "id": "bourdaloue-careme-preparation-mort",
+    "title": "On Preparation for Death",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-preparation-mort.html"
+   },
+   {
+    "id": "bourdaloue-careme-amour",
+    "title": "On the Love of God",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-amour.html"
+   },
+   {
+    "id": "bourdaloue-careme-enfer",
+    "title": "On the Pains of Hell",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-enfer.html"
    },
    {
     "id": "bourdaloue-careme-aumone",
@@ -3317,6 +3347,102 @@
     "title": "On Prayer and Fasting",
     "author": "Bernard of Clairvaux",
     "url": "sermons/bernard-lent-04.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-02",
+    "title": "On Qui habitat (Sermon II)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-02.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-03",
+    "title": "On Qui habitat (Sermon III)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-03.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-04",
+    "title": "On Qui habitat (Sermon IV)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-04.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-09",
+    "title": "On Qui habitat (Sermon IX)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-09.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-05",
+    "title": "On Qui habitat (Sermon V)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-05.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-06",
+    "title": "On Qui habitat (Sermon VI)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-06.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-07",
+    "title": "On Qui habitat (Sermon VII)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-07.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-08",
+    "title": "On Qui habitat (Sermon VIII)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-08.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-10",
+    "title": "On Qui habitat (Sermon X)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-10.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-11",
+    "title": "On Qui habitat (Sermon XI)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-11.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-12",
+    "title": "On Qui habitat (Sermon XII)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-12.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-13",
+    "title": "On Qui habitat (Sermon XIII)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-13.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-14",
+    "title": "On Qui habitat (Sermon XIV)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-14.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-15",
+    "title": "On Qui habitat (Sermon XV)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-15.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-16",
+    "title": "On Qui habitat (Sermon XVI)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-16.html"
+   },
+   {
+    "id": "bernard-lent-qui-habitat-17",
+    "title": "On Qui habitat (Sermon XVII)",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-lent-qui-habitat-17.html"
    },
    {
     "id": "bernard-lent-05",
@@ -3449,6 +3575,24 @@
     "title": "On the Assumption of Saint Mary II",
     "author": "Aelred of Rievaulx",
     "url": "sermons/aelred-assumption-18.html"
+   },
+   {
+    "id": "isaac-assumption-51",
+    "title": "On the Assumption of the Blessed Virgin Mary I",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-assumption-51.html"
+   },
+   {
+    "id": "isaac-assumption-52",
+    "title": "On the Assumption of the Blessed Virgin Mary II",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-assumption-52.html"
+   },
+   {
+    "id": "isaac-assumption-53",
+    "title": "On the Assumption of the Blessed Virgin Mary III",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-assumption-53.html"
    }
   ],
   "dayKey:spiritus-domini": [
@@ -3463,6 +3607,12 @@
     "title": "Pentecost Sermon II",
     "author": "Guerric of Igny",
     "url": "sermons/guerric-pentecost-02.html"
+   },
+   {
+    "id": "bourdaloue-mysteres-pentecote",
+    "title": "On the Feast of Pentecost",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-mysteres-pentecote.html"
    },
    {
     "id": "liguori-cycle-28",
@@ -3487,6 +3637,12 @@
     "title": "On Pentecost II",
     "author": "Isaac of Stella",
     "url": "sermons/isaac-pentecost-44.html"
+   },
+   {
+    "id": "isaac-pentecost-45",
+    "title": "On Pentecost III",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-pentecost-45.html"
    }
   ],
   "seasonKey:season-advent": [
@@ -3537,6 +3693,30 @@
     "title": "On the Advent of the Lord",
     "author": "Aelred of Rievaulx",
     "url": "sermons/aelred-advent-01.html"
+   },
+   {
+    "id": "bernard-advent-05",
+    "title": "On the Middle Advent and the Threefold Renewal",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-advent-05.html"
+   },
+   {
+    "id": "bernard-advent-06",
+    "title": "On the Three Advents and the Resurrection of the Flesh",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-advent-06.html"
+   },
+   {
+    "id": "bernard-advent-03",
+    "title": "On the Three Advents of the Lord and the Seven Pillars",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-advent-03.html"
+   },
+   {
+    "id": "bernard-advent-04",
+    "title": "On the Two Advents and the Pursuit of True Virtues",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-advent-04.html"
    }
   ],
   "dayKey:all-saints": [
@@ -3545,6 +3725,42 @@
     "title": "All Saints Sermon",
     "author": "Guerric of Igny",
     "url": "sermons/guerric-all-saints.html"
+   },
+   {
+    "id": "isaac-all-saints-01",
+    "title": "On All Saints I",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-all-saints-01.html"
+   },
+   {
+    "id": "isaac-all-saints-02",
+    "title": "On All Saints II",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-all-saints-02.html"
+   },
+   {
+    "id": "isaac-all-saints-03",
+    "title": "On All Saints III",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-all-saints-03.html"
+   },
+   {
+    "id": "isaac-all-saints-04",
+    "title": "On All Saints IV",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-all-saints-04.html"
+   },
+   {
+    "id": "isaac-all-saints-05",
+    "title": "On All Saints V",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-all-saints-05.html"
+   },
+   {
+    "id": "isaac-all-saints-06",
+    "title": "On All Saints VI",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-all-saints-06.html"
    },
    {
     "id": "aelred-all-saints-22",
@@ -3659,10 +3875,34 @@
     "url": "sermons/bourdaloue-mysteres-nativite.html"
    },
    {
+    "id": "bernard-nativity-03",
+    "title": "On the Place, the Time, and Other Circumstances",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-nativity-03.html"
+   },
+   {
+    "id": "bernard-nativity-04",
+    "title": "On the Shepherds Finding Our Lord",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-nativity-04.html"
+   },
+   {
+    "id": "bernard-nativity-05",
+    "title": "On the Words “Blessed Be the God and Father of Our Lord Jesus Christ”",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-nativity-05.html"
+   },
+   {
     "id": "bernard-nativity-01",
     "title": "The Fountains of the Saviour",
     "author": "Bernard of Clairvaux",
     "url": "sermons/bernard-nativity-01.html"
+   },
+   {
+    "id": "bernard-nativity-02",
+    "title": "The Three Comminglings",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-nativity-02.html"
    },
    {
     "id": "aelred-christmas-02",
@@ -3783,6 +4023,12 @@
     "title": "On the Nativity of Saint Mary III",
     "author": "Aelred of Rievaulx",
     "url": "sermons/aelred-nativity-of-mary-21.html"
+   },
+   {
+    "id": "isaac-nativity-of-mary-54",
+    "title": "On the Nativity of the Blessed Virgin Mary",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-nativity-of-mary-54.html"
    }
   ],
   "dayKey:palm": [
@@ -4025,6 +4271,40 @@
     "title": "On the General Judgment",
     "author": "Alphonsus de Liguori",
     "url": "sermons/liguori-advent-01.html"
+   }
+  ],
+  "dayKey:good-friday": [
+   {
+    "id": "bourdaloue-careme-passion",
+    "title": "On the Passion of Our Saviour",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-passion.html"
+   },
+   {
+    "id": "massillon-petit-careme-good-friday",
+    "title": "On the Obstacles Truth Encounters in the Hearts of the Great",
+    "author": "Jean-Baptiste Massillon",
+    "url": "sermons/massillon-petit-careme-good-friday.html"
+   }
+  ],
+  "dayKey:passion": [
+   {
+    "id": "bourdaloue-careme-parole",
+    "title": "On the Word of God",
+    "author": "Louis Bourdaloue",
+    "url": "sermons/bourdaloue-careme-parole.html"
+   },
+   {
+    "id": "liguori-cycle-19",
+    "title": "On the Danger to Which Tepidity Exposes the Soul",
+    "author": "Alphonsus de Liguori",
+    "url": "sermons/liguori-cycle-19.html"
+   },
+   {
+    "id": "massillon-petit-careme-passion",
+    "title": "On the Falsity of Human Glory",
+    "author": "Jean-Baptiste Massillon",
+    "url": "sermons/massillon-petit-careme-passion.html"
    }
   ],
   "dayKey:friday-after-ash-wednesday": [
@@ -4325,6 +4605,12 @@
     "title": "On the Sunday within the Octave of the Epiphany I",
     "author": "Isaac of Stella",
     "url": "sermons/isaac-epiphany-octave-sunday-07.html"
+   },
+   {
+    "id": "isaac-epiphany-octave-sunday-08",
+    "title": "On the Sunday within the Octave of the Epiphany II",
+    "author": "Isaac of Stella",
+    "url": "sermons/isaac-epiphany-octave-sunday-08.html"
    }
   ],
   "dayKey:pent-13": [
@@ -4463,20 +4749,6 @@
     "title": "On the Conditions of Prayer",
     "author": "Alphonsus de Liguori",
     "url": "sermons/liguori-cycle-26.html"
-   }
-  ],
-  "dayKey:passion": [
-   {
-    "id": "liguori-cycle-19",
-    "title": "On the Danger to Which Tepidity Exposes the Soul",
-    "author": "Alphonsus de Liguori",
-    "url": "sermons/liguori-cycle-19.html"
-   },
-   {
-    "id": "massillon-petit-careme-passion",
-    "title": "On the Falsity of Human Glory",
-    "author": "Jean-Baptiste Massillon",
-    "url": "sermons/massillon-petit-careme-passion.html"
    }
   ],
   "dayKey:epiph-6": [
@@ -4713,14 +4985,6 @@
     "url": "sermons/bourdaloue-careme-jugement.html"
    }
   ],
-  "dayKey:good-friday": [
-   {
-    "id": "massillon-petit-careme-good-friday",
-    "title": "On the Obstacles Truth Encounters in the Hearts of the Great",
-    "author": "Jean-Baptiste Massillon",
-    "url": "sermons/massillon-petit-careme-good-friday.html"
-   }
-  ],
   "dayKey:thomas-apostle": [
    {
     "id": "newman-occasions-05",
@@ -4747,6 +5011,12 @@
   ],
   "dayKey:christmas-vigil": [
    {
+    "id": "bernard-nativity-vigil-06",
+    "title": "On the Dispositions Required in Those Who Celebrate the Feast",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-nativity-vigil-06.html"
+   },
+   {
     "id": "bernard-nativity-vigil-01",
     "title": "On the Joy His Birth Should Inspire",
     "author": "Bernard of Clairvaux",
@@ -4757,6 +5027,12 @@
     "title": "On the Miraculous Nature of the Nativity",
     "author": "Bernard of Clairvaux",
     "url": "sermons/bernard-nativity-vigil-04.html"
+   },
+   {
+    "id": "bernard-nativity-vigil-02",
+    "title": "On the Promise That the Lord Will Be with You",
+    "author": "Bernard of Clairvaux",
+    "url": "sermons/bernard-nativity-vigil-02.html"
    }
   ],
   "dayKey:nos-autem": [

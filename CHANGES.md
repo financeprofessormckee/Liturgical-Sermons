@@ -4,6 +4,14 @@ Corrections and revisions made after publication, most recent first. Each entry
 gives the date, the sermon and passage affected, and the nature of the change.
 Changes to the site that do not touch the texts are listed briefly.
 
+## 2027-01-01
+
+- Added 48 sermons, each with an AI translation. Bernard of Clairvaux has 28: Advent III to
+  VI, *Qui habitat* II to XVII, *Missus est* III and IV, Christmas II to V, and Christmas Eve II
+  and VI. Seven of these also have the translation of St Mary's Convent, York. Isaac of Stella
+  has 12, for All Saints, the Assumption, the Nativity of Mary, Pentecost and the Sunday in the
+  octave of the Epiphany. Louis Bourdaloue has 8, each also with A. Carroll's translation.
+
 ## 2026-12-30
 
 - Aelred, On the Annunciation (aelred-annunciation-08), s005; and Palm Sunday II

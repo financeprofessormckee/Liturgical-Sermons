@@ -21,15 +21,15 @@ that have no accessible English translation. Selection is described in the
 
 ## The collection at present
 
-273 sermons by 8 authors. 240 are translated from French, Italian, Latin. 33 are English originals.
+321 sermons by 8 authors. 288 are translated from French, Italian, Latin. 33 are English originals.
 
 | Author | Sermons | Original language | Period |
 | --- | --- | --- | --- |
 | Aelred of Rievaulx | 25 | Latin | 12th century |
-| Bernard of Clairvaux | 27 | Latin | 12th century |
+| Bernard of Clairvaux | 55 | Latin | 12th century |
 | Guerric of Igny | 55 | Latin | 12th century |
-| Isaac of Stella | 42 | Latin | 12th century |
-| Louis Bourdaloue | 28 | French | 17th–18th century |
+| Isaac of Stella | 54 | Latin | 12th century |
+| Louis Bourdaloue | 36 | French | 17th–18th century |
 | Alphonsus de Liguori | 52 | Italian | 18th century |
 | Jean-Baptiste Massillon | 11 | French | 18th century |
 | John Henry Newman | 33 | English | 19th century |
